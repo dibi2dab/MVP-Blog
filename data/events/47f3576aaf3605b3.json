@@ -1,0 +1,32 @@
+{
+  "event_id": "47f3576aaf3605b3",
+  "event_type": "news_event",
+  "entity": {
+    "name": "엔키화이트햇, 코스닥 상장 공모가 상",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-11-30T07:30:46+00:00",
+  "event_date": "Mon, 30 No",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 엔키화이트햇, 코스닥 상장 공모가 상단 1만6500원 확정 - 테크월드",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JdUJCc0VUZTVHdERfNEw2T0pYUkZoMXVMNndnbExCejlwNGdvWHB1SURCTFZfWFRIV2J2UkdhZ1otNnU3NU1XTC11blF1aDNPZ19qTTVLVXV1NnE3Q0h4S1FraW0zLWh5?oc=5",
+    "title": "엔키화이트햇, 코스닥 상장 공모가 상단 1만6500원 확정 - 테크월드"
+  },
+  "summary": "뉴스: 엔키화이트햇, 코스닥 상장 공모가 상단 1만6500원 확정 - 테크월드"
+}

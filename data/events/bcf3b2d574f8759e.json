@@ -1,0 +1,31 @@
+{
+  "event_id": "bcf3b2d574f8759e",
+  "event_type": "stock_surge",
+  "entity": {
+    "name": "삼성전기",
+    "ticker": "009150",
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-11-30T07:30:46+00:00",
+  "event_date": "2026-11-30",
+  "event_score": 5,
+  "evidence_score": 3,
+  "publication_type": "B",
+  "reasons": [
+    {
+      "code": "price_up_10",
+      "label": "주가 +10% 이상",
+      "score_contribution": 5,
+      "detail": ""
+    }
+  ],
+  "related_sources": [],
+  "status": "verified",
+  "evidence": {
+    "latest_change_pct": 0.11421628189550426,
+    "volume_ratio": 1.3089206915978024,
+    "latest_amount": null
+  },
+  "summary": "삼성전기 주가 변동 0.11421628189550426% / 거래량 비율 1.3089206915978024"
+}

@@ -1,0 +1,37 @@
+{
+  "event_id": "38ea3ab57901bad4",
+  "event_type": "stock_surge",
+  "entity": {
+    "name": "LG전자",
+    "ticker": "066570",
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-11-30T07:30:46+00:00",
+  "event_date": "2026-11-30",
+  "event_score": 5,
+  "evidence_score": 3,
+  "publication_type": "B",
+  "reasons": [
+    {
+      "code": "price_up_5",
+      "label": "주가 +5% 이상",
+      "score_contribution": 3,
+      "detail": ""
+    },
+    {
+      "code": "volume_100",
+      "label": "거래량 평균 대비 100% 이상",
+      "score_contribution": 2,
+      "detail": ""
+    }
+  ],
+  "related_sources": [],
+  "status": "verified",
+  "evidence": {
+    "latest_change_pct": 0.05612594113620808,
+    "volume_ratio": 2.0623163099889807,
+    "latest_amount": null
+  },
+  "summary": "LG전자 주가 변동 0.05612594113620808% / 거래량 비율 2.0623163099889807"
+}

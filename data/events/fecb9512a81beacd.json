@@ -1,0 +1,32 @@
+{
+  "event_id": "fecb9512a81beacd",
+  "event_type": "news_event",
+  "entity": {
+    "name": "상장폐지 기준 완화됐지만…관리종목 8",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-11-30T07:30:46+00:00",
+  "event_date": "Mon, 30 No",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 상장폐지 기준 완화됐지만…관리종목 80%는 상폐 유력 - 전자신문",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5OEV0aHMzTU1TX0JyenBqYVRVOU9GQVlZNEhDai0yTHdzQ2MtdUZTMHRNeWpZSjhjNzVFNHFTeHczUWJKbWdnQ3RnNHgtdw?oc=5",
+    "title": "상장폐지 기준 완화됐지만…관리종목 80%는 상폐 유력 - 전자신문"
+  },
+  "summary": "뉴스: 상장폐지 기준 완화됐지만…관리종목 80%는 상폐 유력 - 전자신문"
+}

@@ -1,0 +1,32 @@
+{
+  "event_id": "4f01485dfe70161e",
+  "event_type": "news_event",
+  "entity": {
+    "name": "12월 상장주식 3억7614만주 의무",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-11-30T07:30:46+00:00",
+  "event_date": "Mon, 30 No",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 12월 상장주식 3억7614만주 의무보유 해제…코스닥 비중 95% - 글로벌이코노믹",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObTVoT3lKZFBpVjl3SHNJV01HRkRmSkNrTU81MllmbnMzQU9YdThlcllrMVZic1h6SVo3TUZkSHlOY0NWOXFYdzBzVmk5YklncFl2OFhfZUo3ZVdwR0R3VmxncmZ5X3Q4ZHFqU3dUdlFDeDZvcFctYU9VcVE4MnhBMzBFdkZvQ2dv?oc=5",
+    "title": "12월 상장주식 3억7614만주 의무보유 해제…코스닥 비중 95% - 글로벌이코노믹"
+  },
+  "summary": "뉴스: 12월 상장주식 3억7614만주 의무보유 해제…코스닥 비중 95% - 글로벌이코노믹"
+}
