@@ -1,0 +1,32 @@
+{
+  "event_id": "6446c4de348d7e4f",
+  "event_type": "news_event",
+  "entity": {
+    "name": "이노보테라퓨틱스, 코스닥 상장 채비…",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-01T15:24:59+00:00",
+  "event_date": "Tue, 01 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 이노보테라퓨틱스, 코스닥 상장 채비…신주 22만주로 최대 528억 조달 - 히트뉴스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52aThJTTFsWHprMnhUQjVTWXBoWTdqamxQX2xKQ1dpRHdVMWpFalV3RERkSGlNemFVdm1xSGtGMU1EbVRTR1dfQ0p3cFdBaFE5RUZmVUZwNjB4VlpFY1d3ZER0ZVYyS01WOFdV?oc=5",
+    "title": "이노보테라퓨틱스, 코스닥 상장 채비…신주 22만주로 최대 528억 조달 - 히트뉴스"
+  },
+  "summary": "뉴스: 이노보테라퓨틱스, 코스닥 상장 채비…신주 22만주로 최대 528억 조달 - 히트뉴스"
+}

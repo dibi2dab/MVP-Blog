@@ -1,0 +1,32 @@
+{
+  "event_id": "7ae6af307ce7f321",
+  "event_type": "news_event",
+  "entity": {
+    "name": "코스닥 상폐 위기 100곳 구제 전망",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-01T15:24:59+00:00",
+  "event_date": "Tue, 01 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 코스닥 상폐 위기 100곳 구제 전망…기술특례상장 '사각지대' - 서울경제TV",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uR3ZvcTA1YzJhOEZxMkU0cGtQd1RjOVlpNG5KTWtSV1c3ZnlscjZFNEI3QzJJTWZsQlRlVGYzb1d2V19pNHhjSHFPREU2SVZlbzhHZG1uQWk5VXJkNm5mTUFUcFQ?oc=5",
+    "title": "코스닥 상폐 위기 100곳 구제 전망…기술특례상장 '사각지대' - 서울경제TV"
+  },
+  "summary": "뉴스: 코스닥 상폐 위기 100곳 구제 전망…기술특례상장 '사각지대' - 서울경제TV"
+}

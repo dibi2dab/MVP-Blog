@@ -1,0 +1,32 @@
+{
+  "event_id": "ae0094fab8173015",
+  "event_type": "news_event",
+  "entity": {
+    "name": "[수석기자의 창] 코스닥 상장폐지 기",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-01T15:24:59+00:00",
+  "event_date": "Tue, 01 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: [수석기자의 창] 코스닥 상장폐지 기준 완화… 좀비기업 퇴출 늦추는 게 능사인가 - 브릿지",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ERlp3X1d0T3R6S1VRUG1vc2ZUYjA0TnU1V21Db2NzUlo3cmdBcDl4RDRGc2FseVRZTnE5a002UU5oWjJ4TFd5WEt0cDdHNGVHcTEyczJ6SUNRZw?oc=5",
+    "title": "[수석기자의 창] 코스닥 상장폐지 기준 완화… 좀비기업 퇴출 늦추는 게 능사인가 - 브릿지경제"
+  },
+  "summary": "뉴스: [수석기자의 창] 코스닥 상장폐지 기준 완화… 좀비기업 퇴출 늦추는 게 능사인가 - 브릿지경제"
+}

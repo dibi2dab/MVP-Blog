@@ -7,7 +7,7 @@
     "entity_type": "corp",
     "extra": {}
   },
-  "detected_at": "2026-11-28T07:15:01+00:00",
+  "detected_at": "2026-12-01T15:24:59+00:00",
   "event_date": "Tue, 24 No",
   "event_score": 4,
   "evidence_score": 0,
@@ -15,7 +15,7 @@
   "reasons": [
     {
       "code": "news_high",
-      "label": "뉴스: LG화학, LG엔솔 지분 매각 수조원 조달에도 재무 개선 '지지부진' | - 연합인포맥스",
+      "label": "뉴스: LG화학, LG엔솔 지분 매각 수조원 조달에도 재무 개선 '지지부진' - 연합인포맥스",
       "score_contribution": 4,
       "detail": "대형 이슈 키워드 감지"
     }
@@ -25,8 +25,8 @@
   ],
   "status": "rejected",
   "evidence": {
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HU0tZbWpsa0NMQjZtNmRHakdwSlJQWFoxbm1ucnN4dFMzeWdBZVkzeGlRcWlEb0RmcXlfdlMzQ0d2aXVtQ3EtLWdLTWhHdmc0T1Q5SkRmZU9UcDNlbVc1REw0VFBudUhUazNDYVRmRE4yaEFz?oc=5",
-    "title": "LG화학, LG엔솔 지분 매각 수조원 조달에도 재무 개선 '지지부진' | - 연합인포맥스"
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80cjd6RUpDVEdjWGd2eTgwS09VSWd4R1NfNE1vMFQwSTdSRjExVW1GalFaaEpGNGdqRkk0ZkVLcWx4Q29sN0U1dnRpblRweTNGMVdua2xkNmNyTHZFWXZRWkxFZXZOTjU1NkpZNjVzenE?oc=5",
+    "title": "LG화학, LG엔솔 지분 매각 수조원 조달에도 재무 개선 '지지부진' - 연합인포맥스"
   },
-  "summary": "뉴스: LG화학, LG엔솔 지분 매각 수조원 조달에도 재무 개선 '지지부진' | - 연합인포맥스"
+  "summary": "뉴스: LG화학, LG엔솔 지분 매각 수조원 조달에도 재무 개선 '지지부진' - 연합인포맥스"
 }

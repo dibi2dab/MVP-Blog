@@ -1,0 +1,32 @@
+{
+  "event_id": "796cc7309cae92fb",
+  "event_type": "news_event",
+  "entity": {
+    "name": "코스닥 상폐 위기 100여개사 구제 ",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-01T15:24:59+00:00",
+  "event_date": "Tue, 01 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 코스닥 상폐 위기 100여개사 구제 전망…중기부, 기술특례상장 보완책도 검토 - 전자신문",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjTGNwSGhrSHJOQ2pNRllmdlBPa2F0SHNJb2pHV2w4a1U0c1E0ZkF0elNXX3pyTFVUeWpRblpTUHREMG5lTEFKWEQ4cGl2UQ?oc=5",
+    "title": "코스닥 상폐 위기 100여개사 구제 전망…중기부, 기술특례상장 보완책도 검토 - 전자신문"
+  },
+  "summary": "뉴스: 코스닥 상폐 위기 100여개사 구제 전망…중기부, 기술특례상장 보완책도 검토 - 전자신문"
+}
