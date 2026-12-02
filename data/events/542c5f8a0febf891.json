@@ -1,0 +1,32 @@
+{
+  "event_id": "542c5f8a0febf891",
+  "event_type": "news_event",
+  "entity": {
+    "name": "[리포트 브리핑]NAVER, '잊고 ",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-02T21:02:40+00:00",
+  "event_date": "Wed, 21 Oc",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: [리포트 브리핑]NAVER, '잊고 있었던 두나무 합병' 목표가 400,000원 - 하나증",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41NXhBXzFzMDJxNlRxUThLY0dLTDc5dG1odEdHaXdUMlVVZFhSWkx6MXcwZFVlMjlQRXFZdzNvTjlka2dzZUVuS05GSS1HaHU1eU9yUHZISkkxNTNX?oc=5",
+    "title": "[리포트 브리핑]NAVER, '잊고 있었던 두나무 합병' 목표가 400,000원 - 하나증권 - 뉴스핌"
+  },
+  "summary": "뉴스: [리포트 브리핑]NAVER, '잊고 있었던 두나무 합병' 목표가 400,000원 - 하나증권 - 뉴스핌"
+}

@@ -1,0 +1,32 @@
+{
+  "event_id": "656b9efdc29b20af",
+  "event_type": "news_event",
+  "entity": {
+    "name": "코넥스서 코스닥, 상장 후 유지…또 ",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-02T21:02:40+00:00",
+  "event_date": "Tue, 01 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 코넥스서 코스닥, 상장 후 유지…또 다른 시험대 [경기·인천 코스닥을 묻다④] - 경기일보",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oQXNQZ1pYTXdsdVJyZnR0QlRGQzVKZmh5MzBJclc0VUNzOFB6LUJmUXkwTHlESmw1MDh1UTRERnlUOERtZmNZZkN2S1FVY1dYTEQyRDRsb3MyVHc?oc=5",
+    "title": "코넥스서 코스닥, 상장 후 유지…또 다른 시험대 [경기·인천 코스닥을 묻다④] - 경기일보"
+  },
+  "summary": "뉴스: 코넥스서 코스닥, 상장 후 유지…또 다른 시험대 [경기·인천 코스닥을 묻다④] - 경기일보"
+}

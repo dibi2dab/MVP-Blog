@@ -1,0 +1,32 @@
+{
+  "event_id": "6d53511563340d82",
+  "event_type": "news_event",
+  "entity": {
+    "name": "코스닥 상장사 임원이 내부정보 흘렸다",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-02T21:02:40+00:00",
+  "event_date": "Wed, 02 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 코스닥 상장사 임원이 내부정보 흘렸다…수백억 꿀꺽한 일당 적발(종합) - 노컷뉴스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xUUZmZlljZk9DRWFUcklUV09UenJGTHlmRlh3NXQwNjQ1WTFabU5lZkkzN1ViYTlHcDFBeGZTbmQ1TXkzRHVubWE0U3dJTnR3UXc?oc=5",
+    "title": "코스닥 상장사 임원이 내부정보 흘렸다…수백억 꿀꺽한 일당 적발(종합) - 노컷뉴스"
+  },
+  "summary": "뉴스: 코스닥 상장사 임원이 내부정보 흘렸다…수백억 꿀꺽한 일당 적발(종합) - 노컷뉴스"
+}

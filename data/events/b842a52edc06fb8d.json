@@ -1,0 +1,32 @@
+{
+  "event_id": "b842a52edc06fb8d",
+  "event_type": "news_event",
+  "entity": {
+    "name": "코스닥社 임원이 PEF 임원에 인수정",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-02T21:02:40+00:00",
+  "event_date": "Wed, 02 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 코스닥社 임원이 PEF 임원에 인수정보 흘려…200억대 부당이득(종합2보) - 연합뉴스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XRTM0ME5XY0lmR3hDbkR6UUZvSldFdHNXakdiN09nRnNYQ01JekdkczVxSjkzZ3laWVMwOGlnN0p0TGlBU3FIUW83UnVLeF94NVNzTXFNNVhVMjjSAWBBVV95cUxQQWp2bDJNeEhpUWxTZHVyWlJ6M2hJTzkteHVxYWRXM3hMRjJKa194dzlNOUlmUHFxS0hnMnhPd1NkbGJuSERRZFFWZ2JQX2Z2S0VzOTEybTM1aF9hM3pwR0c?oc=5",
+    "title": "코스닥社 임원이 PEF 임원에 인수정보 흘려…200억대 부당이득(종합2보) - 연합뉴스"
+  },
+  "summary": "뉴스: 코스닥社 임원이 PEF 임원에 인수정보 흘려…200억대 부당이득(종합2보) - 연합뉴스"
+}

@@ -1,0 +1,32 @@
+{
+  "event_id": "cc3ea04e251758ea",
+  "event_type": "news_event",
+  "entity": {
+    "name": "코스닥 상장사 임원, M&A 정보 유",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-02T21:02:40+00:00",
+  "event_date": "Wed, 02 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 코스닥 상장사 임원, M&A 정보 유출…11명 200억대 부당이득 혐의 - 연합인포맥스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oWWxOdkNWaGNiOGFNTlNuWi1hSXcxNzE3b2sxOHg5SS1FM2NXTDFtMWlmNERTalpQd2xEVmo1UDNLajJNTm5xOHdBYWY0YjdmaU9fZVNaTDJoX1VlemJORU1sRUpFYmN1VnkwTE5UTEo?oc=5",
+    "title": "코스닥 상장사 임원, M&A 정보 유출…11명 200억대 부당이득 혐의 - 연합인포맥스"
+  },
+  "summary": "뉴스: 코스닥 상장사 임원, M&A 정보 유출…11명 200억대 부당이득 혐의 - 연합인포맥스"
+}

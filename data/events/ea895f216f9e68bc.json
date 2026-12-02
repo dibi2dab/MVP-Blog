@@ -1,0 +1,32 @@
+{
+  "event_id": "ea895f216f9e68bc",
+  "event_type": "news_event",
+  "entity": {
+    "name": "코스닥 상장 앞둔 마더스제약…“종합 ",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-02T21:02:40+00:00",
+  "event_date": "Wed, 02 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 코스닥 상장 앞둔 마더스제약…“종합 제약사 도약” - 전자신문",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pamNSN1ZrcC10NjBSSUdLT3pjdjloTG5zcnNJbEI1VnpWZWZneGwwTXJDZUVZSEJDMU1HUHRvM3c5akw5Q0p6SXVGOVBHQQ?oc=5",
+    "title": "코스닥 상장 앞둔 마더스제약…“종합 제약사 도약” - 전자신문"
+  },
+  "summary": "뉴스: 코스닥 상장 앞둔 마더스제약…“종합 제약사 도약” - 전자신문"
+}

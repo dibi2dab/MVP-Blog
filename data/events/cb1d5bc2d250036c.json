@@ -1,0 +1,32 @@
+{
+  "event_id": "cb1d5bc2d250036c",
+  "event_type": "news_event",
+  "entity": {
+    "name": "해줌, 코스닥 상장 초읽기...2개 ",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-02T21:02:40+00:00",
+  "event_date": "Wed, 02 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 해줌, 코스닥 상장 초읽기...2개 기관 사업모델평가서 모두 ‘A’ 등급 획득 - 전기신문",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VOGs0ZmxLSjdvYzZlZUJjSkpGcFBCeUpndHI5OVlla3JHbHZJeTdvMUctbU40SkVyWDE3ZzRnTW1lNU9UdlY4QTZoMnNzeUFSamJHOFpuX1J1TFFEVTRaUTRZRXY3WmI5aFM4S2tDb1jSAXBBVV95cUxNVThrNGZsS0o3b2M2ZWVCY0pKRnBQQnlKZ3RyOTlZZWtyR2x2SXk3bzFHLW1ONEpFclgxN2c0Z01tZTVPVHZWOEE2aDJzc3lBUmpiRzhabl9SdUxRRFU0WlE0WUV2N1piOWhTOEtrQ29Y?oc=5",
+    "title": "해줌, 코스닥 상장 초읽기...2개 기관 사업모델평가서 모두 ‘A’ 등급 획득 - 전기신문"
+  },
+  "summary": "뉴스: 해줌, 코스닥 상장 초읽기...2개 기관 사업모델평가서 모두 ‘A’ 등급 획득 - 전기신문"
+}

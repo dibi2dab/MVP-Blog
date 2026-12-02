@@ -1,0 +1,32 @@
+{
+  "event_id": "dde39a8adce5010a",
+  "event_type": "news_event",
+  "entity": {
+    "name": "마더스제약, 코스닥 상장 발판 OTC",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-02T21:02:40+00:00",
+  "event_date": "Wed, 02 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 마더스제약, 코스닥 상장 발판 OTC·신약개발로 영역 확대 - 메디칼타임즈",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05dWVXdWdkVjBWUEhqN3lVNDhRMGhORmtMMzQtWUlUdXlnWm1GdjBScWdUS0ViTHc0V0huQ3Q5SjZVMXpXRUxBYzVfYk4tQjdmVm8ybnRZQm1BZGpvTjJWQW9NcHV1ZWZsX1JuTEQwODk?oc=5",
+    "title": "마더스제약, 코스닥 상장 발판 OTC·신약개발로 영역 확대 - 메디칼타임즈"
+  },
+  "summary": "뉴스: 마더스제약, 코스닥 상장 발판 OTC·신약개발로 영역 확대 - 메디칼타임즈"
+}
