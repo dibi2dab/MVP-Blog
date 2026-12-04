@@ -1,0 +1,32 @@
+{
+  "event_id": "1ab9212eb7de50a8",
+  "event_type": "news_event",
+  "entity": {
+    "name": "급락장에 코스닥 상장 유지 ‘비상’…",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-04T00:42:24+00:00",
+  "event_date": "Fri, 27 No",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 급락장에 코스닥 상장 유지 ‘비상’… 11월에만 34곳 ‘퇴출 경고’ - Chosunbiz",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc2N0akhHeFp3OTN4ODh6Y2hhTUNQUTlIWUl0bTJ0OGV3ZTI2RUVmbTN1VjZJMllobHdVaDItQUpISThOdlFQd0tYZHFEdG51Z2lYdVNQM1JRaHhrQ2U3aS1QZGdJejQ4VVpYTmd6R1BxVzFYVmNJZlk4eFdzT2NvUTNQVWx4bzBu0gGcAUFVX3lxTE1jNnVMVk1CT1lSWFdHRDRLU0VtaW1VVmNSTm1ham9ObldkQm54VnFOZ0dUNlhqal9lRXZfaVNKVUZTMEZCd2x6dGdNWnA1dWxRcWxIeVBaeTdhQS0ta1g3OUZRS3p6c2VzQVhlUUZWeUxzNmlFUC1SRWFOeHhMWmo5OEZjMXNfQll6SnYyX2VLV0xXd0hyakNOODN2dA?oc=5",
+    "title": "급락장에 코스닥 상장 유지 ‘비상’… 11월에만 34곳 ‘퇴출 경고’ - Chosunbiz"
+  },
+  "summary": "뉴스: 급락장에 코스닥 상장 유지 ‘비상’… 11월에만 34곳 ‘퇴출 경고’ - Chosunbiz"
+}

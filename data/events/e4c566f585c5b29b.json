@@ -1,0 +1,32 @@
+{
+  "event_id": "e4c566f585c5b29b",
+  "event_type": "news_event",
+  "entity": {
+    "name": "그로쓰리서치, 코스닥 상장사·기관투자",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-04T00:42:24+00:00",
+  "event_date": "Fri, 04 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 그로쓰리서치, 코스닥 상장사·기관투자자 연결...\"기업 분석 접점 확대\" - 팍스경제TV",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14T0VCdEdaS0NERVQ1OWloS3ZGSDRjWll2MTBCTGxDNTY0WHA4a01SRW9rV3F0d0c0aGV6ZGRpdFNYUHpZQjJSdnY3eUdVdUg1cnB4ZUlSRzlwYWRqbENMTVVQc2M1MWs?oc=5",
+    "title": "그로쓰리서치, 코스닥 상장사·기관투자자 연결...\"기업 분석 접점 확대\" - 팍스경제TV"
+  },
+  "summary": "뉴스: 그로쓰리서치, 코스닥 상장사·기관투자자 연결...\"기업 분석 접점 확대\" - 팍스경제TV"
+}

@@ -1,0 +1,32 @@
+{
+  "event_id": "13999133cb69088b",
+  "event_type": "news_event",
+  "entity": {
+    "name": "[창업도시 제주] 1호 샌드박스서 코",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-04T00:42:24+00:00",
+  "event_date": "Thu, 03 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: [창업도시 제주] 1호 샌드박스서 코스닥 상장까지…제주서 실증 마치고 세계로 - 뉴시스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtbDJ6RHY4cXljUDR6QjZ4V0VBc255QTVjZkxkZXBSVHZucUFZZWJmMlNCOUlzVlFMQ01YelFyeGo2SGg3emJTY21FVnQ2VXZDNXE5Q0JUeDA2UnZrUjU3YdIBeEFVX3lxTE9NVkpub1RmQXJabjlXLW9ydDNaNUFpQlJSWHZOY2ZCdE5oZW5hWUhzLVdHX21TanFadFVQS1lKVEFPSjAtRHMxaHN0M3hueFdHblhtQTJLYzNjQjBzcWNqUWs3M3VvVVBEU01yNkVDZ1EwTWxRZXhCVQ?oc=5",
+    "title": "[창업도시 제주] 1호 샌드박스서 코스닥 상장까지…제주서 실증 마치고 세계로 - 뉴시스"
+  },
+  "summary": "뉴스: [창업도시 제주] 1호 샌드박스서 코스닥 상장까지…제주서 실증 마치고 세계로 - 뉴시스"
+}

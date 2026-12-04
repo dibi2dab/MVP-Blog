@@ -1,0 +1,32 @@
+{
+  "event_id": "ca4b5d92e725c43e",
+  "event_type": "news_event",
+  "entity": {
+    "name": "제논, 코스닥 상장 문 앞…AI 데이",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-04T00:42:24+00:00",
+  "event_date": "Thu, 03 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 제논, 코스닥 상장 문 앞…AI 데이터센터·에이전트·피지컬 AI로 성장 가속 - 인공지능신",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MOEtFd0FSeXRCTUx1ZlpueHlncXY5dWxyTG9TVzlYU2lnVzdsWC1ycGV1NWpyZ0NQeFMxbUJTS0VwRGk2c1g3d2ZUelZOOXMzVWZVMEUzeVM4OGt4VlRXX2NtV1hNdUk?oc=5",
+    "title": "제논, 코스닥 상장 문 앞…AI 데이터센터·에이전트·피지컬 AI로 성장 가속 - 인공지능신문"
+  },
+  "summary": "뉴스: 제논, 코스닥 상장 문 앞…AI 데이터센터·에이전트·피지컬 AI로 성장 가속 - 인공지능신문"
+}

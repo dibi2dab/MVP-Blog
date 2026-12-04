@@ -1,0 +1,32 @@
+{
+  "event_id": "b4f39066963487d2",
+  "event_type": "news_event",
+  "entity": {
+    "name": "디아이,삼성·SK하이닉스 쌍끌이 수주",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-04T00:42:24+00:00",
+  "event_date": "Wed, 02 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 디아이,삼성·SK하이닉스 쌍끌이 수주에 '실적 UP'…\"주가 조정은 저가 매수 기회\" - ",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OcEJqN1BvWjNhWmZlLV84MVk3Rko2Q0hHRFUza1hVTWFndDBJR2VIckdBcklRWFhrYzBuajJONk1hM05DcWxIRGgwUlo1YVZveGIwLW5KTVhiUkFjZEc4VjU1bEQ4bmwtU0s2dUtIZGFBUQ?oc=5",
+    "title": "디아이,삼성·SK하이닉스 쌍끌이 수주에 '실적 UP'…\"주가 조정은 저가 매수 기회\" - 프라임경제"
+  },
+  "summary": "뉴스: 디아이,삼성·SK하이닉스 쌍끌이 수주에 '실적 UP'…\"주가 조정은 저가 매수 기회\" - 프라임경제"
+}

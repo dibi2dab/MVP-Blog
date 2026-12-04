@@ -1,0 +1,32 @@
+{
+  "event_id": "0ad94a015355eccc",
+  "event_type": "news_event",
+  "entity": {
+    "name": "제논, 코스닥 상장 추진…AI 플랫폼",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-04T00:42:24+00:00",
+  "event_date": "Thu, 03 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 제논, 코스닥 상장 추진…AI 플랫폼 키우고 자체 데이터센터 구축 - 파이낸셜뉴스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mSkhwb2lQNldCTTFjVS1UdjlLVGNsM1VjVXdZNldEVzRRSlpLTUwyN3Y1N2Qwd1YxaXowZjVEOXVsdVhOYkFtbXFuMUxrb0xSV1hNSl9ucV81QQ?oc=5",
+    "title": "제논, 코스닥 상장 추진…AI 플랫폼 키우고 자체 데이터센터 구축 - 파이낸셜뉴스"
+  },
+  "summary": "뉴스: 제논, 코스닥 상장 추진…AI 플랫폼 키우고 자체 데이터센터 구축 - 파이낸셜뉴스"
+}

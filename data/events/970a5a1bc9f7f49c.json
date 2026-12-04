@@ -1,0 +1,32 @@
+{
+  "event_id": "970a5a1bc9f7f49c",
+  "event_type": "news_event",
+  "entity": {
+    "name": "신영스팩12호 코스닥 상장 첫날 주가",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-04T00:42:24+00:00",
+  "event_date": "Thu, 03 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 신영스팩12호 코스닥 상장 첫날 주가 장중 공모가보다 6%대 내려 - 비즈니스포스트",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1acnVkNUczXy1keC0xUDNXUEVsNGJBVHBVVF9aTTBFbHBnUTVuZVBzN2tJSXZtRHJhb2VZcHJVRE56TzUyUHVNZTkwMWxkbDRYY3dfX0c2QWNfd0dXaTUzRVh1ZFRIbkU0WjdlWG9ZSlZGdEU?oc=5",
+    "title": "신영스팩12호 코스닥 상장 첫날 주가 장중 공모가보다 6%대 내려 - 비즈니스포스트"
+  },
+  "summary": "뉴스: 신영스팩12호 코스닥 상장 첫날 주가 장중 공모가보다 6%대 내려 - 비즈니스포스트"
+}

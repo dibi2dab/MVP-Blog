@@ -7,26 +7,6 @@
     "currency": "KRW",
     "bars": [
       {
-        "date": "2026-07-23",
-        "open": 217000.0,
-        "high": 227000.0,
-        "low": 217000.0,
-        "close": 225000.0,
-        "volume": 63084,
-        "amount": null,
-        "change_pct": 3.21
-      },
-      {
-        "date": "2026-07-24",
-        "open": 223500.0,
-        "high": 231000.0,
-        "low": 220000.0,
-        "close": 228000.0,
-        "volume": 63403,
-        "amount": null,
-        "change_pct": 1.33
-      },
-      {
         "date": "2026-07-27",
         "open": 229500.0,
         "high": 235000.0,
@@ -905,13 +885,33 @@
         "volume": 65473,
         "amount": null,
         "change_pct": 1.62
+      },
+      {
+        "date": "2026-12-03",
+        "open": 187800.0,
+        "high": 190800.0,
+        "low": 185000.0,
+        "close": 189000.0,
+        "volume": 72290,
+        "amount": null,
+        "change_pct": 0.16
+      },
+      {
+        "date": "2026-12-04",
+        "open": 189000.0,
+        "high": 190900.0,
+        "low": 186400.0,
+        "close": 186800.0,
+        "volume": 11211,
+        "amount": null,
+        "change_pct": -1.16
       }
     ],
-    "fetched_at": "2026-12-02T21:02:33+00:00",
+    "fetched_at": "2026-12-04T00:42:15+00:00",
     "source_id": "naver.stock"
   },
   "foreign_net_buy": null,
   "institution_net_buy": null,
-  "generated_at": "2026-12-02T21:02:33+00:00",
+  "generated_at": "2026-12-04T00:42:15+00:00",
   "source_id": "naver.stock"
 }
