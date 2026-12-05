@@ -899,19 +899,19 @@
       {
         "date": "2026-12-04",
         "open": 207500.0,
-        "high": 209500.0,
-        "low": 203000.0,
-        "close": 208500.0,
-        "volume": 3691879,
+        "high": 210500.0,
+        "low": 188400.0,
+        "close": 190900.0,
+        "volume": 26062392,
         "amount": null,
-        "change_pct": 4.25
+        "change_pct": -4.55
       }
     ],
-    "fetched_at": "2026-12-04T00:42:11+00:00",
+    "fetched_at": "2026-12-05T07:02:33+00:00",
     "source_id": "naver.stock"
   },
   "foreign_net_buy": null,
   "institution_net_buy": null,
-  "generated_at": "2026-12-04T00:42:11+00:00",
+  "generated_at": "2026-12-05T07:02:33+00:00",
   "source_id": "naver.stock"
 }

@@ -1,0 +1,32 @@
+{
+  "event_id": "e0e712e83b54919d",
+  "event_type": "news_event",
+  "entity": {
+    "name": "적대적 인수부터 회생기업까지…코스닥 ",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-05T07:02:46+00:00",
+  "event_date": "Fri, 04 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 적대적 인수부터 회생기업까지…코스닥 바이오, M&A 승부수 - 데일리한국",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8teWFHU05SQ3VpbHpwQTVDbmJDVzhkS0o5UUpGdEdfVzRCUUwwMl95LVFodXEtX09ZZndvNS1uRFFwaHljTk1LckE2d2JiNWNNTkI4c2FYZUkzeDRaVktiTE9aa0dIR013VXZtUXlid9IBc0FVX3lxTE4yRWJvTTlNaUVSdFhoSjRlV1VmbmZibEtDb0Q4RGZXTGFCZU81Q0FMQS1rRlY0UnV0UXd1UWRKZDY0bjVPUm1IQUUxUDF1WEJab0R6UzNLa2dGeXVBU2lXLWJ4a2h6dWRRa0pUUTkyQTBVN3c?oc=5",
+    "title": "적대적 인수부터 회생기업까지…코스닥 바이오, M&A 승부수 - 데일리한국"
+  },
+  "summary": "뉴스: 적대적 인수부터 회생기업까지…코스닥 바이오, M&A 승부수 - 데일리한국"
+}

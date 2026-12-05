@@ -1,0 +1,32 @@
+{
+  "event_id": "815139ca89c5b9f4",
+  "event_type": "news_event",
+  "entity": {
+    "name": "Modexus 주가, 삼성전자 150",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-05T07:02:46+00:00",
+  "event_date": "Sat, 05 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: Modexus 주가, 삼성전자 150억 달러 인수설에 62% 급등 - Investing.c",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Rb2VydDhMbTJtWmZQVXhJanJ1MGJJVi1JWkloUkgzSnVReFhPZ0hzWGlma0h2bDRFd2twR3daRml1LVJaSWpTZ0xrQlg4WGtkUnpBRm1LdnlrWkFTVENSNlltZ0s3a3ZidDBsN25nUF8?oc=5",
+    "title": "Modexus 주가, 삼성전자 150억 달러 인수설에 62% 급등 - Investing.com 한국어"
+  },
+  "summary": "뉴스: Modexus 주가, 삼성전자 150억 달러 인수설에 62% 급등 - Investing.com 한국어"
+}

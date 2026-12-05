@@ -1,0 +1,32 @@
+{
+  "event_id": "3b162d22814b1a00",
+  "event_type": "news_event",
+  "entity": {
+    "name": "이노보테라퓨틱스 코스닥 상장철회…11",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-05T07:02:46+00:00",
+  "event_date": "Fri, 04 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 이노보테라퓨틱스 코스닥 상장철회…11월 이후 7번째 상장 철회 - 머니투데이",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oU0FfQ1FHcFNsRkJUMWtfUVJWdXpDOTgwRE56SnpIRVZ1bkhZZC1SVGc1NHh6N29XUHJ5Qy1RdkNNd0VEQmtqZ2s0Wk9qTkhrSEEzd2pjY0dOd0M5M2R3R0x6MFA5Z1Ft0gFuQVVfeXFMTTk4VjRBWFo0T01wSFR1cGFLRXZpZFlmZElQMTRJYWRvLVM0Z1EzdUtBbzVrSE0wcWdCYTlxUzQxUXdONlFEZHRJQXNlbDZxbkRCaTM1bWpnaWNXN2VWc04yN3lqc3V5dmhLblhyQmc?oc=5",
+    "title": "이노보테라퓨틱스 코스닥 상장철회…11월 이후 7번째 상장 철회 - 머니투데이"
+  },
+  "summary": "뉴스: 이노보테라퓨틱스 코스닥 상장철회…11월 이후 7번째 상장 철회 - 머니투데이"
+}

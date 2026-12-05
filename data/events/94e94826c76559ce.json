@@ -1,0 +1,31 @@
+{
+  "event_id": "94e94826c76559ce",
+  "event_type": "stock_crash",
+  "entity": {
+    "name": "HD현대중공업",
+    "ticker": "329180",
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-05T07:02:46+00:00",
+  "event_date": "2026-12-04",
+  "event_score": 3,
+  "evidence_score": 3,
+  "publication_type": "B",
+  "reasons": [
+    {
+      "code": "price_down_5",
+      "label": "주가 -5% 이상",
+      "score_contribution": 3,
+      "detail": ""
+    }
+  ],
+  "related_sources": [],
+  "status": "verified",
+  "evidence": {
+    "latest_change_pct": -0.06593406593406594,
+    "volume_ratio": 1.1221204682477661,
+    "latest_amount": null
+  },
+  "summary": "HD현대중공업 주가 변동 -0.06593406593406594% / 거래량 비율 1.1221204682477661"
+}

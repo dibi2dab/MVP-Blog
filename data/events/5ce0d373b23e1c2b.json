@@ -1,0 +1,32 @@
+{
+  "event_id": "5ce0d373b23e1c2b",
+  "event_type": "news_event",
+  "entity": {
+    "name": "[HIT알공] 이노보테라퓨틱스 \"가치",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-05T07:02:46+00:00",
+  "event_date": "Fri, 04 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: [HIT알공] 이노보테라퓨틱스 \"가치 평가 어려워\" 코스닥 상장 철회 - 히트뉴스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NRWxMUnY3VDBnRFJRc3hKNnROb095NnMtVVE3ZzF3R1VxdlJIZzR1WGNTQnlxWGdRMkhhTTVfNkRkWWw5UnlsWk45MzFNbWhZYVpvV0xJdE1ORW5GUDQxUVl5enJUTGNpR2Nj?oc=5",
+    "title": "[HIT알공] 이노보테라퓨틱스 \"가치 평가 어려워\" 코스닥 상장 철회 - 히트뉴스"
+  },
+  "summary": "뉴스: [HIT알공] 이노보테라퓨틱스 \"가치 평가 어려워\" 코스닥 상장 철회 - 히트뉴스"
+}
