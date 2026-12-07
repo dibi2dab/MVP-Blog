@@ -1,0 +1,32 @@
+{
+  "event_id": "5d0f191481964529",
+  "event_type": "news_event",
+  "entity": {
+    "name": "마더스제약, 코스닥 상장 철회…제약·",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-07T07:25:23+00:00",
+  "event_date": "Mon, 07 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 마더스제약, 코스닥 상장 철회…제약·바이오 IPO 한파 장기화되나 - 팜이데일리",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92blVIUXJBc2U4QkJBVUJuR0l5UENKYlc2SDlsQ3J1TFVPVWE4RDlheTY3cGdKSGNNcnBqdkVSSVAxeUViQ3NEVXEydFZjdmdVLVF5aE1Icjl4Y1FDUUxrbWdsQlFiVkwzbjNSUlN3?oc=5",
+    "title": "마더스제약, 코스닥 상장 철회…제약·바이오 IPO 한파 장기화되나 - 팜이데일리"
+  },
+  "summary": "뉴스: 마더스제약, 코스닥 상장 철회…제약·바이오 IPO 한파 장기화되나 - 팜이데일리"
+}

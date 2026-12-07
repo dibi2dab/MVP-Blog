@@ -1,0 +1,32 @@
+{
+  "event_id": "7e7496e94e67dd9c",
+  "event_type": "news_event",
+  "entity": {
+    "name": "흑자 제약사도 못 넘은 공모주 한파…",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-07T07:25:23+00:00",
+  "event_date": "Mon, 07 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 흑자 제약사도 못 넘은 공모주 한파… 마더스제약, 코스닥 상장 철회 - Chosunbiz",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOXk1SV9vMkxDSURJRktveFRyaFNSZVNXT3FiMXFHSTdZWkNwRXR5LXlRQ25GVFFPU1E3SDBNbEJmVk5xNkVYTEpzbzlOMXJEUmprT3VEeXVlY0Nnd2wtMG1FNU9vWU9aclNZUV84eFpDM01SZHlnT0FjSHU5dExjZ1JJZzM2SUXSAZsBQVVfeXFMTUpNcHQzYWdadG1hbzZQSXVzRjZkNXNfZGFHQ2Nzcy1GNWd2SHJWSXJYY21wMkt5R0VLcDBucVUzWlhVU3Y2SThqSzAwWFY2ZWkwVWlPRjllWlBmSE5FdHdpUS1Gdjl0MGszN09ScHpaenBoTmJ3bi1Ja0NTLUljT0hETHNEUG41c21oQUtndUZ2cnNwZVhvUkFMb1E?oc=5",
+    "title": "흑자 제약사도 못 넘은 공모주 한파… 마더스제약, 코스닥 상장 철회 - Chosunbiz"
+  },
+  "summary": "뉴스: 흑자 제약사도 못 넘은 공모주 한파… 마더스제약, 코스닥 상장 철회 - Chosunbiz"
+}

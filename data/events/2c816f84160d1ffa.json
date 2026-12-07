@@ -1,0 +1,32 @@
+{
+  "event_id": "2c816f84160d1ffa",
+  "event_type": "news_event",
+  "entity": {
+    "name": "셀트리온-헬스케어 합병, ‘주식매수청",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-07T07:25:23+00:00",
+  "event_date": "Sat, 05 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 셀트리온-헬스케어 합병, ‘주식매수청구권’ 관문 넘을까 - 증권플러스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3NHhNVjdKS0c2Q2gyVVYwRjhLYVlLTERRdEMyNkhiVXlzZG9PRU8zSXVqUUFDWU1RcWZGN0NyMGdSelV1dHU2R1doTlpUMzRjaHN4ZkFsQQ?oc=5",
+    "title": "셀트리온-헬스케어 합병, ‘주식매수청구권’ 관문 넘을까 - 증권플러스"
+  },
+  "summary": "뉴스: 셀트리온-헬스케어 합병, ‘주식매수청구권’ 관문 넘을까 - 증권플러스"
+}

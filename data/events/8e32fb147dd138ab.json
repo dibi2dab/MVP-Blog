@@ -1,0 +1,32 @@
+{
+  "event_id": "8e32fb147dd138ab",
+  "event_type": "news_event",
+  "entity": {
+    "name": "마더스제약, 코스닥 상장 철회 - 히",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-07T07:25:23+00:00",
+  "event_date": "Mon, 07 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 마더스제약, 코스닥 상장 철회 - 히트뉴스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XNVVQRnVuS19kcFpOTGNZcTJFd2NCU29mS09yLWFLUTVwXzg2d1hwclNSN1hGbF9yNXY2V1dRZFBHM1ljZFhPdnRIa3lUVWlTS25tT05VRXRXYXY2MWc2N1YtRXIxTVp4STlJ?oc=5",
+    "title": "마더스제약, 코스닥 상장 철회 - 히트뉴스"
+  },
+  "summary": "뉴스: 마더스제약, 코스닥 상장 철회 - 히트뉴스"
+}

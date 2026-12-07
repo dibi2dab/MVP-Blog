@@ -1,0 +1,32 @@
+{
+  "event_id": "7ddf8853ab543b39",
+  "event_type": "news_event",
+  "entity": {
+    "name": "“삼성전자 목표가 30만원 유지”…다",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-07T07:25:23+00:00",
+  "event_date": "Mon, 07 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: “삼성전자 목표가 30만원 유지”…다올證 “20조원대 美 냉각업체 인수 긍정적” - 디지털",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xM3pPT2g1UGtwVFo1LTVQYVo3RXFScW5ibkQ3Vzl4czc3ZEQ2SFhnYk1ka1NrWGR5N09mZnRnQ2RxaGkzY2JGeGRGRDhwNFNGNHBXWTdOUXRPdzY3cFZHTGFWRlY?oc=5",
+    "title": "“삼성전자 목표가 30만원 유지”…다올證 “20조원대 美 냉각업체 인수 긍정적” - 디지털데일리"
+  },
+  "summary": "뉴스: “삼성전자 목표가 30만원 유지”…다올證 “20조원대 美 냉각업체 인수 긍정적” - 디지털데일리"
+}

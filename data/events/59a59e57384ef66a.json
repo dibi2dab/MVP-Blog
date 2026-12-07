@@ -1,0 +1,32 @@
+{
+  "event_id": "59a59e57384ef66a",
+  "event_type": "news_event",
+  "entity": {
+    "name": "마더스제약, 코스닥 상장 철회…\"수요",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-07T07:25:23+00:00",
+  "event_date": "Mon, 07 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 마더스제약, 코스닥 상장 철회…\"수요예측 실패\" - 뉴시스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfUmRJZnBNRzFYRHpWOGY1QUFUQS05MExvRGtucXVQYnZOY1p5T183MFZ2RjF1RFF2M3VaUThRd0p3akRNRU9HYW9yb0hOWDFBb2I0cnlRQkM5dWJ0S2Q5RdIBeEFVX3lxTE5pbzlPTGFMVGk4emdES0o4SVU5TFdpWVRBSk1YdlcybUhVLTJGSXJMc3EyQ0FiT3pxSmUyd0JfbllIQmVRRTZiaDZhY1I5aGNEd002V0haUGw1Sng0QU1tc0RwVkdneFh1bGY3N2NvVkR2Q2k5RnZMcA?oc=5",
+    "title": "마더스제약, 코스닥 상장 철회…\"수요예측 실패\" - 뉴시스"
+  },
+  "summary": "뉴스: 마더스제약, 코스닥 상장 철회…\"수요예측 실패\" - 뉴시스"
+}

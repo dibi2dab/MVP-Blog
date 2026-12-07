@@ -1,0 +1,32 @@
+{
+  "event_id": "9c6c56b07b75d618",
+  "event_type": "news_event",
+  "entity": {
+    "name": "마더스제약, '수요예측 문턱' 코스닥",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-07T07:25:23+00:00",
+  "event_date": "Mon, 07 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 마더스제약, '수요예측 문턱' 코스닥 상장 \"철회\" - 바이오스펙테이터",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4dkFfOGtWU19rVlp2Q0xzN1pEYkVuYkx3blE0eUVrYnNhSjVHaXJwS3BiaWRxZWlpRjg4YnNjd0hwNS1HWXVkMTBvbWtyaS12QU83Sk9pdw?oc=5",
+    "title": "마더스제약, '수요예측 문턱' 코스닥 상장 \"철회\" - 바이오스펙테이터"
+  },
+  "summary": "뉴스: 마더스제약, '수요예측 문턱' 코스닥 상장 \"철회\" - 바이오스펙테이터"
+}

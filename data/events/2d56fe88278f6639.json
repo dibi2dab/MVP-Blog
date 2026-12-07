@@ -1,0 +1,32 @@
+{
+  "event_id": "2d56fe88278f6639",
+  "event_type": "news_event",
+  "entity": {
+    "name": "데스틴파워, 22일 코스닥 상장…\"A",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-07T07:25:23+00:00",
+  "event_date": "Mon, 07 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 데스틴파워, 22일 코스닥 상장…\"AI 데이터센터·글로벌ESS 시장 공략\" - 파이낸셜뉴스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fODBxOHpzdHYxRjA2VmtaSU5RQmQ0SktOYk81NmNVczVxZEtqclZrRnF3MHM4Z1NLN1FQRGt4NTNLRDhSa0U2NUpjNzJRandkSWo4XzREYVk2QQ?oc=5",
+    "title": "데스틴파워, 22일 코스닥 상장…\"AI 데이터센터·글로벌ESS 시장 공략\" - 파이낸셜뉴스"
+  },
+  "summary": "뉴스: 데스틴파워, 22일 코스닥 상장…\"AI 데이터센터·글로벌ESS 시장 공략\" - 파이낸셜뉴스"
+}
