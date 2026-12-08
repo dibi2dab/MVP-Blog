@@ -1,0 +1,1652 @@
+{
+  "event": {
+    "event_id": "905b50a7d1cb240e",
+    "event_type": "stock_surge",
+    "entity": {
+      "name": "포스코퓨처엠",
+      "ticker": "003670",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    "detected_at": "2026-12-08T10:33:50+00:00",
+    "event_date": "2026-12-08",
+    "event_score": 3,
+    "evidence_score": 0,
+    "publication_type": "",
+    "reasons": [
+      {
+        "code": "price_up_5",
+        "label": "주가 +5% 이상",
+        "score_contribution": 3,
+        "detail": ""
+      }
+    ],
+    "related_sources": [],
+    "status": "researching",
+    "evidence": {
+      "latest_change_pct": 0.07449856733524356,
+      "volume_ratio": 1.435445493536214,
+      "latest_amount": null
+    },
+    "summary": "포스코퓨처엠 주가 변동 0.07449856733524356% / 거래량 비율 1.435445493536214"
+  },
+  "entity": {
+    "name": "포스코퓨처엠",
+    "ticker": "003670",
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "packet_id": "packet_905b50a7d1cb240e",
+  "market_data": {
+    "ticker": "003670",
+    "name": "포스코퓨처엠",
+    "price_series": {
+      "ticker": "003670",
+      "name": "포스코퓨처엠",
+      "currency": "KRW",
+      "bars": [
+        {
+          "date": "2026-07-29",
+          "open": 132900.0,
+          "high": 134500.0,
+          "low": 115400.0,
+          "close": 122100.0,
+          "volume": 362830,
+          "amount": null,
+          "change_pct": -8.13
+        },
+        {
+          "date": "2026-07-30",
+          "open": 114800.0,
+          "high": 136500.0,
+          "low": 114700.0,
+          "close": 130200.0,
+          "volume": 544213,
+          "amount": null,
+          "change_pct": 6.63
+        },
+        {
+          "date": "2026-07-31",
+          "open": 134700.0,
+          "high": 139300.0,
+          "low": 129000.0,
+          "close": 137700.0,
+          "volume": 415736,
+          "amount": null,
+          "change_pct": 5.76
+        },
+        {
+          "date": "2026-08-03",
+          "open": 134300.0,
+          "high": 140600.0,
+          "low": 129600.0,
+          "close": 136800.0,
+          "volume": 295681,
+          "amount": null,
+          "change_pct": -0.65
+        },
+        {
+          "date": "2026-08-04",
+          "open": 138100.0,
+          "high": 143200.0,
+          "low": 136300.0,
+          "close": 142800.0,
+          "volume": 183174,
+          "amount": null,
+          "change_pct": 4.39
+        },
+        {
+          "date": "2026-08-05",
+          "open": 147200.0,
+          "high": 148000.0,
+          "low": 144100.0,
+          "close": 146200.0,
+          "volume": 139772,
+          "amount": null,
+          "change_pct": 2.38
+        },
+        {
+          "date": "2026-08-06",
+          "open": 146000.0,
+          "high": 151000.0,
+          "low": 142900.0,
+          "close": 147500.0,
+          "volume": 189359,
+          "amount": null,
+          "change_pct": 0.89
+        },
+        {
+          "date": "2026-08-07",
+          "open": 168800.0,
+          "high": 168800.0,
+          "low": 150200.0,
+          "close": 155800.0,
+          "volume": 970544,
+          "amount": null,
+          "change_pct": 5.63
+        },
+        {
+          "date": "2026-08-10",
+          "open": 155900.0,
+          "high": 166000.0,
+          "low": 152200.0,
+          "close": 165500.0,
+          "volume": 494259,
+          "amount": null,
+          "change_pct": 6.23
+        },
+        {
+          "date": "2026-08-11",
+          "open": 163300.0,
+          "high": 164400.0,
+          "low": 156800.0,
+          "close": 156900.0,
+          "volume": 286770,
+          "amount": null,
+          "change_pct": -5.2
+        },
+        {
+          "date": "2026-08-12",
+          "open": 157500.0,
+          "high": 161900.0,
+          "low": 155100.0,
+          "close": 160000.0,
+          "volume": 251317,
+          "amount": null,
+          "change_pct": 1.98
+        },
+        {
+          "date": "2026-08-13",
+          "open": 160700.0,
+          "high": 167900.0,
+          "low": 159000.0,
+          "close": 165900.0,
+          "volume": 375509,
+          "amount": null,
+          "change_pct": 3.69
+        },
+        {
+          "date": "2026-08-14",
+          "open": 166500.0,
+          "high": 171400.0,
+          "low": 163100.0,
+          "close": 170500.0,
+          "volume": 244914,
+          "amount": null,
+          "change_pct": 2.77
+        },
+        {
+          "date": "2026-08-18",
+          "open": 169700.0,
+          "high": 170900.0,
+          "low": 159000.0,
+          "close": 160400.0,
+          "volume": 297534,
+          "amount": null,
+          "change_pct": -5.92
+        },
+        {
+          "date": "2026-08-19",
+          "open": 154800.0,
+          "high": 161600.0,
+          "low": 153300.0,
+          "close": 160300.0,
+          "volume": 189626,
+          "amount": null,
+          "change_pct": -0.06
+        },
+        {
+          "date": "2026-08-20",
+          "open": 162200.0,
+          "high": 168700.0,
+          "low": 161800.0,
+          "close": 163300.0,
+          "volume": 242384,
+          "amount": null,
+          "change_pct": 1.87
+        },
+        {
+          "date": "2026-08-21",
+          "open": 159000.0,
+          "high": 159100.0,
+          "low": 154000.0,
+          "close": 154900.0,
+          "volume": 230420,
+          "amount": null,
+          "change_pct": -5.14
+        },
+        {
+          "date": "2026-08-24",
+          "open": 158000.0,
+          "high": 173700.0,
+          "low": 158000.0,
+          "close": 170900.0,
+          "volume": 578440,
+          "amount": null,
+          "change_pct": 10.33
+        },
+        {
+          "date": "2026-08-25",
+          "open": 168400.0,
+          "high": 169900.0,
+          "low": 161700.0,
+          "close": 167800.0,
+          "volume": 263852,
+          "amount": null,
+          "change_pct": -1.81
+        },
+        {
+          "date": "2026-08-26",
+          "open": 167500.0,
+          "high": 169500.0,
+          "low": 163200.0,
+          "close": 168700.0,
+          "volume": 167777,
+          "amount": null,
+          "change_pct": 0.54
+        },
+        {
+          "date": "2026-08-27",
+          "open": 170400.0,
+          "high": 186900.0,
+          "low": 170200.0,
+          "close": 184000.0,
+          "volume": 659763,
+          "amount": null,
+          "change_pct": 9.07
+        },
+        {
+          "date": "2026-08-28",
+          "open": 181100.0,
+          "high": 188800.0,
+          "low": 180100.0,
+          "close": 186300.0,
+          "volume": 320655,
+          "amount": null,
+          "change_pct": 1.25
+        },
+        {
+          "date": "2026-08-31",
+          "open": 184700.0,
+          "high": 201000.0,
+          "low": 183200.0,
+          "close": 200500.0,
+          "volume": 811603,
+          "amount": null,
+          "change_pct": 7.62
+        },
+        {
+          "date": "2026-09-01",
+          "open": 197100.0,
+          "high": 198300.0,
+          "low": 189300.0,
+          "close": 191300.0,
+          "volume": 424790,
+          "amount": null,
+          "change_pct": -4.59
+        },
+        {
+          "date": "2026-09-02",
+          "open": 185300.0,
+          "high": 188800.0,
+          "low": 175600.0,
+          "close": 176000.0,
+          "volume": 317052,
+          "amount": null,
+          "change_pct": -8.0
+        },
+        {
+          "date": "2026-09-03",
+          "open": 180100.0,
+          "high": 187200.0,
+          "low": 174600.0,
+          "close": 183800.0,
+          "volume": 407968,
+          "amount": null,
+          "change_pct": 4.43
+        },
+        {
+          "date": "2026-09-04",
+          "open": 186000.0,
+          "high": 190100.0,
+          "low": 182200.0,
+          "close": 183600.0,
+          "volume": 248865,
+          "amount": null,
+          "change_pct": -0.11
+        },
+        {
+          "date": "2026-09-07",
+          "open": 183900.0,
+          "high": 184900.0,
+          "low": 180300.0,
+          "close": 182600.0,
+          "volume": 174554,
+          "amount": null,
+          "change_pct": -0.54
+        },
+        {
+          "date": "2026-09-08",
+          "open": 187900.0,
+          "high": 192500.0,
+          "low": 180600.0,
+          "close": 180600.0,
+          "volume": 279896,
+          "amount": null,
+          "change_pct": -1.1
+        },
+        {
+          "date": "2026-09-09",
+          "open": 180600.0,
+          "high": 192400.0,
+          "low": 180600.0,
+          "close": 192100.0,
+          "volume": 300257,
+          "amount": null,
+          "change_pct": 6.37
+        },
+        {
+          "date": "2026-09-10",
+          "open": 188100.0,
+          "high": 197300.0,
+          "low": 186600.0,
+          "close": 193000.0,
+          "volume": 429077,
+          "amount": null,
+          "change_pct": 0.47
+        },
+        {
+          "date": "2026-09-11",
+          "open": 186900.0,
+          "high": 189800.0,
+          "low": 184900.0,
+          "close": 185300.0,
+          "volume": 206653,
+          "amount": null,
+          "change_pct": -3.99
+        },
+        {
+          "date": "2026-09-14",
+          "open": 182100.0,
+          "high": 184300.0,
+          "low": 176000.0,
+          "close": 176900.0,
+          "volume": 197334,
+          "amount": null,
+          "change_pct": -4.53
+        },
+        {
+          "date": "2026-09-15",
+          "open": 180100.0,
+          "high": 192800.0,
+          "low": 177300.0,
+          "close": 189700.0,
+          "volume": 411846,
+          "amount": null,
+          "change_pct": 7.24
+        },
+        {
+          "date": "2026-09-16",
+          "open": 187500.0,
+          "high": 193900.0,
+          "low": 185700.0,
+          "close": 188600.0,
+          "volume": 294190,
+          "amount": null,
+          "change_pct": -0.58
+        },
+        {
+          "date": "2026-09-17",
+          "open": 188800.0,
+          "high": 189900.0,
+          "low": 181700.0,
+          "close": 184900.0,
+          "volume": 208999,
+          "amount": null,
+          "change_pct": -1.96
+        },
+        {
+          "date": "2026-09-18",
+          "open": 186900.0,
+          "high": 188100.0,
+          "low": 181700.0,
+          "close": 183300.0,
+          "volume": 199126,
+          "amount": null,
+          "change_pct": -0.87
+        },
+        {
+          "date": "2026-09-21",
+          "open": 184000.0,
+          "high": 184000.0,
+          "low": 177600.0,
+          "close": 179400.0,
+          "volume": 225050,
+          "amount": null,
+          "change_pct": -2.13
+        },
+        {
+          "date": "2026-09-22",
+          "open": 180100.0,
+          "high": 190200.0,
+          "low": 177500.0,
+          "close": 186100.0,
+          "volume": 365081,
+          "amount": null,
+          "change_pct": 3.73
+        },
+        {
+          "date": "2026-09-23",
+          "open": 186200.0,
+          "high": 193500.0,
+          "low": 179200.0,
+          "close": 180600.0,
+          "volume": 555377,
+          "amount": null,
+          "change_pct": -2.96
+        },
+        {
+          "date": "2026-09-28",
+          "open": 180000.0,
+          "high": 186300.0,
+          "low": 179200.0,
+          "close": 182600.0,
+          "volume": 356862,
+          "amount": null,
+          "change_pct": 1.11
+        },
+        {
+          "date": "2026-09-29",
+          "open": 182900.0,
+          "high": 183000.0,
+          "low": 173300.0,
+          "close": 176600.0,
+          "volume": 318504,
+          "amount": null,
+          "change_pct": -3.29
+        },
+        {
+          "date": "2026-09-30",
+          "open": 177200.0,
+          "high": 182400.0,
+          "low": 177200.0,
+          "close": 179300.0,
+          "volume": 197022,
+          "amount": null,
+          "change_pct": 1.53
+        },
+        {
+          "date": "2026-10-01",
+          "open": 178500.0,
+          "high": 183300.0,
+          "low": 177000.0,
+          "close": 182600.0,
+          "volume": 175663,
+          "amount": null,
+          "change_pct": 1.84
+        },
+        {
+          "date": "2026-10-02",
+          "open": 182400.0,
+          "high": 188500.0,
+          "low": 180900.0,
+          "close": 186800.0,
+          "volume": 228889,
+          "amount": null,
+          "change_pct": 2.3
+        },
+        {
+          "date": "2026-10-06",
+          "open": 189500.0,
+          "high": 210000.0,
+          "low": 188800.0,
+          "close": 209000.0,
+          "volume": 629827,
+          "amount": null,
+          "change_pct": 11.88
+        },
+        {
+          "date": "2026-10-07",
+          "open": 203000.0,
+          "high": 203000.0,
+          "low": 188300.0,
+          "close": 190100.0,
+          "volume": 779889,
+          "amount": null,
+          "change_pct": -9.04
+        },
+        {
+          "date": "2026-10-08",
+          "open": 194600.0,
+          "high": 201000.0,
+          "low": 190500.0,
+          "close": 191300.0,
+          "volume": 525023,
+          "amount": null,
+          "change_pct": 0.63
+        },
+        {
+          "date": "2026-10-12",
+          "open": 194500.0,
+          "high": 195800.0,
+          "low": 175100.0,
+          "close": 177000.0,
+          "volume": 535414,
+          "amount": null,
+          "change_pct": -7.48
+        },
+        {
+          "date": "2026-10-13",
+          "open": 170700.0,
+          "high": 179300.0,
+          "low": 164000.0,
+          "close": 179200.0,
+          "volume": 475859,
+          "amount": null,
+          "change_pct": 1.24
+        },
+        {
+          "date": "2026-10-14",
+          "open": 179100.0,
+          "high": 191600.0,
+          "low": 178100.0,
+          "close": 184200.0,
+          "volume": 600131,
+          "amount": null,
+          "change_pct": 2.79
+        },
+        {
+          "date": "2026-10-15",
+          "open": 177500.0,
+          "high": 177600.0,
+          "low": 169100.0,
+          "close": 169600.0,
+          "volume": 441082,
+          "amount": null,
+          "change_pct": -7.93
+        },
+        {
+          "date": "2026-10-16",
+          "open": 176200.0,
+          "high": 176500.0,
+          "low": 169700.0,
+          "close": 171800.0,
+          "volume": 303665,
+          "amount": null,
+          "change_pct": 1.3
+        },
+        {
+          "date": "2026-10-19",
+          "open": 164400.0,
+          "high": 191000.0,
+          "low": 162000.0,
+          "close": 188800.0,
+          "volume": 535153,
+          "amount": null,
+          "change_pct": 9.9
+        },
+        {
+          "date": "2026-10-20",
+          "open": 187600.0,
+          "high": 192400.0,
+          "low": 176600.0,
+          "close": 176800.0,
+          "volume": 398354,
+          "amount": null,
+          "change_pct": -6.36
+        },
+        {
+          "date": "2026-10-21",
+          "open": 180700.0,
+          "high": 183500.0,
+          "low": 177400.0,
+          "close": 180700.0,
+          "volume": 256936,
+          "amount": null,
+          "change_pct": 2.21
+        },
+        {
+          "date": "2026-10-22",
+          "open": 179100.0,
+          "high": 179900.0,
+          "low": 165300.0,
+          "close": 167400.0,
+          "volume": 381193,
+          "amount": null,
+          "change_pct": -7.36
+        },
+        {
+          "date": "2026-10-23",
+          "open": 163800.0,
+          "high": 163800.0,
+          "low": 156900.0,
+          "close": 160100.0,
+          "volume": 267847,
+          "amount": null,
+          "change_pct": -4.36
+        },
+        {
+          "date": "2026-10-26",
+          "open": 158300.0,
+          "high": 163200.0,
+          "low": 155600.0,
+          "close": 156200.0,
+          "volume": 212678,
+          "amount": null,
+          "change_pct": -2.44
+        },
+        {
+          "date": "2026-10-27",
+          "open": 160300.0,
+          "high": 165600.0,
+          "low": 158400.0,
+          "close": 161600.0,
+          "volume": 294723,
+          "amount": null,
+          "change_pct": 3.46
+        },
+        {
+          "date": "2026-10-28",
+          "open": 163000.0,
+          "high": 172200.0,
+          "low": 161900.0,
+          "close": 168100.0,
+          "volume": 254966,
+          "amount": null,
+          "change_pct": 4.02
+        },
+        {
+          "date": "2026-10-29",
+          "open": 167800.0,
+          "high": 172500.0,
+          "low": 160000.0,
+          "close": 162100.0,
+          "volume": 239896,
+          "amount": null,
+          "change_pct": -3.57
+        },
+        {
+          "date": "2026-10-30",
+          "open": 158600.0,
+          "high": 165400.0,
+          "low": 156500.0,
+          "close": 160200.0,
+          "volume": 272466,
+          "amount": null,
+          "change_pct": -1.17
+        },
+        {
+          "date": "2026-11-02",
+          "open": 160500.0,
+          "high": 171300.0,
+          "low": 158000.0,
+          "close": 168800.0,
+          "volume": 426098,
+          "amount": null,
+          "change_pct": 5.37
+        },
+        {
+          "date": "2026-11-03",
+          "open": 167500.0,
+          "high": 174400.0,
+          "low": 162900.0,
+          "close": 165800.0,
+          "volume": 406406,
+          "amount": null,
+          "change_pct": -1.78
+        },
+        {
+          "date": "2026-11-04",
+          "open": 167100.0,
+          "high": 182600.0,
+          "low": 156100.0,
+          "close": 181300.0,
+          "volume": 754318,
+          "amount": null,
+          "change_pct": 9.35
+        },
+        {
+          "date": "2026-11-05",
+          "open": 181300.0,
+          "high": 184000.0,
+          "low": 171000.0,
+          "close": 175600.0,
+          "volume": 484751,
+          "amount": null,
+          "change_pct": -3.14
+        },
+        {
+          "date": "2026-11-06",
+          "open": 160000.0,
+          "high": 166900.0,
+          "low": 155500.0,
+          "close": 162500.0,
+          "volume": 450495,
+          "amount": null,
+          "change_pct": -7.46
+        },
+        {
+          "date": "2026-11-09",
+          "open": 159300.0,
+          "high": 160500.0,
+          "low": 151000.0,
+          "close": 152200.0,
+          "volume": 384533,
+          "amount": null,
+          "change_pct": -6.34
+        },
+        {
+          "date": "2026-11-10",
+          "open": 158400.0,
+          "high": 170000.0,
+          "low": 158400.0,
+          "close": 166500.0,
+          "volume": 355813,
+          "amount": null,
+          "change_pct": 9.4
+        },
+        {
+          "date": "2026-11-11",
+          "open": 167400.0,
+          "high": 179300.0,
+          "low": 166200.0,
+          "close": 177200.0,
+          "volume": 301883,
+          "amount": null,
+          "change_pct": 6.43
+        },
+        {
+          "date": "2026-11-12",
+          "open": 175900.0,
+          "high": 177000.0,
+          "low": 169100.0,
+          "close": 172600.0,
+          "volume": 313730,
+          "amount": null,
+          "change_pct": -2.6
+        },
+        {
+          "date": "2026-11-13",
+          "open": 174800.0,
+          "high": 180000.0,
+          "low": 172200.0,
+          "close": 174600.0,
+          "volume": 187514,
+          "amount": null,
+          "change_pct": 1.16
+        },
+        {
+          "date": "2026-11-16",
+          "open": 176000.0,
+          "high": 181700.0,
+          "low": 168800.0,
+          "close": 169900.0,
+          "volume": 232528,
+          "amount": null,
+          "change_pct": -2.69
+        },
+        {
+          "date": "2026-11-17",
+          "open": 169300.0,
+          "high": 172900.0,
+          "low": 163600.0,
+          "close": 164600.0,
+          "volume": 164532,
+          "amount": null,
+          "change_pct": -3.12
+        },
+        {
+          "date": "2026-11-18",
+          "open": 166700.0,
+          "high": 170400.0,
+          "low": 160500.0,
+          "close": 167300.0,
+          "volume": 218056,
+          "amount": null,
+          "change_pct": 1.64
+        },
+        {
+          "date": "2026-11-19",
+          "open": 166900.0,
+          "high": 168900.0,
+          "low": 162700.0,
+          "close": 166400.0,
+          "volume": 194325,
+          "amount": null,
+          "change_pct": -0.54
+        },
+        {
+          "date": "2026-11-20",
+          "open": 159500.0,
+          "high": 164200.0,
+          "low": 156400.0,
+          "close": 157600.0,
+          "volume": 235284,
+          "amount": null,
+          "change_pct": -5.29
+        },
+        {
+          "date": "2026-11-23",
+          "open": 155000.0,
+          "high": 159000.0,
+          "low": 147800.0,
+          "close": 153200.0,
+          "volume": 264687,
+          "amount": null,
+          "change_pct": -2.79
+        },
+        {
+          "date": "2026-11-24",
+          "open": 154600.0,
+          "high": 172300.0,
+          "low": 154600.0,
+          "close": 164800.0,
+          "volume": 340417,
+          "amount": null,
+          "change_pct": 7.57
+        },
+        {
+          "date": "2026-11-25",
+          "open": 165200.0,
+          "high": 170200.0,
+          "low": 160000.0,
+          "close": 160800.0,
+          "volume": 183510,
+          "amount": null,
+          "change_pct": -2.43
+        },
+        {
+          "date": "2026-11-26",
+          "open": 165300.0,
+          "high": 175400.0,
+          "low": 161500.0,
+          "close": 163700.0,
+          "volume": 201678,
+          "amount": null,
+          "change_pct": 1.8
+        },
+        {
+          "date": "2026-11-27",
+          "open": 163800.0,
+          "high": 175900.0,
+          "low": 163400.0,
+          "close": 174200.0,
+          "volume": 281116,
+          "amount": null,
+          "change_pct": 6.41
+        },
+        {
+          "date": "2026-11-30",
+          "open": 177100.0,
+          "high": 184400.0,
+          "low": 177100.0,
+          "close": 182700.0,
+          "volume": 400511,
+          "amount": null,
+          "change_pct": 4.88
+        },
+        {
+          "date": "2026-12-01",
+          "open": 186100.0,
+          "high": 189400.0,
+          "low": 183100.0,
+          "close": 186500.0,
+          "volume": 276038,
+          "amount": null,
+          "change_pct": 2.08
+        },
+        {
+          "date": "2026-12-02",
+          "open": 188200.0,
+          "high": 191500.0,
+          "low": 182700.0,
+          "close": 183000.0,
+          "volume": 257886,
+          "amount": null,
+          "change_pct": -1.88
+        },
+        {
+          "date": "2026-12-03",
+          "open": 188800.0,
+          "high": 193000.0,
+          "low": 187600.0,
+          "close": 189300.0,
+          "volume": 262165,
+          "amount": null,
+          "change_pct": 3.44
+        },
+        {
+          "date": "2026-12-04",
+          "open": 190100.0,
+          "high": 191800.0,
+          "low": 177200.0,
+          "close": 180400.0,
+          "volume": 341259,
+          "amount": null,
+          "change_pct": -4.7
+        },
+        {
+          "date": "2026-12-07",
+          "open": 181400.0,
+          "high": 182800.0,
+          "low": 170900.0,
+          "close": 174500.0,
+          "volume": 265708,
+          "amount": null,
+          "change_pct": -3.27
+        },
+        {
+          "date": "2026-12-08",
+          "open": 170900.0,
+          "high": 188000.0,
+          "low": 169500.0,
+          "close": 187500.0,
+          "volume": 378860,
+          "amount": null,
+          "change_pct": 7.45
+        }
+      ],
+      "fetched_at": "2026-12-08T10:33:42+00:00",
+      "source_id": "naver.stock"
+    },
+    "foreign_net_buy": null,
+    "institution_net_buy": null,
+    "generated_at": "2026-12-08T10:33:42+00:00",
+    "source_id": "naver.stock"
+  },
+  "price_data": {
+    "recent_bars": [
+      {
+        "date": "2026-10-28",
+        "open": 163000.0,
+        "high": 172200.0,
+        "low": 161900.0,
+        "close": 168100.0,
+        "volume": 254966,
+        "amount": null,
+        "change_pct": 4.02
+      },
+      {
+        "date": "2026-10-29",
+        "open": 167800.0,
+        "high": 172500.0,
+        "low": 160000.0,
+        "close": 162100.0,
+        "volume": 239896,
+        "amount": null,
+        "change_pct": -3.57
+      },
+      {
+        "date": "2026-10-30",
+        "open": 158600.0,
+        "high": 165400.0,
+        "low": 156500.0,
+        "close": 160200.0,
+        "volume": 272466,
+        "amount": null,
+        "change_pct": -1.17
+      },
+      {
+        "date": "2026-11-02",
+        "open": 160500.0,
+        "high": 171300.0,
+        "low": 158000.0,
+        "close": 168800.0,
+        "volume": 426098,
+        "amount": null,
+        "change_pct": 5.37
+      },
+      {
+        "date": "2026-11-03",
+        "open": 167500.0,
+        "high": 174400.0,
+        "low": 162900.0,
+        "close": 165800.0,
+        "volume": 406406,
+        "amount": null,
+        "change_pct": -1.78
+      },
+      {
+        "date": "2026-11-04",
+        "open": 167100.0,
+        "high": 182600.0,
+        "low": 156100.0,
+        "close": 181300.0,
+        "volume": 754318,
+        "amount": null,
+        "change_pct": 9.35
+      },
+      {
+        "date": "2026-11-05",
+        "open": 181300.0,
+        "high": 184000.0,
+        "low": 171000.0,
+        "close": 175600.0,
+        "volume": 484751,
+        "amount": null,
+        "change_pct": -3.14
+      },
+      {
+        "date": "2026-11-06",
+        "open": 160000.0,
+        "high": 166900.0,
+        "low": 155500.0,
+        "close": 162500.0,
+        "volume": 450495,
+        "amount": null,
+        "change_pct": -7.46
+      },
+      {
+        "date": "2026-11-09",
+        "open": 159300.0,
+        "high": 160500.0,
+        "low": 151000.0,
+        "close": 152200.0,
+        "volume": 384533,
+        "amount": null,
+        "change_pct": -6.34
+      },
+      {
+        "date": "2026-11-10",
+        "open": 158400.0,
+        "high": 170000.0,
+        "low": 158400.0,
+        "close": 166500.0,
+        "volume": 355813,
+        "amount": null,
+        "change_pct": 9.4
+      },
+      {
+        "date": "2026-11-11",
+        "open": 167400.0,
+        "high": 179300.0,
+        "low": 166200.0,
+        "close": 177200.0,
+        "volume": 301883,
+        "amount": null,
+        "change_pct": 6.43
+      },
+      {
+        "date": "2026-11-12",
+        "open": 175900.0,
+        "high": 177000.0,
+        "low": 169100.0,
+        "close": 172600.0,
+        "volume": 313730,
+        "amount": null,
+        "change_pct": -2.6
+      },
+      {
+        "date": "2026-11-13",
+        "open": 174800.0,
+        "high": 180000.0,
+        "low": 172200.0,
+        "close": 174600.0,
+        "volume": 187514,
+        "amount": null,
+        "change_pct": 1.16
+      },
+      {
+        "date": "2026-11-16",
+        "open": 176000.0,
+        "high": 181700.0,
+        "low": 168800.0,
+        "close": 169900.0,
+        "volume": 232528,
+        "amount": null,
+        "change_pct": -2.69
+      },
+      {
+        "date": "2026-11-17",
+        "open": 169300.0,
+        "high": 172900.0,
+        "low": 163600.0,
+        "close": 164600.0,
+        "volume": 164532,
+        "amount": null,
+        "change_pct": -3.12
+      },
+      {
+        "date": "2026-11-18",
+        "open": 166700.0,
+        "high": 170400.0,
+        "low": 160500.0,
+        "close": 167300.0,
+        "volume": 218056,
+        "amount": null,
+        "change_pct": 1.64
+      },
+      {
+        "date": "2026-11-19",
+        "open": 166900.0,
+        "high": 168900.0,
+        "low": 162700.0,
+        "close": 166400.0,
+        "volume": 194325,
+        "amount": null,
+        "change_pct": -0.54
+      },
+      {
+        "date": "2026-11-20",
+        "open": 159500.0,
+        "high": 164200.0,
+        "low": 156400.0,
+        "close": 157600.0,
+        "volume": 235284,
+        "amount": null,
+        "change_pct": -5.29
+      },
+      {
+        "date": "2026-11-23",
+        "open": 155000.0,
+        "high": 159000.0,
+        "low": 147800.0,
+        "close": 153200.0,
+        "volume": 264687,
+        "amount": null,
+        "change_pct": -2.79
+      },
+      {
+        "date": "2026-11-24",
+        "open": 154600.0,
+        "high": 172300.0,
+        "low": 154600.0,
+        "close": 164800.0,
+        "volume": 340417,
+        "amount": null,
+        "change_pct": 7.57
+      },
+      {
+        "date": "2026-11-25",
+        "open": 165200.0,
+        "high": 170200.0,
+        "low": 160000.0,
+        "close": 160800.0,
+        "volume": 183510,
+        "amount": null,
+        "change_pct": -2.43
+      },
+      {
+        "date": "2026-11-26",
+        "open": 165300.0,
+        "high": 175400.0,
+        "low": 161500.0,
+        "close": 163700.0,
+        "volume": 201678,
+        "amount": null,
+        "change_pct": 1.8
+      },
+      {
+        "date": "2026-11-27",
+        "open": 163800.0,
+        "high": 175900.0,
+        "low": 163400.0,
+        "close": 174200.0,
+        "volume": 281116,
+        "amount": null,
+        "change_pct": 6.41
+      },
+      {
+        "date": "2026-11-30",
+        "open": 177100.0,
+        "high": 184400.0,
+        "low": 177100.0,
+        "close": 182700.0,
+        "volume": 400511,
+        "amount": null,
+        "change_pct": 4.88
+      },
+      {
+        "date": "2026-12-01",
+        "open": 186100.0,
+        "high": 189400.0,
+        "low": 183100.0,
+        "close": 186500.0,
+        "volume": 276038,
+        "amount": null,
+        "change_pct": 2.08
+      },
+      {
+        "date": "2026-12-02",
+        "open": 188200.0,
+        "high": 191500.0,
+        "low": 182700.0,
+        "close": 183000.0,
+        "volume": 257886,
+        "amount": null,
+        "change_pct": -1.88
+      },
+      {
+        "date": "2026-12-03",
+        "open": 188800.0,
+        "high": 193000.0,
+        "low": 187600.0,
+        "close": 189300.0,
+        "volume": 262165,
+        "amount": null,
+        "change_pct": 3.44
+      },
+      {
+        "date": "2026-12-04",
+        "open": 190100.0,
+        "high": 191800.0,
+        "low": 177200.0,
+        "close": 180400.0,
+        "volume": 341259,
+        "amount": null,
+        "change_pct": -4.7
+      },
+      {
+        "date": "2026-12-07",
+        "open": 181400.0,
+        "high": 182800.0,
+        "low": 170900.0,
+        "close": 174500.0,
+        "volume": 265708,
+        "amount": null,
+        "change_pct": -3.27
+      },
+      {
+        "date": "2026-12-08",
+        "open": 170900.0,
+        "high": 188000.0,
+        "low": 169500.0,
+        "close": 187500.0,
+        "volume": 378860,
+        "amount": null,
+        "change_pct": 7.45
+      }
+    ],
+    "latest_change_pct": 0.07449856733524356,
+    "avg_volume_20d": 263932.0,
+    "gain_5d": 0.54,
+    "gain_20d": 12.61,
+    "gain_60d": -2.39
+  },
+  "volume_data": {
+    "latest_volume": 378860,
+    "avg_volume": 263932.0,
+    "volume_ratio": 1.435445493536214,
+    "latest_amount": null
+  },
+  "financial_data": {},
+  "disclosures": [],
+  "news": [
+    {
+      "title": "포스코퓨처엠·에코프로비엠 임원들 잇단 자사주 매입…'1일 1주' 사 모으는 대표까지 - 뉴시스",
+      "published_at": "Fri, 04 Dec 2026 07:02:42 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Cck5PWGstck9ITzdfbUQ5LVl6dUREWndFaTlwRG1hN29CVjJDVTNab005amI3S1BlcnBjdWt2RHNCNmtDTlRjTnNSZXJKZ2VCRjhYTDA2R1dxMFBDWXZlZ9IBeEFVX3lxTFBCUG16NTQ0TUlEQjJLcDRuaW9Mc3R3bkdJaWUyWWUwcDBDbG5QVW14enloWldkcGhvTElORnMxcmFWUmZ3TlJKRTNLUmdLRVFYZGV4eWhhQ2c0OVlibFQwUktmUWdoWVJGYkJYSVhBaXlKOVZrb2hkag?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:55+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "“영업이익 늘어도 현금은 줄줄…포스코퓨처엠, ‘3000억 순손실·차입금 4.7조’ 경고등” - 뉴스퀘스트",
+      "published_at": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tWlVnWmpHckEyZFdFeFdyN3lhb25HOGxwTjE2S0lrTDlMLXB6dUZXREpuVGRaQ0NubEZ6RThTbFFvZnkxa0RLbUFfVEZuc0d1VlRxT010QndEcF9RLUxWTkQ2Rm9TdGxISUM2VkN2SQ?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:55+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "설비투자 1조원 쓴 양극재 3사···내년 납품 늘면 자금 숨통 트일까 - 시사저널e",
+      "published_at": "Fri, 27 Nov 2026 07:07:46 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VT0FRc0ZISXJwbjBoUDZNRUZYa0hfYl9wbmltREdPdDdkbDVEVGZjQ1N3ZWdCUXpNb19iMWhHbldsemVXSFE2N1JzdHotSno4R3BJUnBoRUZrT1JEbkZaQmp4VElLLWMydW9Cc0V3UjBsQdIBdkFVX3lxTE5jRjBORmRNNEhnY3Bhc0d6UExFODByalJqNjU0R2ZvVUdMMFh4RnliQ0lSQUR4MkVQQVQ2UWFYQjB1TUtZb0laVHlFTHVvMDF4VmxqX3dtc0ZjSGhiZUhsdDVmbURsUWxITjVCUWduZW9yVHVVTGc?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:56+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "포스코퓨처엠 주가 하락 중 - 아시아뉴스통신",
+      "published_at": "Mon, 07 Dec 2026 00:30:24 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VeVJieFlySGhmVzk1SG43bS1XamdaVzAwUkdMOXlfZkVMNm0ySXF2LUhoR1dnQnRLQU9nclFLaF9ueXFuWWRvVnJDa1Y2a2RmNHp3RE40OXIyaGpIaGZqajYtbFFmdk4tYmpvN19RTmt6TlBh?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:55+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "포스코퓨처엠 주가 6,000원 하락 후 장마감 - 아시아뉴스통신",
+      "published_at": "Mon, 07 Dec 2026 06:51:40 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16bWUyOWNacUJBQXVhZVJ0WEZIaE5nQzhvM01vY2tNQ2pISUJXQnVGVld0X1pxTWp1cEhTUWMxMlZtV1ZLaXFwZnVwdnE2bXlrVkNRSjZnOWNxdWswaW1TS3hoVDBfOHcwQVhVSnVLMFpRdTZp?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:55+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "기관 103억 순매도…포스코퓨처엠 17만2500원 마감 - 비건뉴스",
+      "published_at": "Mon, 07 Dec 2026 14:12:53 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtYW5qMmJva1c3bWhPemV5M2s1Vnh6VVdoenhSeE5iQS1sOWpsQmM3NmJhckpuTDVDWFViU1pONnFXY0E5LWVWeE9wZ2VOeFJ2ekFrejZEZi1uMjJzQk43ZEtpaW1rUQ?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:55+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "[리포트 브리핑]포스코퓨처엠, '기대되는 내년 출하량 성장' 목표가 230,000원 - DB증권 - 뉴스핌",
+      "published_at": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NT1RUZDAzSDZtTXJJNUcxLUZuaVIwNW44cEFvSFgwZ3VwUzd6V3RvZjRZT3lxNFAzNEJ3MllXQmVnWEtuZkJadnJrazdRZHlTWVdSaVU4eHZuNlRR?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:55+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "포스코퓨처엠 \"차세대 음극재, 매달 수백건 테스트\" - 한국경제",
+      "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pS3F0UVdmWXh3Smo3bWhWeWdrcW03N2RJNHlMLTBZQkNYUTBzSGRfTVhNdVRfaUpZaW5kclY0cU5MTkFlb0paVmowVkNyaDlfSTIxV1BVV2xNUQ?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:56+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "[장중수급포착] 포스코퓨처엠, 외국인 8일 연속 순매수행진... 주가 +2.33% - 뉴스핌",
+      "published_at": "Thu, 03 Dec 2026 01:17:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PQkNzMlk3ckFzQnFwc3E4aUJKWkFFOURCRWFpWHJDa0oxVlVnQXJCMjdvNWlpcnF1dk5JZ20tX2UzcF9JeU1lR1lwU1BHei12a2VpUDFleGlzTHIz?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:55+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "포스코퓨처엠 주가 상승 중 - 아시아뉴스통신",
+      "published_at": "Tue, 08 Dec 2026 00:25:49 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDaTlTRzdTNzdPbVJHOGZRQ0dBQVp0VDFiOXJjNTJnTU9PUGhXWUU1VkRQRzNzTXJNdDFqbnRCRmJxX3lZb215RTh5amhBT0VLZ2RSbFBONTJHaXlob0pkRWJDWTBFa2xRYXkwX3JndVllcFFH?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:55+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "배터리 소재주 반등 신호… 포스코퓨처엠·롯데에너지머티리얼즈 주목을 - 핀포인트뉴스",
+      "published_at": "Tue, 08 Dec 2026 00:38:56 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xcENlZjdXbmNnNFRCclhkNHE5dEZTS2VlZXNneXJrZTNOUHp5WGNTMEc3SnJSREZNa05pejZiV3BuNU5lUjNEZGlKZ0JXQk9SYWRWSGZLNWtQSEZFNk1sNm9FVk4tdDdtT0FaTFFsWmZiX0xOQmxV0gF3QVVfeXFMTXFwQ2VmN1duY2c0VEJyWGQ0cTl0RlNLZWVlc2d5cmtlM05QenlYY1MwRzdKclJERk1rTml6NmJXcG41TmVSM0RkaUpnQldCT1JhZFZIZks1a1BIRkU2TWw2b0VWTi10N21PQVpMUWxaZmJfTE5CbFU?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:55+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "[장중수급포착] 포스코퓨처엠, 외국인/기관 동시 순매수… 주가 +4.93% - 뉴스핌",
+      "published_at": "Tue, 08 Dec 2026 01:17:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YWENObnlfMXQ1UWRDaWRyU3pNb3lRLUJOelNNNnhIbnhsU3YwM3BWQkxTYVBJY0tiWTR0R2ZrdkMyX2l1NDZlS2tEYXYyNlBDRUNmRW44MENOT3At?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:55+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "특징주, 포스코퓨처엠-리튬 테마 상승세에 6.49% ↑ - 매일경제 마켓",
+      "published_at": "Tue, 08 Dec 2026 02:13:09 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yVms3YThLX3habWpHSDM1c0l6UDR4TEpCOFJIZ2NId2psUUlHRDZzVERKckhaY2tXdktMX2ltYncydzduUUU0Zzd1YWxrSzY1UEE?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:55+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "\"내 주식 모처럼 빨간불인데\"…증권가 경고 나선 까닭 [종목+] - 한국경제",
+      "published_at": "Tue, 08 Dec 2026 02:22:53 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fVmxTZVlrMHQ0MEktSFd3X0NWZ2pnc2U2ME96THRqdkZGdTVhZkpib25xNnR6WU1wcFpzd0ROSjVWZDJlME1MVkYzWGE2cmRMZmxxWkFYdFlHQQ?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:55+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "포스코퓨처엠, 아프리카산 흑연 조달선 확대…음극재 공급망 다변화 속도 - 아시아투데이",
+      "published_at": "Tue, 08 Dec 2026 07:18:38 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04ZGp0NXNTd2JMb2JqWHVtOC1MMFJZRW1GUXNJQUp6UWdYMHhvV3A3RmFNY3k2YzI4T3NBUDN4OGVtekFOLUxDUEpGWVBWdVNkTUY4LXVmeERSUVlhNVJlQm8tM2U3dWszQ09aRg?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:55+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    }
+  ],
+  "news_clusters": [
+    {
+      "cluster_id": "9f3e5146a859",
+      "headline": "포스코퓨처엠·에코프로비엠 임원들 잇단 자사주 매입…'1일 1주' 사 모으는 대표까지 - 뉴시스",
+      "items": [
+        {
+          "title": "포스코퓨처엠·에코프로비엠 임원들 잇단 자사주 매입…'1일 1주' 사 모으는 대표까지 - 뉴시스",
+          "published_at": "Fri, 04 Dec 2026 07:02:42 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Cck5PWGstck9ITzdfbUQ5LVl6dUREWndFaTlwRG1hN29CVjJDVTNab005amI3S1BlcnBjdWt2RHNCNmtDTlRjTnNSZXJKZ2VCRjhYTDA2R1dxMFBDWXZlZ9IBeEFVX3lxTFBCUG16NTQ0TUlEQjJLcDRuaW9Mc3R3bkdJaWUyWWUwcDBDbG5QVW14enloWldkcGhvTElORnMxcmFWUmZ3TlJKRTNLUmdLRVFYZGV4eWhhQ2c0OVlibFQwUktmUWdoWVJGYkJYSVhBaXlKOVZrb2hkag?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-08T10:33:55+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Fri, 04 Dec 2026 07:02:42 GMT",
+      "last_published": "Fri, 04 Dec 2026 07:02:42 GMT"
+    },
+    {
+      "cluster_id": "aa924f5d7aa9",
+      "headline": "“영업이익 늘어도 현금은 줄줄…포스코퓨처엠, ‘3000억 순손실·차입금 4.7조’ 경고등” - 뉴스퀘스트",
+      "items": [
+        {
+          "title": "“영업이익 늘어도 현금은 줄줄…포스코퓨처엠, ‘3000억 순손실·차입금 4.7조’ 경고등” - 뉴스퀘스트",
+          "published_at": "Fri, 20 Nov 2026 08:00:00 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tWlVnWmpHckEyZFdFeFdyN3lhb25HOGxwTjE2S0lrTDlMLXB6dUZXREpuVGRaQ0NubEZ6RThTbFFvZnkxa0RLbUFfVEZuc0d1VlRxT010QndEcF9RLUxWTkQ2Rm9TdGxISUM2VkN2SQ?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-08T10:33:55+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "last_published": "Fri, 20 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "cluster_id": "812eb7dca955",
+      "headline": "설비투자 1조원 쓴 양극재 3사···내년 납품 늘면 자금 숨통 트일까 - 시사저널e",
+      "items": [
+        {
+          "title": "설비투자 1조원 쓴 양극재 3사···내년 납품 늘면 자금 숨통 트일까 - 시사저널e",
+          "published_at": "Fri, 27 Nov 2026 07:07:46 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VT0FRc0ZISXJwbjBoUDZNRUZYa0hfYl9wbmltREdPdDdkbDVEVGZjQ1N3ZWdCUXpNb19iMWhHbldsemVXSFE2N1JzdHotSno4R3BJUnBoRUZrT1JEbkZaQmp4VElLLWMydW9Cc0V3UjBsQdIBdkFVX3lxTE5jRjBORmRNNEhnY3Bhc0d6UExFODByalJqNjU0R2ZvVUdMMFh4RnliQ0lSQUR4MkVQQVQ2UWFYQjB1TUtZb0laVHlFTHVvMDF4VmxqX3dtc0ZjSGhiZUhsdDVmbURsUWxITjVCUWduZW9yVHVVTGc?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-08T10:33:56+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Fri, 27 Nov 2026 07:07:46 GMT",
+      "last_published": "Fri, 27 Nov 2026 07:07:46 GMT"
+    },
+    {
+      "cluster_id": "8659f19abe69",
+      "headline": "포스코퓨처엠 주가 하락 중 - 아시아뉴스통신",
+      "items": [
+        {
+          "title": "포스코퓨처엠 주가 하락 중 - 아시아뉴스통신",
+          "published_at": "Mon, 07 Dec 2026 00:30:24 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VeVJieFlySGhmVzk1SG43bS1XamdaVzAwUkdMOXlfZkVMNm0ySXF2LUhoR1dnQnRLQU9nclFLaF9ueXFuWWRvVnJDa1Y2a2RmNHp3RE40OXIyaGpIaGZqajYtbFFmdk4tYmpvN19RTmt6TlBh?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-08T10:33:55+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        },
+        {
+          "title": "포스코퓨처엠 주가 상승 중 - 아시아뉴스통신",
+          "published_at": "Tue, 08 Dec 2026 00:25:49 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDaTlTRzdTNzdPbVJHOGZRQ0dBQVp0VDFiOXJjNTJnTU9PUGhXWUU1VkRQRzNzTXJNdDFqbnRCRmJxX3lZb215RTh5amhBT0VLZ2RSbFBONTJHaXlob0pkRWJDWTBFa2xRYXkwX3JndVllcFFH?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-08T10:33:55+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Mon, 07 Dec 2026 00:30:24 GMT",
+      "last_published": "Tue, 08 Dec 2026 00:25:49 GMT"
+    },
+    {
+      "cluster_id": "1ed077ae3d06",
+      "headline": "포스코퓨처엠 주가 6,000원 하락 후 장마감 - 아시아뉴스통신",
+      "items": [
+        {
+          "title": "포스코퓨처엠 주가 6,000원 하락 후 장마감 - 아시아뉴스통신",
+          "published_at": "Mon, 07 Dec 2026 06:51:40 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16bWUyOWNacUJBQXVhZVJ0WEZIaE5nQzhvM01vY2tNQ2pISUJXQnVGVld0X1pxTWp1cEhTUWMxMlZtV1ZLaXFwZnVwdnE2bXlrVkNRSjZnOWNxdWswaW1TS3hoVDBfOHcwQVhVSnVLMFpRdTZp?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-08T10:33:55+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Mon, 07 Dec 2026 06:51:40 GMT",
+      "last_published": "Mon, 07 Dec 2026 06:51:40 GMT"
+    }
+  ],
+  "industry_data": {},
+  "related_entities": [
+    {
+      "name": "삼성전자",
+      "ticker": "005930",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "000660",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    {
+      "name": "LG에너지솔루션",
+      "ticker": "373220",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    {
+      "name": "삼성바이오로직스",
+      "ticker": "207940",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    {
+      "name": "현대차",
+      "ticker": "005380",
+      "entity_type": "corp",
+      "extra": {}
+    }
+  ],
+  "historical_cases": [],
+  "sources": [
+    {
+      "source_id": "naver.stock",
+      "name": "가격/거래량 데이터",
+      "type": "stock_price",
+      "url": "https://finance.naver.com/item/main.naver?code=003670",
+      "published_at": null,
+      "accessed_at": "2026-12-08T10:33:54+00:00",
+      "original_id": null
+    },
+    {
+      "source_id": "google.news",
+      "name": "Google News",
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Cck5PWGstck9ITzdfbUQ5LVl6dUREWndFaTlwRG1hN29CVjJDVTNab005amI3S1BlcnBjdWt2RHNCNmtDTlRjTnNSZXJKZ2VCRjhYTDA2R1dxMFBDWXZlZ9IBeEFVX3lxTFBCUG16NTQ0TUlEQjJLcDRuaW9Mc3R3bkdJaWUyWWUwcDBDbG5QVW14enloWldkcGhvTElORnMxcmFWUmZ3TlJKRTNLUmdLRVFYZGV4eWhhQ2c0OVlibFQwUktmUWdoWVJGYkJYSVhBaXlKOVZrb2hkag?oc=5",
+      "published_at": "Fri, 04 Dec 2026 07:02:42 GMT",
+      "accessed_at": "2026-12-08T10:33:56+00:00",
+      "original_id": null
+    }
+  ],
+  "built_at": "2026-12-08T10:33:54+00:00",
+  "status": "built"
+}

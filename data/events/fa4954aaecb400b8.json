@@ -1,0 +1,32 @@
+{
+  "event_id": "fa4954aaecb400b8",
+  "event_type": "news_event",
+  "entity": {
+    "name": "SK하이닉스, 中 충칭공장 지분 매각",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-08T10:33:50+00:00",
+  "event_date": "Tue, 08 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: SK하이닉스, 中 충칭공장 지분 매각설 일축…\"매각 계획 없다\" - 뉴스핌",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mVWdaNkVxNzBhQmw1d2lQNXAxTTBNUlBUTWo5aUVfMFVrcFlYNFNtb09BbFBZNTlpWkRsbjhheDdsNHYzemhIMjVrOE9IVUFuZFV1Y0NOejQ4dFAy?oc=5",
+    "title": "SK하이닉스, 中 충칭공장 지분 매각설 일축…\"매각 계획 없다\" - 뉴스핌"
+  },
+  "summary": "뉴스: SK하이닉스, 中 충칭공장 지분 매각설 일축…\"매각 계획 없다\" - 뉴스핌"
+}

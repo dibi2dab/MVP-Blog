@@ -1,0 +1,1639 @@
+{
+  "event": {
+    "event_id": "c2a03ff9a2924caa",
+    "event_type": "stock_surge",
+    "entity": {
+      "name": "LG에너지솔루션",
+      "ticker": "373220",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    "detected_at": "2026-12-08T10:33:50+00:00",
+    "event_date": "2026-12-08",
+    "event_score": 3,
+    "evidence_score": 0,
+    "publication_type": "",
+    "reasons": [
+      {
+        "code": "price_up_5",
+        "label": "주가 +5% 이상",
+        "score_contribution": 3,
+        "detail": ""
+      }
+    ],
+    "related_sources": [],
+    "status": "researching",
+    "evidence": {
+      "latest_change_pct": 0.06239737274220033,
+      "volume_ratio": 0.6096855900623909,
+      "latest_amount": null
+    },
+    "summary": "LG에너지솔루션 주가 변동 0.06239737274220033% / 거래량 비율 0.6096855900623909"
+  },
+  "entity": {
+    "name": "LG에너지솔루션",
+    "ticker": "373220",
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "packet_id": "packet_c2a03ff9a2924caa",
+  "market_data": {
+    "ticker": "373220",
+    "name": "LG에너지솔루션",
+    "price_series": {
+      "ticker": "373220",
+      "name": "LG에너지솔루션",
+      "currency": "KRW",
+      "bars": [
+        {
+          "date": "2026-07-29",
+          "open": 316000.0,
+          "high": 319000.0,
+          "low": 290500.0,
+          "close": 300500.0,
+          "volume": 397135,
+          "amount": null,
+          "change_pct": -4.3
+        },
+        {
+          "date": "2026-07-30",
+          "open": 300500.0,
+          "high": 328000.0,
+          "low": 298000.0,
+          "close": 320000.0,
+          "volume": 480095,
+          "amount": null,
+          "change_pct": 6.49
+        },
+        {
+          "date": "2026-07-31",
+          "open": 328500.0,
+          "high": 332500.0,
+          "low": 309000.0,
+          "close": 328000.0,
+          "volume": 491853,
+          "amount": null,
+          "change_pct": 2.5
+        },
+        {
+          "date": "2026-08-03",
+          "open": 323500.0,
+          "high": 323500.0,
+          "low": 310500.0,
+          "close": 316000.0,
+          "volume": 279360,
+          "amount": null,
+          "change_pct": -3.66
+        },
+        {
+          "date": "2026-08-04",
+          "open": 319000.0,
+          "high": 330500.0,
+          "low": 315000.0,
+          "close": 328500.0,
+          "volume": 270560,
+          "amount": null,
+          "change_pct": 3.96
+        },
+        {
+          "date": "2026-08-05",
+          "open": 336000.0,
+          "high": 342000.0,
+          "low": 330000.0,
+          "close": 335500.0,
+          "volume": 286160,
+          "amount": null,
+          "change_pct": 2.13
+        },
+        {
+          "date": "2026-08-06",
+          "open": 332500.0,
+          "high": 345500.0,
+          "low": 330500.0,
+          "close": 345000.0,
+          "volume": 212231,
+          "amount": null,
+          "change_pct": 2.83
+        },
+        {
+          "date": "2026-08-07",
+          "open": 347000.0,
+          "high": 363000.0,
+          "low": 346000.0,
+          "close": 360000.0,
+          "volume": 426444,
+          "amount": null,
+          "change_pct": 4.35
+        },
+        {
+          "date": "2026-08-10",
+          "open": 356000.0,
+          "high": 369000.0,
+          "low": 347500.0,
+          "close": 367500.0,
+          "volume": 247517,
+          "amount": null,
+          "change_pct": 2.08
+        },
+        {
+          "date": "2026-08-11",
+          "open": 365000.0,
+          "high": 371500.0,
+          "low": 352500.0,
+          "close": 354500.0,
+          "volume": 279255,
+          "amount": null,
+          "change_pct": -3.54
+        },
+        {
+          "date": "2026-08-12",
+          "open": 360000.0,
+          "high": 369500.0,
+          "low": 353000.0,
+          "close": 358500.0,
+          "volume": 257478,
+          "amount": null,
+          "change_pct": 1.13
+        },
+        {
+          "date": "2026-08-13",
+          "open": 361500.0,
+          "high": 370000.0,
+          "low": 359500.0,
+          "close": 365500.0,
+          "volume": 321608,
+          "amount": null,
+          "change_pct": 1.95
+        },
+        {
+          "date": "2026-08-14",
+          "open": 366000.0,
+          "high": 371500.0,
+          "low": 358500.0,
+          "close": 369500.0,
+          "volume": 243455,
+          "amount": null,
+          "change_pct": 1.09
+        },
+        {
+          "date": "2026-08-18",
+          "open": 366500.0,
+          "high": 367000.0,
+          "low": 350500.0,
+          "close": 351000.0,
+          "volume": 334816,
+          "amount": null,
+          "change_pct": -5.01
+        },
+        {
+          "date": "2026-08-19",
+          "open": 344500.0,
+          "high": 360000.0,
+          "low": 342000.0,
+          "close": 357500.0,
+          "volume": 270199,
+          "amount": null,
+          "change_pct": 1.85
+        },
+        {
+          "date": "2026-08-20",
+          "open": 358000.0,
+          "high": 367000.0,
+          "low": 357000.0,
+          "close": 358000.0,
+          "volume": 267995,
+          "amount": null,
+          "change_pct": 0.14
+        },
+        {
+          "date": "2026-08-21",
+          "open": 355500.0,
+          "high": 356000.0,
+          "low": 341500.0,
+          "close": 343500.0,
+          "volume": 248966,
+          "amount": null,
+          "change_pct": -4.05
+        },
+        {
+          "date": "2026-08-24",
+          "open": 347000.0,
+          "high": 363500.0,
+          "low": 344500.0,
+          "close": 362000.0,
+          "volume": 374479,
+          "amount": null,
+          "change_pct": 5.39
+        },
+        {
+          "date": "2026-08-25",
+          "open": 360000.0,
+          "high": 362000.0,
+          "low": 345000.0,
+          "close": 349500.0,
+          "volume": 205498,
+          "amount": null,
+          "change_pct": -3.45
+        },
+        {
+          "date": "2026-08-26",
+          "open": 348500.0,
+          "high": 352000.0,
+          "low": 343000.0,
+          "close": 351000.0,
+          "volume": 182732,
+          "amount": null,
+          "change_pct": 0.43
+        },
+        {
+          "date": "2026-08-27",
+          "open": 353500.0,
+          "high": 372000.0,
+          "low": 352000.0,
+          "close": 370500.0,
+          "volume": 432292,
+          "amount": null,
+          "change_pct": 5.56
+        },
+        {
+          "date": "2026-08-28",
+          "open": 364000.0,
+          "high": 373500.0,
+          "low": 360500.0,
+          "close": 370000.0,
+          "volume": 242978,
+          "amount": null,
+          "change_pct": -0.13
+        },
+        {
+          "date": "2026-08-31",
+          "open": 368000.0,
+          "high": 381000.0,
+          "low": 365000.0,
+          "close": 378000.0,
+          "volume": 425288,
+          "amount": null,
+          "change_pct": 2.16
+        },
+        {
+          "date": "2026-09-01",
+          "open": 378000.0,
+          "high": 387000.0,
+          "low": 366500.0,
+          "close": 367000.0,
+          "volume": 330966,
+          "amount": null,
+          "change_pct": -2.91
+        },
+        {
+          "date": "2026-09-02",
+          "open": 359500.0,
+          "high": 364500.0,
+          "low": 345500.0,
+          "close": 347500.0,
+          "volume": 423643,
+          "amount": null,
+          "change_pct": -5.31
+        },
+        {
+          "date": "2026-09-03",
+          "open": 354000.0,
+          "high": 371500.0,
+          "low": 348500.0,
+          "close": 365500.0,
+          "volume": 426976,
+          "amount": null,
+          "change_pct": 5.18
+        },
+        {
+          "date": "2026-09-04",
+          "open": 366000.0,
+          "high": 373500.0,
+          "low": 357500.0,
+          "close": 358500.0,
+          "volume": 288467,
+          "amount": null,
+          "change_pct": -1.92
+        },
+        {
+          "date": "2026-09-07",
+          "open": 360500.0,
+          "high": 364000.0,
+          "low": 355500.0,
+          "close": 362500.0,
+          "volume": 177376,
+          "amount": null,
+          "change_pct": 1.12
+        },
+        {
+          "date": "2026-09-08",
+          "open": 368000.0,
+          "high": 370000.0,
+          "low": 348000.0,
+          "close": 348500.0,
+          "volume": 389412,
+          "amount": null,
+          "change_pct": -3.86
+        },
+        {
+          "date": "2026-09-09",
+          "open": 350000.0,
+          "high": 372000.0,
+          "low": 347000.0,
+          "close": 371000.0,
+          "volume": 438952,
+          "amount": null,
+          "change_pct": 6.46
+        },
+        {
+          "date": "2026-09-10",
+          "open": 363500.0,
+          "high": 374000.0,
+          "low": 357000.0,
+          "close": 365000.0,
+          "volume": 404580,
+          "amount": null,
+          "change_pct": -1.62
+        },
+        {
+          "date": "2026-09-11",
+          "open": 356000.0,
+          "high": 364000.0,
+          "low": 352000.0,
+          "close": 360000.0,
+          "volume": 303187,
+          "amount": null,
+          "change_pct": -1.37
+        },
+        {
+          "date": "2026-09-14",
+          "open": 356500.0,
+          "high": 362000.0,
+          "low": 350000.0,
+          "close": 351000.0,
+          "volume": 192751,
+          "amount": null,
+          "change_pct": -2.5
+        },
+        {
+          "date": "2026-09-15",
+          "open": 350000.0,
+          "high": 371500.0,
+          "low": 347500.0,
+          "close": 363500.0,
+          "volume": 337242,
+          "amount": null,
+          "change_pct": 3.56
+        },
+        {
+          "date": "2026-09-16",
+          "open": 362000.0,
+          "high": 376000.0,
+          "low": 361500.0,
+          "close": 366500.0,
+          "volume": 300276,
+          "amount": null,
+          "change_pct": 0.83
+        },
+        {
+          "date": "2026-09-17",
+          "open": 367500.0,
+          "high": 367500.0,
+          "low": 361000.0,
+          "close": 367000.0,
+          "volume": 172767,
+          "amount": null,
+          "change_pct": 0.14
+        },
+        {
+          "date": "2026-09-18",
+          "open": 370500.0,
+          "high": 371500.0,
+          "low": 362000.0,
+          "close": 363500.0,
+          "volume": 226681,
+          "amount": null,
+          "change_pct": -0.95
+        },
+        {
+          "date": "2026-09-21",
+          "open": 365000.0,
+          "high": 365500.0,
+          "low": 351500.0,
+          "close": 355500.0,
+          "volume": 314679,
+          "amount": null,
+          "change_pct": -2.2
+        },
+        {
+          "date": "2026-09-22",
+          "open": 358000.0,
+          "high": 359500.0,
+          "low": 348000.0,
+          "close": 352000.0,
+          "volume": 259262,
+          "amount": null,
+          "change_pct": -0.98
+        },
+        {
+          "date": "2026-09-23",
+          "open": 353500.0,
+          "high": 359000.0,
+          "low": 349500.0,
+          "close": 352000.0,
+          "volume": 222728,
+          "amount": null,
+          "change_pct": 0.0
+        },
+        {
+          "date": "2026-09-28",
+          "open": 352000.0,
+          "high": 368000.0,
+          "low": 350500.0,
+          "close": 360500.0,
+          "volume": 321270,
+          "amount": null,
+          "change_pct": 2.41
+        },
+        {
+          "date": "2026-09-29",
+          "open": 359000.0,
+          "high": 359000.0,
+          "low": 348500.0,
+          "close": 353500.0,
+          "volume": 257435,
+          "amount": null,
+          "change_pct": -1.94
+        },
+        {
+          "date": "2026-09-30",
+          "open": 354000.0,
+          "high": 357500.0,
+          "low": 351500.0,
+          "close": 355500.0,
+          "volume": 191523,
+          "amount": null,
+          "change_pct": 0.57
+        },
+        {
+          "date": "2026-10-01",
+          "open": 355000.0,
+          "high": 362000.0,
+          "low": 352000.0,
+          "close": 360000.0,
+          "volume": 167629,
+          "amount": null,
+          "change_pct": 1.27
+        },
+        {
+          "date": "2026-10-02",
+          "open": 360500.0,
+          "high": 372000.0,
+          "low": 357500.0,
+          "close": 369000.0,
+          "volume": 210285,
+          "amount": null,
+          "change_pct": 2.5
+        },
+        {
+          "date": "2026-10-06",
+          "open": 372000.0,
+          "high": 391000.0,
+          "low": 367500.0,
+          "close": 388500.0,
+          "volume": 443944,
+          "amount": null,
+          "change_pct": 5.28
+        },
+        {
+          "date": "2026-10-07",
+          "open": 385500.0,
+          "high": 395000.0,
+          "low": 378000.0,
+          "close": 387000.0,
+          "volume": 354152,
+          "amount": null,
+          "change_pct": -0.39
+        },
+        {
+          "date": "2026-10-08",
+          "open": 401000.0,
+          "high": 418000.0,
+          "low": 397000.0,
+          "close": 403000.0,
+          "volume": 919337,
+          "amount": null,
+          "change_pct": 4.13
+        },
+        {
+          "date": "2026-10-12",
+          "open": 410000.0,
+          "high": 423000.0,
+          "low": 391500.0,
+          "close": 396500.0,
+          "volume": 546288,
+          "amount": null,
+          "change_pct": -1.61
+        },
+        {
+          "date": "2026-10-13",
+          "open": 392000.0,
+          "high": 413000.0,
+          "low": 377000.0,
+          "close": 412500.0,
+          "volume": 635242,
+          "amount": null,
+          "change_pct": 4.04
+        },
+        {
+          "date": "2026-10-14",
+          "open": 410500.0,
+          "high": 428000.0,
+          "low": 409000.0,
+          "close": 420000.0,
+          "volume": 671525,
+          "amount": null,
+          "change_pct": 1.82
+        },
+        {
+          "date": "2026-10-15",
+          "open": 407000.0,
+          "high": 412000.0,
+          "low": 390500.0,
+          "close": 393000.0,
+          "volume": 553036,
+          "amount": null,
+          "change_pct": -6.43
+        },
+        {
+          "date": "2026-10-16",
+          "open": 404000.0,
+          "high": 411000.0,
+          "low": 397000.0,
+          "close": 403500.0,
+          "volume": 369630,
+          "amount": null,
+          "change_pct": 2.67
+        },
+        {
+          "date": "2026-10-19",
+          "open": 397000.0,
+          "high": 433000.0,
+          "low": 394000.0,
+          "close": 428500.0,
+          "volume": 767385,
+          "amount": null,
+          "change_pct": 6.2
+        },
+        {
+          "date": "2026-10-20",
+          "open": 425500.0,
+          "high": 432000.0,
+          "low": 406000.0,
+          "close": 411500.0,
+          "volume": 412043,
+          "amount": null,
+          "change_pct": -3.97
+        },
+        {
+          "date": "2026-10-21",
+          "open": 417000.0,
+          "high": 420000.0,
+          "low": 404500.0,
+          "close": 412500.0,
+          "volume": 332435,
+          "amount": null,
+          "change_pct": 0.24
+        },
+        {
+          "date": "2026-10-22",
+          "open": 407500.0,
+          "high": 409000.0,
+          "low": 386500.0,
+          "close": 391500.0,
+          "volume": 388504,
+          "amount": null,
+          "change_pct": -5.09
+        },
+        {
+          "date": "2026-10-23",
+          "open": 386500.0,
+          "high": 387500.0,
+          "low": 373500.0,
+          "close": 381500.0,
+          "volume": 354664,
+          "amount": null,
+          "change_pct": -2.55
+        },
+        {
+          "date": "2026-10-26",
+          "open": 379500.0,
+          "high": 386500.0,
+          "low": 370500.0,
+          "close": 376500.0,
+          "volume": 333386,
+          "amount": null,
+          "change_pct": -1.31
+        },
+        {
+          "date": "2026-10-27",
+          "open": 381000.0,
+          "high": 392500.0,
+          "low": 378000.0,
+          "close": 385500.0,
+          "volume": 334767,
+          "amount": null,
+          "change_pct": 2.39
+        },
+        {
+          "date": "2026-10-28",
+          "open": 384000.0,
+          "high": 394500.0,
+          "low": 368500.0,
+          "close": 373500.0,
+          "volume": 427142,
+          "amount": null,
+          "change_pct": -3.11
+        },
+        {
+          "date": "2026-10-29",
+          "open": 380000.0,
+          "high": 380000.0,
+          "low": 350500.0,
+          "close": 355000.0,
+          "volume": 903683,
+          "amount": null,
+          "change_pct": -4.95
+        },
+        {
+          "date": "2026-10-30",
+          "open": 349000.0,
+          "high": 364500.0,
+          "low": 346500.0,
+          "close": 352500.0,
+          "volume": 429980,
+          "amount": null,
+          "change_pct": -0.7
+        },
+        {
+          "date": "2026-11-02",
+          "open": 355000.0,
+          "high": 365000.0,
+          "low": 349500.0,
+          "close": 357500.0,
+          "volume": 316516,
+          "amount": null,
+          "change_pct": 1.42
+        },
+        {
+          "date": "2026-11-03",
+          "open": 356000.0,
+          "high": 361000.0,
+          "low": 335500.0,
+          "close": 343000.0,
+          "volume": 502945,
+          "amount": null,
+          "change_pct": -4.06
+        },
+        {
+          "date": "2026-11-04",
+          "open": 339000.0,
+          "high": 359000.0,
+          "low": 314500.0,
+          "close": 358000.0,
+          "volume": 1104914,
+          "amount": null,
+          "change_pct": 4.37
+        },
+        {
+          "date": "2026-11-05",
+          "open": 355500.0,
+          "high": 357500.0,
+          "low": 339000.0,
+          "close": 347500.0,
+          "volume": 488986,
+          "amount": null,
+          "change_pct": -2.93
+        },
+        {
+          "date": "2026-11-06",
+          "open": 335000.0,
+          "high": 348500.0,
+          "low": 329000.0,
+          "close": 338000.0,
+          "volume": 469374,
+          "amount": null,
+          "change_pct": -2.73
+        },
+        {
+          "date": "2026-11-09",
+          "open": 333500.0,
+          "high": 337000.0,
+          "low": 314000.0,
+          "close": 318000.0,
+          "volume": 427765,
+          "amount": null,
+          "change_pct": -5.92
+        },
+        {
+          "date": "2026-11-10",
+          "open": 326000.0,
+          "high": 334500.0,
+          "low": 325500.0,
+          "close": 328000.0,
+          "volume": 341278,
+          "amount": null,
+          "change_pct": 3.14
+        },
+        {
+          "date": "2026-11-11",
+          "open": 328500.0,
+          "high": 336500.0,
+          "low": 327000.0,
+          "close": 336500.0,
+          "volume": 246580,
+          "amount": null,
+          "change_pct": 2.59
+        },
+        {
+          "date": "2026-11-12",
+          "open": 332500.0,
+          "high": 335500.0,
+          "low": 323500.0,
+          "close": 327500.0,
+          "volume": 327643,
+          "amount": null,
+          "change_pct": -2.67
+        },
+        {
+          "date": "2026-11-13",
+          "open": 329500.0,
+          "high": 336500.0,
+          "low": 322000.0,
+          "close": 324500.0,
+          "volume": 211354,
+          "amount": null,
+          "change_pct": -0.92
+        },
+        {
+          "date": "2026-11-16",
+          "open": 325500.0,
+          "high": 332500.0,
+          "low": 316000.0,
+          "close": 318000.0,
+          "volume": 207166,
+          "amount": null,
+          "change_pct": -2.0
+        },
+        {
+          "date": "2026-11-17",
+          "open": 315000.0,
+          "high": 321000.0,
+          "low": 303000.0,
+          "close": 304500.0,
+          "volume": 247095,
+          "amount": null,
+          "change_pct": -4.25
+        },
+        {
+          "date": "2026-11-18",
+          "open": 309000.0,
+          "high": 313500.0,
+          "low": 298000.0,
+          "close": 307000.0,
+          "volume": 227411,
+          "amount": null,
+          "change_pct": 0.82
+        },
+        {
+          "date": "2026-11-19",
+          "open": 305500.0,
+          "high": 310000.0,
+          "low": 296000.0,
+          "close": 303500.0,
+          "volume": 238358,
+          "amount": null,
+          "change_pct": -1.14
+        },
+        {
+          "date": "2026-11-20",
+          "open": 293000.0,
+          "high": 304000.0,
+          "low": 292000.0,
+          "close": 297500.0,
+          "volume": 274753,
+          "amount": null,
+          "change_pct": -1.98
+        },
+        {
+          "date": "2026-11-23",
+          "open": 294000.0,
+          "high": 298500.0,
+          "low": 286000.0,
+          "close": 293000.0,
+          "volume": 280039,
+          "amount": null,
+          "change_pct": -1.51
+        },
+        {
+          "date": "2026-11-24",
+          "open": 298000.0,
+          "high": 316500.0,
+          "low": 297500.0,
+          "close": 304500.0,
+          "volume": 395450,
+          "amount": null,
+          "change_pct": 3.92
+        },
+        {
+          "date": "2026-11-25",
+          "open": 305500.0,
+          "high": 315500.0,
+          "low": 303000.0,
+          "close": 304500.0,
+          "volume": 8198995,
+          "amount": null,
+          "change_pct": 0.0
+        },
+        {
+          "date": "2026-11-26",
+          "open": 309000.0,
+          "high": 319000.0,
+          "low": 301000.0,
+          "close": 304000.0,
+          "volume": 206927,
+          "amount": null,
+          "change_pct": -0.16
+        },
+        {
+          "date": "2026-11-27",
+          "open": 304000.0,
+          "high": 317500.0,
+          "low": 304000.0,
+          "close": 316000.0,
+          "volume": 262216,
+          "amount": null,
+          "change_pct": 3.95
+        },
+        {
+          "date": "2026-11-30",
+          "open": 317000.0,
+          "high": 323000.0,
+          "low": 316000.0,
+          "close": 322000.0,
+          "volume": 343737,
+          "amount": null,
+          "change_pct": 1.9
+        },
+        {
+          "date": "2026-12-01",
+          "open": 322000.0,
+          "high": 327000.0,
+          "low": 320500.0,
+          "close": 324500.0,
+          "volume": 221507,
+          "amount": null,
+          "change_pct": 0.78
+        },
+        {
+          "date": "2026-12-02",
+          "open": 325500.0,
+          "high": 328000.0,
+          "low": 316500.0,
+          "close": 318500.0,
+          "volume": 253989,
+          "amount": null,
+          "change_pct": -1.85
+        },
+        {
+          "date": "2026-12-03",
+          "open": 323000.0,
+          "high": 328500.0,
+          "low": 320500.0,
+          "close": 325500.0,
+          "volume": 234097,
+          "amount": null,
+          "change_pct": 2.2
+        },
+        {
+          "date": "2026-12-04",
+          "open": 327000.0,
+          "high": 328000.0,
+          "low": 308500.0,
+          "close": 313000.0,
+          "volume": 302640,
+          "amount": null,
+          "change_pct": -3.84
+        },
+        {
+          "date": "2026-12-07",
+          "open": 312500.0,
+          "high": 317000.0,
+          "low": 293500.0,
+          "close": 304500.0,
+          "volume": 334895,
+          "amount": null,
+          "change_pct": -2.72
+        },
+        {
+          "date": "2026-12-08",
+          "open": 299500.0,
+          "high": 328000.0,
+          "low": 297000.0,
+          "close": 323500.0,
+          "volume": 407152,
+          "amount": null,
+          "change_pct": 6.24
+        }
+      ],
+      "fetched_at": "2026-12-08T10:33:40+00:00",
+      "source_id": "naver.stock"
+    },
+    "foreign_net_buy": null,
+    "institution_net_buy": null,
+    "generated_at": "2026-12-08T10:33:40+00:00",
+    "source_id": "naver.stock"
+  },
+  "price_data": {
+    "recent_bars": [
+      {
+        "date": "2026-10-28",
+        "open": 384000.0,
+        "high": 394500.0,
+        "low": 368500.0,
+        "close": 373500.0,
+        "volume": 427142,
+        "amount": null,
+        "change_pct": -3.11
+      },
+      {
+        "date": "2026-10-29",
+        "open": 380000.0,
+        "high": 380000.0,
+        "low": 350500.0,
+        "close": 355000.0,
+        "volume": 903683,
+        "amount": null,
+        "change_pct": -4.95
+      },
+      {
+        "date": "2026-10-30",
+        "open": 349000.0,
+        "high": 364500.0,
+        "low": 346500.0,
+        "close": 352500.0,
+        "volume": 429980,
+        "amount": null,
+        "change_pct": -0.7
+      },
+      {
+        "date": "2026-11-02",
+        "open": 355000.0,
+        "high": 365000.0,
+        "low": 349500.0,
+        "close": 357500.0,
+        "volume": 316516,
+        "amount": null,
+        "change_pct": 1.42
+      },
+      {
+        "date": "2026-11-03",
+        "open": 356000.0,
+        "high": 361000.0,
+        "low": 335500.0,
+        "close": 343000.0,
+        "volume": 502945,
+        "amount": null,
+        "change_pct": -4.06
+      },
+      {
+        "date": "2026-11-04",
+        "open": 339000.0,
+        "high": 359000.0,
+        "low": 314500.0,
+        "close": 358000.0,
+        "volume": 1104914,
+        "amount": null,
+        "change_pct": 4.37
+      },
+      {
+        "date": "2026-11-05",
+        "open": 355500.0,
+        "high": 357500.0,
+        "low": 339000.0,
+        "close": 347500.0,
+        "volume": 488986,
+        "amount": null,
+        "change_pct": -2.93
+      },
+      {
+        "date": "2026-11-06",
+        "open": 335000.0,
+        "high": 348500.0,
+        "low": 329000.0,
+        "close": 338000.0,
+        "volume": 469374,
+        "amount": null,
+        "change_pct": -2.73
+      },
+      {
+        "date": "2026-11-09",
+        "open": 333500.0,
+        "high": 337000.0,
+        "low": 314000.0,
+        "close": 318000.0,
+        "volume": 427765,
+        "amount": null,
+        "change_pct": -5.92
+      },
+      {
+        "date": "2026-11-10",
+        "open": 326000.0,
+        "high": 334500.0,
+        "low": 325500.0,
+        "close": 328000.0,
+        "volume": 341278,
+        "amount": null,
+        "change_pct": 3.14
+      },
+      {
+        "date": "2026-11-11",
+        "open": 328500.0,
+        "high": 336500.0,
+        "low": 327000.0,
+        "close": 336500.0,
+        "volume": 246580,
+        "amount": null,
+        "change_pct": 2.59
+      },
+      {
+        "date": "2026-11-12",
+        "open": 332500.0,
+        "high": 335500.0,
+        "low": 323500.0,
+        "close": 327500.0,
+        "volume": 327643,
+        "amount": null,
+        "change_pct": -2.67
+      },
+      {
+        "date": "2026-11-13",
+        "open": 329500.0,
+        "high": 336500.0,
+        "low": 322000.0,
+        "close": 324500.0,
+        "volume": 211354,
+        "amount": null,
+        "change_pct": -0.92
+      },
+      {
+        "date": "2026-11-16",
+        "open": 325500.0,
+        "high": 332500.0,
+        "low": 316000.0,
+        "close": 318000.0,
+        "volume": 207166,
+        "amount": null,
+        "change_pct": -2.0
+      },
+      {
+        "date": "2026-11-17",
+        "open": 315000.0,
+        "high": 321000.0,
+        "low": 303000.0,
+        "close": 304500.0,
+        "volume": 247095,
+        "amount": null,
+        "change_pct": -4.25
+      },
+      {
+        "date": "2026-11-18",
+        "open": 309000.0,
+        "high": 313500.0,
+        "low": 298000.0,
+        "close": 307000.0,
+        "volume": 227411,
+        "amount": null,
+        "change_pct": 0.82
+      },
+      {
+        "date": "2026-11-19",
+        "open": 305500.0,
+        "high": 310000.0,
+        "low": 296000.0,
+        "close": 303500.0,
+        "volume": 238358,
+        "amount": null,
+        "change_pct": -1.14
+      },
+      {
+        "date": "2026-11-20",
+        "open": 293000.0,
+        "high": 304000.0,
+        "low": 292000.0,
+        "close": 297500.0,
+        "volume": 274753,
+        "amount": null,
+        "change_pct": -1.98
+      },
+      {
+        "date": "2026-11-23",
+        "open": 294000.0,
+        "high": 298500.0,
+        "low": 286000.0,
+        "close": 293000.0,
+        "volume": 280039,
+        "amount": null,
+        "change_pct": -1.51
+      },
+      {
+        "date": "2026-11-24",
+        "open": 298000.0,
+        "high": 316500.0,
+        "low": 297500.0,
+        "close": 304500.0,
+        "volume": 395450,
+        "amount": null,
+        "change_pct": 3.92
+      },
+      {
+        "date": "2026-11-25",
+        "open": 305500.0,
+        "high": 315500.0,
+        "low": 303000.0,
+        "close": 304500.0,
+        "volume": 8198995,
+        "amount": null,
+        "change_pct": 0.0
+      },
+      {
+        "date": "2026-11-26",
+        "open": 309000.0,
+        "high": 319000.0,
+        "low": 301000.0,
+        "close": 304000.0,
+        "volume": 206927,
+        "amount": null,
+        "change_pct": -0.16
+      },
+      {
+        "date": "2026-11-27",
+        "open": 304000.0,
+        "high": 317500.0,
+        "low": 304000.0,
+        "close": 316000.0,
+        "volume": 262216,
+        "amount": null,
+        "change_pct": 3.95
+      },
+      {
+        "date": "2026-11-30",
+        "open": 317000.0,
+        "high": 323000.0,
+        "low": 316000.0,
+        "close": 322000.0,
+        "volume": 343737,
+        "amount": null,
+        "change_pct": 1.9
+      },
+      {
+        "date": "2026-12-01",
+        "open": 322000.0,
+        "high": 327000.0,
+        "low": 320500.0,
+        "close": 324500.0,
+        "volume": 221507,
+        "amount": null,
+        "change_pct": 0.78
+      },
+      {
+        "date": "2026-12-02",
+        "open": 325500.0,
+        "high": 328000.0,
+        "low": 316500.0,
+        "close": 318500.0,
+        "volume": 253989,
+        "amount": null,
+        "change_pct": -1.85
+      },
+      {
+        "date": "2026-12-03",
+        "open": 323000.0,
+        "high": 328500.0,
+        "low": 320500.0,
+        "close": 325500.0,
+        "volume": 234097,
+        "amount": null,
+        "change_pct": 2.2
+      },
+      {
+        "date": "2026-12-04",
+        "open": 327000.0,
+        "high": 328000.0,
+        "low": 308500.0,
+        "close": 313000.0,
+        "volume": 302640,
+        "amount": null,
+        "change_pct": -3.84
+      },
+      {
+        "date": "2026-12-07",
+        "open": 312500.0,
+        "high": 317000.0,
+        "low": 293500.0,
+        "close": 304500.0,
+        "volume": 334895,
+        "amount": null,
+        "change_pct": -2.72
+      },
+      {
+        "date": "2026-12-08",
+        "open": 299500.0,
+        "high": 328000.0,
+        "low": 297000.0,
+        "close": 323500.0,
+        "volume": 407152,
+        "amount": null,
+        "change_pct": 6.24
+      }
+    ],
+    "latest_change_pct": 0.06239737274220033,
+    "avg_volume_20d": 667806.5,
+    "gain_5d": -0.31,
+    "gain_20d": -1.37,
+    "gain_60d": -12.8
+  },
+  "volume_data": {
+    "latest_volume": 407152,
+    "avg_volume": 667806.5,
+    "volume_ratio": 0.6096855900623909,
+    "latest_amount": null
+  },
+  "financial_data": {},
+  "disclosures": [],
+  "news": [
+    {
+      "title": "LG에너지솔루션, 사이버 공격에 사상 첫 국내외 생산중단 - 디일렉",
+      "published_at": "Mon, 07 Dec 2026 02:02:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlcVlEQ0dENlBnc0hwWUJYM0VXNGp0NWNHOVh4eFlNY2ZVdWg0clBOUjdiWDY1SVJLX0ViMzRsQlF3ZDc0c1dQdXV1RnhrSDBQT0ZLR1dQanBNb1g1RHBualBxWHA3dw?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:56+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "LG에너지솔루션, 사이버 공격에 전 세계 생산 중단…주가 2주 만에 최저 - Investing.com 한국어",
+      "published_at": "Mon, 07 Dec 2026 02:07:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ca0ZNNWJFbVBYRlh0QzZHaHFwQUQxNkpabkE1SURSU3NJZ0Y3SXNiUjUtdndTMG4xYTh3Tm9mdlJKd1NpcURFNmRSQS1PU1o0SDVJTUc3aVVUSExPOWNqWjlCajdETkFPOWRMVkRtcXc?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:56+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "LG에너지솔루션, 공장 15곳 중 10곳 생산 재개 - 뉴스핌",
+      "published_at": "Mon, 07 Dec 2026 13:31:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mVmxnbkVmY0xYaW5nVmVGb2NsdkdZMFN5clJnVFQxXzcyaTh6aXJRY0w1WkpOSXFFbUNxSnpJR0c3VzVhVF9qSmxmM2NScEtkZGlIbzM4NnRjdHRS?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:56+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "해킹 한 번에… 제조업 ‘셧다운 공포’ - 조선일보",
+      "published_at": "Mon, 07 Dec 2026 16:04:25 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMEJNMjZUa1JOMFVTODFJbDNtTXlBaHk4NnNjYlExU0xXX19VbnJ5UGRSdDRmYzZDTXZIbDlaRWRTR3lWek5QZnBWVmljM0hSUVlwM3FFRWNlYTJHVEY4UDl0d2ZmYTVPckhhVjBXOUNjQkt3VTljMUN2QThwbW5rbGZWeEl3bUI3Q3RCMkg1QQ?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:56+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "LG에너지솔루션, 사이버 공격 피해 복구…글로벌 생산시설 10곳 가동 재개 - 전자신문",
+      "published_at": "Mon, 07 Dec 2026 23:01:31 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoSHI1eldQWkxzcG9wal9HOEphT0tqM2E4RTczVmljcGZXdHRIY2xIeEJtYkJWRk10VHV0YlFhTnRUQlhOLWFMUGh3SkdFZw?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:56+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "산업부·KISA, 사이버공격 피해 LG엔솔 현장 방문 조사 - 연합뉴스",
+      "published_at": "Mon, 07 Dec 2026 23:25:38 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CNUpIUi1DRTZOOVd5LU90MV9hQ3B2eGZGdnlFWE1aUW5CZHQzQmFkbmhoT092LWdOTUhGTHZUUE5VRVJRMjYtVjZ0azNwSEtTT0JhTHRNdmlnMFXSAWBBVV95cUxOTDg3QzcyOTE3azZVaWdwNFB1cW9vOGFBWmxVcGtUem1CTVVPR1QwYXVRZTVLZ2p1WVdGNU81YW1hV0VWVkdqX0pmcEs0V1pyeW0tTHMtYjllOE1tQ21aZTM?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:56+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "LG에너지솔루션 \"사이버공격으로 중단된 생산시설 15곳 중 13곳 재개\" - MBC 뉴스",
+      "published_at": "Mon, 07 Dec 2026 23:42:23 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52U2x3TXV3YU5BRXlsZVV4SGpLSHRkS1I1ejdzeWZmR3ZrZlpRSHBXUkQ2S2FHZWhnY0FNMGsxMEJlX0xaRTRZY0xjZklsTC1ESjNpNkNjajc1dVY3dXllemFVOG9qQlhTcE5JWml0T21JUkJ20gF0QVVfeXFMUGJid1Y4OU43dzNsNy05bGgxc3d1c2ZUWXFLWG5KQ3NGZXIyMHNJWHBuZ2k2T1dwVXdBcGFubFVsY1UxTG9GbkdKdFBEQ3RVOFNBSjJRdXlUOUpHeFNTQWhsUGhIaUhSWkZPamZ5bTVHelNmYW4?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:56+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "유안타증권 \"LG엔솔, 3번째 보안 침해…주가 변동성 클 것\" - 연합뉴스",
+      "published_at": "Mon, 07 Dec 2026 23:44:59 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01RjE1cHpDZ0Q3TFpaWG0yZjNTZUMtRXF4VHhEXzVlMXlZZVhtVlU4eU9NdnFVM0IybjRPU3prTkZFU0hfLTBqRWNnYVFIdVJtQTNhX09ZdHJTY0hJYUpVWdIBYEFVX3lxTE01RjE1cHpDZ0Q3TFpaWG0yZjNTZUMtRXF4VHhEXzVlMXlZZVhtVlU4eU9NdnFVM0IybjRPU3prTkZFU0hfLTBqRWNnYVFIdVJtQTNhX09ZdHJTY0hJYUpVWQ?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:56+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "\"해킹 피해 LG에너지솔루션, 주가 변동성 불가피\"-유안타 - 머니투데이",
+      "published_at": "Mon, 07 Dec 2026 23:47:04 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIOHNiVFgzR015ZFE2SGNGVVlXVmpLMUdBWlVDM2hVVVlBUGx5NXc2RHpGSXpPdnZSRnNMNlljSXYyR2xUSDN2dExKV3U2QURmeU5IN2haR193U3NRY2FSUHJMdFcybWhG0gFuQVVfeXFMUEc0aXVYQkpURThZS0xpZGNURGdBMC1PQ012NkRVTUxwdDhjSUNackRaMTFrVXp0dWVFaDNhcEdaeU9qY0ZxemZERDI2WnJBRExHZVJWMlZkeURfU0JiTlBZb2pqQjgyT1hPVnpPUWc?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:56+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "LG에너지솔루션, 생산시설 15곳 중 13곳 가동 재개 - 뉴스핌",
+      "published_at": "Mon, 07 Dec 2026 23:49:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fbHJkVHFuV0YzanRYbEltWkZNaUdLNmN5eFljWVhVVGZ4Sy1TaVJzaHo5d1Z5cF9RVXI4ZWdteFZyTm9Dd05FVXFkalR2dTRVMWRMZG9salI0TnRG?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:56+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "13개월 새 3번 뚫린 LG엔솔...주가 향방 가를 두 가지 변수 - 비즈워치",
+      "published_at": "Tue, 08 Dec 2026 00:47:03 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13U0FKRURpQjNBb2VrUHU1b2JGUi1XeUt6UlJYbTlISjQtT3B2V0ZzRTRuYzFMQzdNU0FVYzhEdDBuSHpWNjJDdTdxSk5KWmNrUmNwbFB0NEk3V0kzYW5LdFUyY0w2UkhKUVE?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:56+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "[특징주] LG에너지솔루션, 사이버 공격 피해 복구.. 5%대 '반등' - 글로벌이코노믹",
+      "published_at": "Tue, 08 Dec 2026 00:47:21 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQmVVMHFXWFFuR04xdnREUzluNGUtcmVxYnFtUGRfWklRLVdtZVIwY0hYVGk3RlVwNmZzaXA2YTM4aURjZ21VaUtMa21LdDhLQ3VjZW41aDlEYjVDM3RpU1ppNDZCZ29tb1Z3SWpUcjluRWlWcUFqSEx1UXhWNDV2R21MTVY?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:56+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "[장중수급포착] LG에너지솔루션, 외국인/기관 동시 순매수… 주가 +4.97% - 뉴스핌",
+      "published_at": "Tue, 08 Dec 2026 01:17:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NNzFGUlk4c1RIeVR4QTlXU01wRUdWRHJnRTJSTndnREZmQWNrUFpRc3c4dUdxTm8yN1FWbGxiaFBXSk85c1hfSHpIbU1BRVVxcGYzRnpYa1VCSV92?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:56+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "[1208시황레이더] LG에너지솔루션, 글로벌 생산시설 15곳 중 13곳 가동 재개 소식 등 - 인포스탁데일리",
+      "published_at": "Tue, 08 Dec 2026 02:34:40 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TR1BFYkVlVW4wcm9McWVqVWpQeHRLc2lNQkQyNjVsX3liWTV4T1NLYUZlN0ROa0ZLd18tZXQ0VlFyLXVKNV9WM1lCSXJrREUxY1FXT1FMM3Z3bGNmQUNLcTdtbktFSnRSMjh3VnhmcTRpLTRkU0E?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:56+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "LG에너지솔루션, 사이버 공격 딛고 공장 13곳 재가동…9일 정상화 전망 - 더나은미래",
+      "published_at": "Tue, 08 Dec 2026 02:41:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43emk3SXVLdHd0YXY4cmhfSEdmeFZTem1NRFZyNU0zNGZlalJlZnA3NUtGbFlnYUtNZkh6cnduLUhtRG9qZW12clg1QTF5R0x1amc?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-08T10:33:56+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    }
+  ],
+  "news_clusters": [
+    {
+      "cluster_id": "e3a11cda61a0",
+      "headline": "LG에너지솔루션, 사이버 공격에 사상 첫 국내외 생산중단 - 디일렉",
+      "items": [
+        {
+          "title": "LG에너지솔루션, 사이버 공격에 사상 첫 국내외 생산중단 - 디일렉",
+          "published_at": "Mon, 07 Dec 2026 02:02:00 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlcVlEQ0dENlBnc0hwWUJYM0VXNGp0NWNHOVh4eFlNY2ZVdWg0clBOUjdiWDY1SVJLX0ViMzRsQlF3ZDc0c1dQdXV1RnhrSDBQT0ZLR1dQanBNb1g1RHBualBxWHA3dw?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-08T10:33:56+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Mon, 07 Dec 2026 02:02:00 GMT",
+      "last_published": "Mon, 07 Dec 2026 02:02:00 GMT"
+    },
+    {
+      "cluster_id": "ad13b051b113",
+      "headline": "LG에너지솔루션, 사이버 공격에 전 세계 생산 중단…주가 2주 만에 최저 - Investing.com 한국어",
+      "items": [
+        {
+          "title": "LG에너지솔루션, 사이버 공격에 전 세계 생산 중단…주가 2주 만에 최저 - Investing.com 한국어",
+          "published_at": "Mon, 07 Dec 2026 02:07:00 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ca0ZNNWJFbVBYRlh0QzZHaHFwQUQxNkpabkE1SURSU3NJZ0Y3SXNiUjUtdndTMG4xYTh3Tm9mdlJKd1NpcURFNmRSQS1PU1o0SDVJTUc3aVVUSExPOWNqWjlCajdETkFPOWRMVkRtcXc?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-08T10:33:56+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Mon, 07 Dec 2026 02:07:00 GMT",
+      "last_published": "Mon, 07 Dec 2026 02:07:00 GMT"
+    },
+    {
+      "cluster_id": "adcb85317729",
+      "headline": "LG에너지솔루션, 공장 15곳 중 10곳 생산 재개 - 뉴스핌",
+      "items": [
+        {
+          "title": "LG에너지솔루션, 공장 15곳 중 10곳 생산 재개 - 뉴스핌",
+          "published_at": "Mon, 07 Dec 2026 13:31:00 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mVmxnbkVmY0xYaW5nVmVGb2NsdkdZMFN5clJnVFQxXzcyaTh6aXJRY0w1WkpOSXFFbUNxSnpJR0c3VzVhVF9qSmxmM2NScEtkZGlIbzM4NnRjdHRS?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-08T10:33:56+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Mon, 07 Dec 2026 13:31:00 GMT",
+      "last_published": "Mon, 07 Dec 2026 13:31:00 GMT"
+    },
+    {
+      "cluster_id": "2ddd23663429",
+      "headline": "해킹 한 번에… 제조업 ‘셧다운 공포’ - 조선일보",
+      "items": [
+        {
+          "title": "해킹 한 번에… 제조업 ‘셧다운 공포’ - 조선일보",
+          "published_at": "Mon, 07 Dec 2026 16:04:25 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMEJNMjZUa1JOMFVTODFJbDNtTXlBaHk4NnNjYlExU0xXX19VbnJ5UGRSdDRmYzZDTXZIbDlaRWRTR3lWek5QZnBWVmljM0hSUVlwM3FFRWNlYTJHVEY4UDl0d2ZmYTVPckhhVjBXOUNjQkt3VTljMUN2QThwbW5rbGZWeEl3bUI3Q3RCMkg1QQ?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-08T10:33:56+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Mon, 07 Dec 2026 16:04:25 GMT",
+      "last_published": "Mon, 07 Dec 2026 16:04:25 GMT"
+    },
+    {
+      "cluster_id": "d017b5f9116c",
+      "headline": "LG에너지솔루션, 사이버 공격 피해 복구…글로벌 생산시설 10곳 가동 재개 - 전자신문",
+      "items": [
+        {
+          "title": "LG에너지솔루션, 사이버 공격 피해 복구…글로벌 생산시설 10곳 가동 재개 - 전자신문",
+          "published_at": "Mon, 07 Dec 2026 23:01:31 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoSHI1eldQWkxzcG9wal9HOEphT0tqM2E4RTczVmljcGZXdHRIY2xIeEJtYkJWRk10VHV0YlFhTnRUQlhOLWFMUGh3SkdFZw?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-08T10:33:56+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Mon, 07 Dec 2026 23:01:31 GMT",
+      "last_published": "Mon, 07 Dec 2026 23:01:31 GMT"
+    }
+  ],
+  "industry_data": {},
+  "related_entities": [
+    {
+      "name": "삼성전자",
+      "ticker": "005930",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "000660",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    {
+      "name": "LG에너지솔루션",
+      "ticker": "373220",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    {
+      "name": "삼성바이오로직스",
+      "ticker": "207940",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    {
+      "name": "현대차",
+      "ticker": "005380",
+      "entity_type": "corp",
+      "extra": {}
+    }
+  ],
+  "historical_cases": [],
+  "sources": [
+    {
+      "source_id": "naver.stock",
+      "name": "가격/거래량 데이터",
+      "type": "stock_price",
+      "url": "https://finance.naver.com/item/main.naver?code=373220",
+      "published_at": null,
+      "accessed_at": "2026-12-08T10:33:56+00:00",
+      "original_id": null
+    },
+    {
+      "source_id": "google.news",
+      "name": "Google News",
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlcVlEQ0dENlBnc0hwWUJYM0VXNGp0NWNHOVh4eFlNY2ZVdWg0clBOUjdiWDY1SVJLX0ViMzRsQlF3ZDc0c1dQdXV1RnhrSDBQT0ZLR1dQanBNb1g1RHBualBxWHA3dw?oc=5",
+      "published_at": "Mon, 07 Dec 2026 02:02:00 GMT",
+      "accessed_at": "2026-12-08T10:33:56+00:00",
+      "original_id": null
+    }
+  ],
+  "built_at": "2026-12-08T10:33:56+00:00",
+  "status": "built"
+}

@@ -1,0 +1,37 @@
+{
+  "event_id": "828fa33894d9da44",
+  "event_type": "stock_surge",
+  "entity": {
+    "name": "LG화학",
+    "ticker": "051910",
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-08T10:33:50+00:00",
+  "event_date": "2026-12-08",
+  "event_score": 4,
+  "evidence_score": 3,
+  "publication_type": "B",
+  "reasons": [
+    {
+      "code": "price_up_5",
+      "label": "주가 +5% 이상",
+      "score_contribution": 3,
+      "detail": ""
+    },
+    {
+      "code": "volume_50",
+      "label": "거래량 평균 대비 50% 이상",
+      "score_contribution": 1,
+      "detail": ""
+    }
+  ],
+  "related_sources": [],
+  "status": "verified",
+  "evidence": {
+    "latest_change_pct": 0.08647450110864745,
+    "volume_ratio": 1.5389164412543954,
+    "latest_amount": null
+  },
+  "summary": "LG화학 주가 변동 0.08647450110864745% / 거래량 비율 1.5389164412543954"
+}

@@ -1,0 +1,37 @@
+{
+  "event_id": "c78bfbfef1b69f20",
+  "event_type": "stock_surge",
+  "entity": {
+    "name": "POSCO홀딩스",
+    "ticker": "005490",
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-08T10:33:50+00:00",
+  "event_date": "2026-12-08",
+  "event_score": 5,
+  "evidence_score": 3,
+  "publication_type": "B",
+  "reasons": [
+    {
+      "code": "price_up_5",
+      "label": "주가 +5% 이상",
+      "score_contribution": 3,
+      "detail": ""
+    },
+    {
+      "code": "volume_100",
+      "label": "거래량 평균 대비 100% 이상",
+      "score_contribution": 2,
+      "detail": ""
+    }
+  ],
+  "related_sources": [],
+  "status": "verified",
+  "evidence": {
+    "latest_change_pct": 0.07992565055762081,
+    "volume_ratio": 2.545291424252,
+    "latest_amount": null
+  },
+  "summary": "POSCO홀딩스 주가 변동 0.07992565055762081% / 거래량 비율 2.545291424252"
+}

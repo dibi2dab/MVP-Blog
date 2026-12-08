@@ -1,0 +1,32 @@
+{
+  "event_id": "2b79e19b867ceeaa",
+  "event_type": "news_event",
+  "entity": {
+    "name": "삼성전자 모덱서스 인수 보도, 시총 ",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-08T10:33:50+00:00",
+  "event_date": "Tue, 08 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 삼성전자 모덱서스 인수 보도, 시총 2배 150억 달러로 냉각 회사를 사는 이유… 삼성전자",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZmNQNU5tWHdrbGRnbUlHNkF4VFZHbm52M0twNGlfYnRKUjJCUjFGVUZ3MXZaNTM2MG1pMzJGeXJQV1NJd0RETFgyNFJvaVVSQUNhUk9NZG9aOUdVV29LWXBaVWxEVlYza0pUaXFOcEhaXzBiWWJjMWtRa194Y2w1SnMtblZ0NE40Sm5jUUI4VVBUU3pj?oc=5",
+    "title": "삼성전자 모덱서스 인수 보도, 시총 2배 150억 달러로 냉각 회사를 사는 이유… 삼성전자 주가에는 무엇이 남나 - 네이버 프리미엄콘텐츠"
+  },
+  "summary": "뉴스: 삼성전자 모덱서스 인수 보도, 시총 2배 150억 달러로 냉각 회사를 사는 이유… 삼성전자 주가에는 무엇이 남나 - 네이버 프리미엄콘텐츠"
+}

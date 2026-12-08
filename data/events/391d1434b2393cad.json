@@ -1,0 +1,32 @@
+{
+  "event_id": "391d1434b2393cad",
+  "event_type": "news_event",
+  "entity": {
+    "name": "인터엑스, '공모 한파' 속 12월 ",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-08T10:33:50+00:00",
+  "event_date": "Tue, 08 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 인터엑스, '공모 한파' 속 12월 21일 코스닥 상장…“제조 AI 성장으로 주주가치 높일",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95bHNmTFJnd1J4ZHlPYVc1Vmh4bFIxdWQ3UXkzaElBWV9WTmFObTBVc28xVTJIUTdFYkltZXJzaDM2TFBiS2ctM3d1OFNKUQ?oc=5",
+    "title": "인터엑스, '공모 한파' 속 12월 21일 코스닥 상장…“제조 AI 성장으로 주주가치 높일 것” - 전자신문"
+  },
+  "summary": "뉴스: 인터엑스, '공모 한파' 속 12월 21일 코스닥 상장…“제조 AI 성장으로 주주가치 높일 것” - 전자신문"
+}

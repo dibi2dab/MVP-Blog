@@ -1,0 +1,32 @@
+{
+  "event_id": "1b94e4a7a048afdd",
+  "event_type": "news_event",
+  "entity": {
+    "name": "테슬라 10% 폭락에 합병 무산까지…",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-08T10:33:50+00:00",
+  "event_date": "Mon, 07 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 테슬라 10% 폭락에 합병 무산까지…LG에너지솔루션·삼성SDI도 부담 - 핀포인트뉴스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qRU0zN3dTeEY5NFc0NHB3VE1YRGVYWi0zemJPZGFWaVFpeDJ1OWdiWEFFck84a3daVjJRSU9ESHhtbkJxa3ZRQnpyRGtGWTZuUFdwZXR6MW1hMDRrQkw4SlJLanJUeEhtSjRKMGE4bV9EVloteDVv0gF3QVVfeXFMTmpFTTM3d1N4Rjk0VzQ0cHdUTVhEZVhaLTN6Yk9kYVZpUWl4MnU5Z2JYQUVyTzhrd1pWMlFJT0RIeG1uQnFrdlFCenJEa0ZZNm5QV3BldHoxbWEwNGtCTDhKUktqclR4SG1KNEowYThtX0RWWi14NW8?oc=5",
+    "title": "테슬라 10% 폭락에 합병 무산까지…LG에너지솔루션·삼성SDI도 부담 - 핀포인트뉴스"
+  },
+  "summary": "뉴스: 테슬라 10% 폭락에 합병 무산까지…LG에너지솔루션·삼성SDI도 부담 - 핀포인트뉴스"
+}

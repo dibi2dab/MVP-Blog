@@ -1,0 +1,32 @@
+{
+  "event_id": "e4c81ac31464b12c",
+  "event_type": "news_event",
+  "entity": {
+    "name": "[리포트 브리핑]삼성바이오로직스, '",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-08T10:33:50+00:00",
+  "event_date": "Thu, 22 Oc",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: [리포트 브리핑]삼성바이오로직스, '가이던스 상향, 6공장과 수주도 곧 (3Q26 Revi",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92SHB2a3JrVnFlUTh2T2FqQ3ZWdHZsXzI0M0RiXzhhb0wwU3BNd1JUSnBhR1JVc2pTYXZqN3JWZFZuWWFWU0g2Ykdwemk0Sjd4ekp1RER5WS1WM2lK?oc=5",
+    "title": "[리포트 브리핑]삼성바이오로직스, '가이던스 상향, 6공장과 수주도 곧 (3Q26 Review)' 목표가 1,950,000원 - 하나증권 - 뉴스핌"
+  },
+  "summary": "뉴스: [리포트 브리핑]삼성바이오로직스, '가이던스 상향, 6공장과 수주도 곧 (3Q26 Review)' 목표가 1,950,000원 - 하나증권 - 뉴스핌"
+}
