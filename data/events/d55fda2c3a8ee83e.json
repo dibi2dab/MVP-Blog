@@ -1,0 +1,32 @@
+{
+  "event_id": "d55fda2c3a8ee83e",
+  "event_type": "news_event",
+  "entity": {
+    "name": "블록딜 대신 PRS…포스코홀딩스 '조",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-09T10:44:28+00:00",
+  "event_date": "Tue, 11 Au",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 블록딜 대신 PRS…포스코홀딩스 '조용한 지분 매각' 왜 - 톱데일리",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWQUpwU2otS05tMnk0TWlLdnVRVmpmMHJ0Q2ZPN2ZPM2c4cFBPX2FQd2ZxMHZKR2xzOE41UmJQeFdiX19HRjFxSldXYnYxLTRa?oc=5",
+    "title": "블록딜 대신 PRS…포스코홀딩스 '조용한 지분 매각' 왜 - 톱데일리"
+  },
+  "summary": "뉴스: 블록딜 대신 PRS…포스코홀딩스 '조용한 지분 매각' 왜 - 톱데일리"
+}

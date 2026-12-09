@@ -1,0 +1,32 @@
+{
+  "event_id": "5e1c258a030a1956",
+  "event_type": "news_event",
+  "entity": {
+    "name": "회사 돈으로 ‘허위 유증’해 상폐 회",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-09T10:44:28+00:00",
+  "event_date": "Wed, 09 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 회사 돈으로 ‘허위 유증’해 상폐 회피…증선위, 코스닥 상장사 前 대표 고발 - Chosu",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORWJIcktYVTh3VlBPT3pXZkF1aEhxay1YWVZnYW9vVFY0V3pLSlNYNmFlQzl5VjIwUHlVRjkxNHBJeTRqRUZ2QS1kcEZSZlVZWko2MWFIUVFiUUJramdrQ28xVFJfTGphNFoyNHgxOTlLZDRpM0JqMkJGS0N4Nzd4MWg5M2swcVFU0gGcAUFVX3lxTE9RTTEzRFNFUkFmaS1JbDVNLUwyaDE3WEFESkRYODY0RnVNSjR1R3pDbi04aVNGUmlfcHBqWGZXdjZQMlZnUWlsYmlmZy1kaDFTV2V0UHU1aTBvWXR0Mk5XZzBpU2c2b1o2U1VDUzRVR1Fac3ZwbXFwc3JvNk1XMFdfcHE2Z05OdGFKR3RJUFd2eDdNbDZQRFQzY04wUA?oc=5",
+    "title": "회사 돈으로 ‘허위 유증’해 상폐 회피…증선위, 코스닥 상장사 前 대표 고발 - Chosunbiz"
+  },
+  "summary": "뉴스: 회사 돈으로 ‘허위 유증’해 상폐 회피…증선위, 코스닥 상장사 前 대표 고발 - Chosunbiz"
+}

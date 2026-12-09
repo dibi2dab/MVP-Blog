@@ -1,0 +1,32 @@
+{
+  "event_id": "a6d9880c233b3cf7",
+  "event_type": "news_event",
+  "entity": {
+    "name": "IBK기업은행, '제2회 IBK 코스",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-09T10:44:28+00:00",
+  "event_date": "Wed, 09 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: IBK기업은행, '제2회 IBK 코스닥 붐업 데이' 개최…상장사 50곳 참여 - 뉴스핌",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vdW8tdmdxd0xZdGxIa2MzQ1JmLXliNHp3cV9OX2pyeTlDOXFjRDBFWUVnVGJyWkh3OWpHS1dPb3pJWTg3eDZaZGNGUHZ6ei1hM3R5R2VPQXhaTzNn?oc=5",
+    "title": "IBK기업은행, '제2회 IBK 코스닥 붐업 데이' 개최…상장사 50곳 참여 - 뉴스핌"
+  },
+  "summary": "뉴스: IBK기업은행, '제2회 IBK 코스닥 붐업 데이' 개최…상장사 50곳 참여 - 뉴스핌"
+}

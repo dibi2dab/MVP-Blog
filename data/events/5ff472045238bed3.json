@@ -1,0 +1,32 @@
+{
+  "event_id": "5ff472045238bed3",
+  "event_type": "news_event",
+  "entity": {
+    "name": "상장폐지 피하려 허위 증자…증선위, ",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-09T10:44:28+00:00",
+  "event_date": "Wed, 09 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 상장폐지 피하려 허위 증자…증선위, 코스닥 법인 前 대표 고발 - 조세일보",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGQTBHWjZ3S2U2bDJaM0xvV2FSa3JWQVRNOXRJSWxTT3R1cDlWd1VxVW53OHpqbFFHUHA4Vm1DSDdwQWJfMmxlU2c3eTZNb0EwYl9jR2pvc09RLUY1dENWd3ZLSG5BbXEwdnFQNmxscw?oc=5",
+    "title": "상장폐지 피하려 허위 증자…증선위, 코스닥 법인 前 대표 고발 - 조세일보"
+  },
+  "summary": "뉴스: 상장폐지 피하려 허위 증자…증선위, 코스닥 법인 前 대표 고발 - 조세일보"
+}

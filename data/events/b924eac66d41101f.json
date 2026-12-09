@@ -1,0 +1,32 @@
+{
+  "event_id": "b924eac66d41101f",
+  "event_type": "news_event",
+  "entity": {
+    "name": "[속보] 삼성전자, 美 냉각업체 모덱",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-09T10:44:28+00:00",
+  "event_date": "Tue, 08 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: [속보] 삼성전자, 美 냉각업체 모덱서스 19조원에 인수…역대 최대 M&A - 뉴스핌",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DeVk0aDcwcWxwN094Y1BpYWZSUXFXUGJKQ1FLb0hmeDJLWktBMUs0S3dCTlpteDRiLVdFRHpvUjRTMXVLdnlIZ3pxNlRpaWhPb0RSQS1xVUJMbFU3?oc=5",
+    "title": "[속보] 삼성전자, 美 냉각업체 모덱서스 19조원에 인수…역대 최대 M&A - 뉴스핌"
+  },
+  "summary": "뉴스: [속보] 삼성전자, 美 냉각업체 모덱서스 19조원에 인수…역대 최대 M&A - 뉴스핌"
+}

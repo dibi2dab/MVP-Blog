@@ -1,0 +1,32 @@
+{
+  "event_id": "55c1257480058b01",
+  "event_type": "news_event",
+  "entity": {
+    "name": "KB증권 “삼성바이오로직스, 펩타이드",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-09T10:44:28+00:00",
+  "event_date": "Tue, 08 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: KB증권 “삼성바이오로직스, 펩타이드로 수주 확대 기대…목표가↓” - 팝콘뉴스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3dVBlQzBqaVJyOXVKeTFBc3hwalBxUUFmREREUnV4ZGpqVjdNamRtd1pUbGxpdjhzN3VTeEVNTmhPUThRbnZ4Ty1XZzE3cTlNdUQzT2hsb1NTYU1jMVRfS3pGejl5SEFOZzZGMjZxMNIBckFVX3lxTE1HbFpaa2VHMzZJLVdTczNIbmd2ZEZRa3lDenF3eWxSS2dTNzBQTTF6T2dUYktrQU83TTI5aW90QVNSc2lVSE5iUXN0ZWFFYVhOTEtLOUM3MlM4eFlCWUZuZlU5Wlc2QWlkMldQQk5YTGFjZw?oc=5",
+    "title": "KB증권 “삼성바이오로직스, 펩타이드로 수주 확대 기대…목표가↓” - 팝콘뉴스"
+  },
+  "summary": "뉴스: KB증권 “삼성바이오로직스, 펩타이드로 수주 확대 기대…목표가↓” - 팝콘뉴스"
+}

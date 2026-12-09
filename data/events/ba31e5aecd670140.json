@@ -1,0 +1,32 @@
+{
+  "event_id": "ba31e5aecd670140",
+  "event_type": "news_event",
+  "entity": {
+    "name": "상폐 피하려 허위 유상증자···증선위",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-09T10:44:28+00:00",
+  "event_date": "Wed, 09 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 상폐 피하려 허위 유상증자···증선위, 코스닥 상장사 前 대표 고발 - 서울파이낸스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FalFNZVhFRzVoQ3ZhR2JFSFF1NUc4MHZjOVFXMkxnQ1dNNG5VSjFGWGI3SEh3TTktcFp3WWxvQmZXc3NGVU1iT0pQdGZWYTdtZzdMcmZhcW5lZ3BLS2ZGTEZmZ0tBeGU2dUE?oc=5",
+    "title": "상폐 피하려 허위 유상증자···증선위, 코스닥 상장사 前 대표 고발 - 서울파이낸스"
+  },
+  "summary": "뉴스: 상폐 피하려 허위 유상증자···증선위, 코스닥 상장사 前 대표 고발 - 서울파이낸스"
+}

@@ -1,0 +1,32 @@
+{
+  "event_id": "eb4431255de68bb2",
+  "event_type": "news_event",
+  "entity": {
+    "name": "기존 자금 돌려 허위 유상증자…상장폐",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-09T10:44:28+00:00",
+  "event_date": "Wed, 09 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 기존 자금 돌려 허위 유상증자…상장폐지 회피한 코스닥 전 대표 고발 - 뉴스웍스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fOVBWcXJZaHozZ3VyS0xFZlU5cV9MVzFfZVZmQm8ybUlRT3BlYkxoYW04a2N4d2YyMDBYeFBiNVB1cFJKdUpyRnF6Y1dpcEViSzdBQ0tJaDRhanlMQ25rVFhjOW5Sb0lfN3lfZVJ2RdIBc0FVX3lxTE1UOFpQS19pWWRReXJsRnNIQmZ2TU5tVmp3cGt4Rmp1Q1NqQmFRUEVGd3VvSzdlS2RaZmd1TUhuMWFmN0t0LTdXRWQ5VzJrSHBkanJaOEZQR0xvM2V1OEdzSGxJSG9fM3NhMUk5QmN6dzl4c3c?oc=5",
+    "title": "기존 자금 돌려 허위 유상증자…상장폐지 회피한 코스닥 전 대표 고발 - 뉴스웍스"
+  },
+  "summary": "뉴스: 기존 자금 돌려 허위 유상증자…상장폐지 회피한 코스닥 전 대표 고발 - 뉴스웍스"
+}

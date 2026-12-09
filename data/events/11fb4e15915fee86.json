@@ -1,0 +1,32 @@
+{
+  "event_id": "11fb4e15915fee86",
+  "event_type": "news_event",
+  "entity": {
+    "name": "삼성전자, 19조 원 인수 소식에도 ",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-09T10:44:28+00:00",
+  "event_date": "Wed, 09 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 삼성전자, 19조 원 인수 소식에도 주가는 2%대 하락 - CNews",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96NF95ellSVkt2NUEzalNGaVRjM2ZFQzAxb2h2WjI5NFAxeVVOdWcxOFZUanBnNDlDMEhPcklGTWxubUZGcWVXOUtFakttRlh5UkwtVEEteHAxcXB0cUYyb2J4YWxqbFlNM241NFhLaGUwckx6NU9r?oc=5",
+    "title": "삼성전자, 19조 원 인수 소식에도 주가는 2%대 하락 - CNews"
+  },
+  "summary": "뉴스: 삼성전자, 19조 원 인수 소식에도 주가는 2%대 하락 - CNews"
+}

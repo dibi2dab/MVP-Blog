@@ -1,0 +1,37 @@
+{
+  "event_id": "93da1321de15a85d",
+  "event_type": "stock_surge",
+  "entity": {
+    "name": "코미팜",
+    "ticker": "041960",
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-09T10:44:28+00:00",
+  "event_date": "2026-12-09",
+  "event_score": 4,
+  "evidence_score": 3,
+  "publication_type": "B",
+  "reasons": [
+    {
+      "code": "price_up_5",
+      "label": "주가 +5% 이상",
+      "score_contribution": 3,
+      "detail": ""
+    },
+    {
+      "code": "volume_50",
+      "label": "거래량 평균 대비 50% 이상",
+      "score_contribution": 1,
+      "detail": ""
+    }
+  ],
+  "related_sources": [],
+  "status": "verified",
+  "evidence": {
+    "latest_change_pct": 0.08023255813953488,
+    "volume_ratio": 1.9565217391304348,
+    "latest_amount": null
+  },
+  "summary": "코미팜 주가 변동 0.08023255813953488% / 거래량 비율 1.9565217391304348"
+}

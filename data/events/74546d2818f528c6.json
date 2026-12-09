@@ -1,0 +1,32 @@
+{
+  "event_id": "74546d2818f528c6",
+  "event_type": "news_event",
+  "entity": {
+    "name": "삼성전자, 美 모덱서스 19조에 인수",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-09T10:44:28+00:00",
+  "event_date": "Tue, 08 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 삼성전자, 美 모덱서스 19조에 인수…프리마켓서 하락 출발 - 한국경제",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ybVdQa19iVlBNekpoaE1sSlkwUUI2LUYxNVZ4QzBjM05nMzF1dEdtVHZRTFB5WGlUSjI3N2hxcWs4c0c0UjlmUnJ4Qk9WMTJhNFVPblNZc2tYUQ?oc=5",
+    "title": "삼성전자, 美 모덱서스 19조에 인수…프리마켓서 하락 출발 - 한국경제"
+  },
+  "summary": "뉴스: 삼성전자, 美 모덱서스 19조에 인수…프리마켓서 하락 출발 - 한국경제"
+}

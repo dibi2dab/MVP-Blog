@@ -1,0 +1,32 @@
+{
+  "event_id": "d2df363b03cae39e",
+  "event_type": "news_event",
+  "entity": {
+    "name": "KB증권 “삼성바이오 신규 수주 내년",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-09T10:44:28+00:00",
+  "event_date": "Wed, 09 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: KB증권 “삼성바이오 신규 수주 내년부터 회복할 것” - 재경일보",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5lalU1WGEyLWY5V29vRk1LeldxSTRWV3lrUWk2RExWbDlla1E3VkxjRU4tQk1ZM3EtOF92N1RFbjQ4RENmWllScFQ2VQ?oc=5",
+    "title": "KB증권 “삼성바이오 신규 수주 내년부터 회복할 것” - 재경일보"
+  },
+  "summary": "뉴스: KB증권 “삼성바이오 신규 수주 내년부터 회복할 것” - 재경일보"
+}

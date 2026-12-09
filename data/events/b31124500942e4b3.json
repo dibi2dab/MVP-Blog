@@ -1,0 +1,32 @@
+{
+  "event_id": "b31124500942e4b3",
+  "event_type": "news_event",
+  "entity": {
+    "name": "코스닥 상장사 주주 대면 간담회, 연",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-09T10:44:28+00:00",
+  "event_date": "Tue, 08 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 코스닥 상장사 주주 대면 간담회, 연 1회 의무화 추진 [시그널] - 서울경제",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42VGxhLW1tODZFaGdzREZoNW94dWdTSExZcG1tQVlDZ0V1cjY1dVRQSzRtZ044Vng0UlZLNmtWNjFUWnFnZjlPOXhKbmR5Ymtaa0HSAVNBVV95cUxOY2JsWC1ITWNPczV4VnUzX2ZDWU1iSUtteFVLaU1RZ21mSnVsV280eWdwMUF0a1VkMzAwbnRQTWZMelhLRk1JNGt2Z2VmVk93T1NGSQ?oc=5",
+    "title": "코스닥 상장사 주주 대면 간담회, 연 1회 의무화 추진 [시그널] - 서울경제"
+  },
+  "summary": "뉴스: 코스닥 상장사 주주 대면 간담회, 연 1회 의무화 추진 [시그널] - 서울경제"
+}

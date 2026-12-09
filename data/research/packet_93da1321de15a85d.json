@@ -1,0 +1,1645 @@
+{
+  "event": {
+    "event_id": "93da1321de15a85d",
+    "event_type": "stock_surge",
+    "entity": {
+      "name": "코미팜",
+      "ticker": "041960",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    "detected_at": "2026-12-09T10:44:28+00:00",
+    "event_date": "2026-12-09",
+    "event_score": 4,
+    "evidence_score": 0,
+    "publication_type": "",
+    "reasons": [
+      {
+        "code": "price_up_5",
+        "label": "주가 +5% 이상",
+        "score_contribution": 3,
+        "detail": ""
+      },
+      {
+        "code": "volume_50",
+        "label": "거래량 평균 대비 50% 이상",
+        "score_contribution": 1,
+        "detail": ""
+      }
+    ],
+    "related_sources": [],
+    "status": "researching",
+    "evidence": {
+      "latest_change_pct": 0.08023255813953488,
+      "volume_ratio": 1.9565217391304348,
+      "latest_amount": null
+    },
+    "summary": "코미팜 주가 변동 0.08023255813953488% / 거래량 비율 1.9565217391304348"
+  },
+  "entity": {
+    "name": "코미팜",
+    "ticker": "041960",
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "packet_id": "packet_93da1321de15a85d",
+  "market_data": {
+    "ticker": "041960",
+    "name": "코미팜",
+    "price_series": {
+      "ticker": "041960",
+      "name": "코미팜",
+      "currency": "KRW",
+      "bars": [
+        {
+          "date": "2026-07-30",
+          "open": 6410.0,
+          "high": 6850.0,
+          "low": 6410.0,
+          "close": 6800.0,
+          "volume": 155774,
+          "amount": null,
+          "change_pct": 1.8
+        },
+        {
+          "date": "2026-07-31",
+          "open": 7000.0,
+          "high": 7330.0,
+          "low": 6920.0,
+          "close": 7290.0,
+          "volume": 177945,
+          "amount": null,
+          "change_pct": 7.21
+        },
+        {
+          "date": "2026-08-03",
+          "open": 7290.0,
+          "high": 7560.0,
+          "low": 7120.0,
+          "close": 7220.0,
+          "volume": 155838,
+          "amount": null,
+          "change_pct": -0.96
+        },
+        {
+          "date": "2026-08-04",
+          "open": 7340.0,
+          "high": 7430.0,
+          "low": 7160.0,
+          "close": 7400.0,
+          "volume": 190575,
+          "amount": null,
+          "change_pct": 2.49
+        },
+        {
+          "date": "2026-08-05",
+          "open": 7470.0,
+          "high": 7700.0,
+          "low": 7430.0,
+          "close": 7640.0,
+          "volume": 183767,
+          "amount": null,
+          "change_pct": 3.24
+        },
+        {
+          "date": "2026-08-06",
+          "open": 7600.0,
+          "high": 7780.0,
+          "low": 7550.0,
+          "close": 7630.0,
+          "volume": 160871,
+          "amount": null,
+          "change_pct": -0.13
+        },
+        {
+          "date": "2026-08-07",
+          "open": 7630.0,
+          "high": 8600.0,
+          "low": 7600.0,
+          "close": 8320.0,
+          "volume": 537138,
+          "amount": null,
+          "change_pct": 9.04
+        },
+        {
+          "date": "2026-08-10",
+          "open": 8290.0,
+          "high": 9190.0,
+          "low": 8210.0,
+          "close": 8950.0,
+          "volume": 617622,
+          "amount": null,
+          "change_pct": 7.57
+        },
+        {
+          "date": "2026-08-11",
+          "open": 8960.0,
+          "high": 9420.0,
+          "low": 8870.0,
+          "close": 9250.0,
+          "volume": 417355,
+          "amount": null,
+          "change_pct": 3.35
+        },
+        {
+          "date": "2026-08-12",
+          "open": 9280.0,
+          "high": 9280.0,
+          "low": 8760.0,
+          "close": 9030.0,
+          "volume": 340683,
+          "amount": null,
+          "change_pct": -2.38
+        },
+        {
+          "date": "2026-08-13",
+          "open": 9020.0,
+          "high": 9250.0,
+          "low": 8950.0,
+          "close": 9150.0,
+          "volume": 210596,
+          "amount": null,
+          "change_pct": 1.33
+        },
+        {
+          "date": "2026-08-14",
+          "open": 9010.0,
+          "high": 9370.0,
+          "low": 8950.0,
+          "close": 9200.0,
+          "volume": 159670,
+          "amount": null,
+          "change_pct": 0.55
+        },
+        {
+          "date": "2026-08-18",
+          "open": 9290.0,
+          "high": 9320.0,
+          "low": 8880.0,
+          "close": 8890.0,
+          "volume": 249897,
+          "amount": null,
+          "change_pct": -3.37
+        },
+        {
+          "date": "2026-08-19",
+          "open": 8880.0,
+          "high": 9370.0,
+          "low": 8590.0,
+          "close": 9300.0,
+          "volume": 314478,
+          "amount": null,
+          "change_pct": 4.61
+        },
+        {
+          "date": "2026-08-20",
+          "open": 9430.0,
+          "high": 9940.0,
+          "low": 9320.0,
+          "close": 9740.0,
+          "volume": 617077,
+          "amount": null,
+          "change_pct": 4.73
+        },
+        {
+          "date": "2026-08-21",
+          "open": 9740.0,
+          "high": 9740.0,
+          "low": 9170.0,
+          "close": 9270.0,
+          "volume": 309338,
+          "amount": null,
+          "change_pct": -4.83
+        },
+        {
+          "date": "2026-08-24",
+          "open": 9370.0,
+          "high": 9940.0,
+          "low": 9270.0,
+          "close": 9800.0,
+          "volume": 367646,
+          "amount": null,
+          "change_pct": 5.72
+        },
+        {
+          "date": "2026-08-25",
+          "open": 9730.0,
+          "high": 9900.0,
+          "low": 9060.0,
+          "close": 9230.0,
+          "volume": 324773,
+          "amount": null,
+          "change_pct": -5.82
+        },
+        {
+          "date": "2026-08-26",
+          "open": 9290.0,
+          "high": 9420.0,
+          "low": 8990.0,
+          "close": 9300.0,
+          "volume": 168915,
+          "amount": null,
+          "change_pct": 0.76
+        },
+        {
+          "date": "2026-08-27",
+          "open": 9350.0,
+          "high": 9650.0,
+          "low": 9180.0,
+          "close": 9240.0,
+          "volume": 145803,
+          "amount": null,
+          "change_pct": -0.65
+        },
+        {
+          "date": "2026-08-28",
+          "open": 9240.0,
+          "high": 9390.0,
+          "low": 9180.0,
+          "close": 9260.0,
+          "volume": 109680,
+          "amount": null,
+          "change_pct": 0.22
+        },
+        {
+          "date": "2026-08-31",
+          "open": 9100.0,
+          "high": 9340.0,
+          "low": 8970.0,
+          "close": 9310.0,
+          "volume": 136170,
+          "amount": null,
+          "change_pct": 0.54
+        },
+        {
+          "date": "2026-09-01",
+          "open": 9310.0,
+          "high": 9450.0,
+          "low": 9150.0,
+          "close": 9310.0,
+          "volume": 106627,
+          "amount": null,
+          "change_pct": 0.0
+        },
+        {
+          "date": "2026-09-02",
+          "open": 9230.0,
+          "high": 9870.0,
+          "low": 8200.0,
+          "close": 8680.0,
+          "volume": 925390,
+          "amount": null,
+          "change_pct": -6.77
+        },
+        {
+          "date": "2026-09-03",
+          "open": 8900.0,
+          "high": 9390.0,
+          "low": 8750.0,
+          "close": 9380.0,
+          "volume": 303778,
+          "amount": null,
+          "change_pct": 8.06
+        },
+        {
+          "date": "2026-09-04",
+          "open": 9300.0,
+          "high": 9920.0,
+          "low": 9300.0,
+          "close": 9710.0,
+          "volume": 418173,
+          "amount": null,
+          "change_pct": 3.52
+        },
+        {
+          "date": "2026-09-07",
+          "open": 9800.0,
+          "high": 10210.0,
+          "low": 9690.0,
+          "close": 9920.0,
+          "volume": 377017,
+          "amount": null,
+          "change_pct": 2.16
+        },
+        {
+          "date": "2026-09-08",
+          "open": 9950.0,
+          "high": 10340.0,
+          "low": 9580.0,
+          "close": 9630.0,
+          "volume": 391190,
+          "amount": null,
+          "change_pct": -2.92
+        },
+        {
+          "date": "2026-09-09",
+          "open": 9630.0,
+          "high": 9730.0,
+          "low": 9120.0,
+          "close": 9440.0,
+          "volume": 285324,
+          "amount": null,
+          "change_pct": -1.97
+        },
+        {
+          "date": "2026-09-10",
+          "open": 9410.0,
+          "high": 9460.0,
+          "low": 9200.0,
+          "close": 9280.0,
+          "volume": 123819,
+          "amount": null,
+          "change_pct": -1.69
+        },
+        {
+          "date": "2026-09-11",
+          "open": 9280.0,
+          "high": 9480.0,
+          "low": 9220.0,
+          "close": 9410.0,
+          "volume": 150699,
+          "amount": null,
+          "change_pct": 1.4
+        },
+        {
+          "date": "2026-09-14",
+          "open": 9510.0,
+          "high": 9630.0,
+          "low": 9210.0,
+          "close": 9330.0,
+          "volume": 122713,
+          "amount": null,
+          "change_pct": -0.85
+        },
+        {
+          "date": "2026-09-15",
+          "open": 9260.0,
+          "high": 10380.0,
+          "low": 9220.0,
+          "close": 9890.0,
+          "volume": 310913,
+          "amount": null,
+          "change_pct": 6.0
+        },
+        {
+          "date": "2026-09-16",
+          "open": 9820.0,
+          "high": 9930.0,
+          "low": 9560.0,
+          "close": 9780.0,
+          "volume": 189843,
+          "amount": null,
+          "change_pct": -1.11
+        },
+        {
+          "date": "2026-09-17",
+          "open": 9860.0,
+          "high": 9880.0,
+          "low": 9180.0,
+          "close": 9600.0,
+          "volume": 241805,
+          "amount": null,
+          "change_pct": -1.84
+        },
+        {
+          "date": "2026-09-18",
+          "open": 9610.0,
+          "high": 9840.0,
+          "low": 9550.0,
+          "close": 9830.0,
+          "volume": 208083,
+          "amount": null,
+          "change_pct": 2.4
+        },
+        {
+          "date": "2026-09-21",
+          "open": 9910.0,
+          "high": 10150.0,
+          "low": 9670.0,
+          "close": 9800.0,
+          "volume": 296938,
+          "amount": null,
+          "change_pct": -0.31
+        },
+        {
+          "date": "2026-09-22",
+          "open": 9730.0,
+          "high": 9900.0,
+          "low": 9710.0,
+          "close": 9850.0,
+          "volume": 119451,
+          "amount": null,
+          "change_pct": 0.51
+        },
+        {
+          "date": "2026-09-23",
+          "open": 9960.0,
+          "high": 10690.0,
+          "low": 9790.0,
+          "close": 9930.0,
+          "volume": 497482,
+          "amount": null,
+          "change_pct": 0.81
+        },
+        {
+          "date": "2026-09-28",
+          "open": 9930.0,
+          "high": 10000.0,
+          "low": 9700.0,
+          "close": 9850.0,
+          "volume": 182899,
+          "amount": null,
+          "change_pct": -0.81
+        },
+        {
+          "date": "2026-09-29",
+          "open": 9850.0,
+          "high": 10000.0,
+          "low": 9680.0,
+          "close": 9760.0,
+          "volume": 140865,
+          "amount": null,
+          "change_pct": -0.91
+        },
+        {
+          "date": "2026-09-30",
+          "open": 9750.0,
+          "high": 9930.0,
+          "low": 9650.0,
+          "close": 9740.0,
+          "volume": 136658,
+          "amount": null,
+          "change_pct": -0.2
+        },
+        {
+          "date": "2026-10-01",
+          "open": 9890.0,
+          "high": 10080.0,
+          "low": 9680.0,
+          "close": 9820.0,
+          "volume": 170015,
+          "amount": null,
+          "change_pct": 0.82
+        },
+        {
+          "date": "2026-10-02",
+          "open": 9820.0,
+          "high": 9980.0,
+          "low": 9780.0,
+          "close": 9890.0,
+          "volume": 89691,
+          "amount": null,
+          "change_pct": 0.71
+        },
+        {
+          "date": "2026-10-06",
+          "open": 9900.0,
+          "high": 10640.0,
+          "low": 9810.0,
+          "close": 10490.0,
+          "volume": 464837,
+          "amount": null,
+          "change_pct": 6.07
+        },
+        {
+          "date": "2026-10-07",
+          "open": 10500.0,
+          "high": 11420.0,
+          "low": 10440.0,
+          "close": 10960.0,
+          "volume": 731843,
+          "amount": null,
+          "change_pct": 4.48
+        },
+        {
+          "date": "2026-10-08",
+          "open": 11000.0,
+          "high": 11500.0,
+          "low": 10770.0,
+          "close": 11340.0,
+          "volume": 341066,
+          "amount": null,
+          "change_pct": 3.47
+        },
+        {
+          "date": "2026-10-12",
+          "open": 11360.0,
+          "high": 11420.0,
+          "low": 10940.0,
+          "close": 11130.0,
+          "volume": 259796,
+          "amount": null,
+          "change_pct": -1.85
+        },
+        {
+          "date": "2026-10-13",
+          "open": 11130.0,
+          "high": 11890.0,
+          "low": 10930.0,
+          "close": 11600.0,
+          "volume": 508433,
+          "amount": null,
+          "change_pct": 4.22
+        },
+        {
+          "date": "2026-10-14",
+          "open": 11550.0,
+          "high": 11800.0,
+          "low": 11260.0,
+          "close": 11340.0,
+          "volume": 297886,
+          "amount": null,
+          "change_pct": -2.24
+        },
+        {
+          "date": "2026-10-15",
+          "open": 11100.0,
+          "high": 11200.0,
+          "low": 10390.0,
+          "close": 10610.0,
+          "volume": 537661,
+          "amount": null,
+          "change_pct": -6.44
+        },
+        {
+          "date": "2026-10-16",
+          "open": 10820.0,
+          "high": 11180.0,
+          "low": 10750.0,
+          "close": 10920.0,
+          "volume": 205295,
+          "amount": null,
+          "change_pct": 2.92
+        },
+        {
+          "date": "2026-10-19",
+          "open": 10610.0,
+          "high": 10800.0,
+          "low": 9640.0,
+          "close": 9890.0,
+          "volume": 553430,
+          "amount": null,
+          "change_pct": -9.43
+        },
+        {
+          "date": "2026-10-20",
+          "open": 9950.0,
+          "high": 10180.0,
+          "low": 9500.0,
+          "close": 9620.0,
+          "volume": 240622,
+          "amount": null,
+          "change_pct": -2.73
+        },
+        {
+          "date": "2026-10-21",
+          "open": 9810.0,
+          "high": 9900.0,
+          "low": 9310.0,
+          "close": 9450.0,
+          "volume": 286244,
+          "amount": null,
+          "change_pct": -1.77
+        },
+        {
+          "date": "2026-10-22",
+          "open": 9450.0,
+          "high": 9520.0,
+          "low": 8590.0,
+          "close": 8740.0,
+          "volume": 480821,
+          "amount": null,
+          "change_pct": -7.51
+        },
+        {
+          "date": "2026-10-23",
+          "open": 8720.0,
+          "high": 9020.0,
+          "low": 8480.0,
+          "close": 8560.0,
+          "volume": 365691,
+          "amount": null,
+          "change_pct": -2.06
+        },
+        {
+          "date": "2026-10-26",
+          "open": 8540.0,
+          "high": 8750.0,
+          "low": 8100.0,
+          "close": 8160.0,
+          "volume": 332694,
+          "amount": null,
+          "change_pct": -4.67
+        },
+        {
+          "date": "2026-10-27",
+          "open": 8250.0,
+          "high": 8620.0,
+          "low": 8100.0,
+          "close": 8480.0,
+          "volume": 233183,
+          "amount": null,
+          "change_pct": 3.92
+        },
+        {
+          "date": "2026-10-28",
+          "open": 8360.0,
+          "high": 8890.0,
+          "low": 8360.0,
+          "close": 8700.0,
+          "volume": 181174,
+          "amount": null,
+          "change_pct": 2.59
+        },
+        {
+          "date": "2026-10-29",
+          "open": 8700.0,
+          "high": 8910.0,
+          "low": 8350.0,
+          "close": 8730.0,
+          "volume": 208051,
+          "amount": null,
+          "change_pct": 0.34
+        },
+        {
+          "date": "2026-10-30",
+          "open": 8790.0,
+          "high": 9190.0,
+          "low": 8710.0,
+          "close": 9020.0,
+          "volume": 239943,
+          "amount": null,
+          "change_pct": 3.32
+        },
+        {
+          "date": "2026-11-02",
+          "open": 9140.0,
+          "high": 9140.0,
+          "low": 8650.0,
+          "close": 9000.0,
+          "volume": 180001,
+          "amount": null,
+          "change_pct": -0.22
+        },
+        {
+          "date": "2026-11-03",
+          "open": 8900.0,
+          "high": 9010.0,
+          "low": 8780.0,
+          "close": 8870.0,
+          "volume": 99319,
+          "amount": null,
+          "change_pct": -1.44
+        },
+        {
+          "date": "2026-11-04",
+          "open": 8800.0,
+          "high": 9050.0,
+          "low": 8610.0,
+          "close": 8960.0,
+          "volume": 131068,
+          "amount": null,
+          "change_pct": 1.01
+        },
+        {
+          "date": "2026-11-05",
+          "open": 9010.0,
+          "high": 9180.0,
+          "low": 8780.0,
+          "close": 8860.0,
+          "volume": 123249,
+          "amount": null,
+          "change_pct": -1.12
+        },
+        {
+          "date": "2026-11-06",
+          "open": 8380.0,
+          "high": 8890.0,
+          "low": 8200.0,
+          "close": 8590.0,
+          "volume": 190341,
+          "amount": null,
+          "change_pct": -3.05
+        },
+        {
+          "date": "2026-11-09",
+          "open": 8510.0,
+          "high": 8860.0,
+          "low": 8300.0,
+          "close": 8580.0,
+          "volume": 136638,
+          "amount": null,
+          "change_pct": -0.12
+        },
+        {
+          "date": "2026-11-10",
+          "open": 8570.0,
+          "high": 8700.0,
+          "low": 8260.0,
+          "close": 8470.0,
+          "volume": 295009,
+          "amount": null,
+          "change_pct": -1.28
+        },
+        {
+          "date": "2026-11-11",
+          "open": 8500.0,
+          "high": 8980.0,
+          "low": 8500.0,
+          "close": 8800.0,
+          "volume": 199232,
+          "amount": null,
+          "change_pct": 3.9
+        },
+        {
+          "date": "2026-11-12",
+          "open": 8790.0,
+          "high": 8980.0,
+          "low": 8470.0,
+          "close": 8570.0,
+          "volume": 110417,
+          "amount": null,
+          "change_pct": -2.61
+        },
+        {
+          "date": "2026-11-13",
+          "open": 8530.0,
+          "high": 8660.0,
+          "low": 8330.0,
+          "close": 8430.0,
+          "volume": 119383,
+          "amount": null,
+          "change_pct": -1.63
+        },
+        {
+          "date": "2026-11-16",
+          "open": 8400.0,
+          "high": 8570.0,
+          "low": 8050.0,
+          "close": 8120.0,
+          "volume": 151099,
+          "amount": null,
+          "change_pct": -3.68
+        },
+        {
+          "date": "2026-11-17",
+          "open": 8000.0,
+          "high": 8440.0,
+          "low": 7970.0,
+          "close": 8340.0,
+          "volume": 166944,
+          "amount": null,
+          "change_pct": 2.71
+        },
+        {
+          "date": "2026-11-18",
+          "open": 8340.0,
+          "high": 8490.0,
+          "low": 8240.0,
+          "close": 8480.0,
+          "volume": 116134,
+          "amount": null,
+          "change_pct": 1.68
+        },
+        {
+          "date": "2026-11-19",
+          "open": 8400.0,
+          "high": 8640.0,
+          "low": 8130.0,
+          "close": 8530.0,
+          "volume": 170645,
+          "amount": null,
+          "change_pct": 0.59
+        },
+        {
+          "date": "2026-11-20",
+          "open": 8510.0,
+          "high": 8660.0,
+          "low": 8250.0,
+          "close": 8290.0,
+          "volume": 163339,
+          "amount": null,
+          "change_pct": -2.81
+        },
+        {
+          "date": "2026-11-23",
+          "open": 8110.0,
+          "high": 8490.0,
+          "low": 8090.0,
+          "close": 8240.0,
+          "volume": 136019,
+          "amount": null,
+          "change_pct": -0.6
+        },
+        {
+          "date": "2026-11-24",
+          "open": 8260.0,
+          "high": 8750.0,
+          "low": 8250.0,
+          "close": 8520.0,
+          "volume": 182630,
+          "amount": null,
+          "change_pct": 3.4
+        },
+        {
+          "date": "2026-11-25",
+          "open": 8490.0,
+          "high": 8820.0,
+          "low": 8400.0,
+          "close": 8520.0,
+          "volume": 248625,
+          "amount": null,
+          "change_pct": 0.0
+        },
+        {
+          "date": "2026-11-26",
+          "open": 8580.0,
+          "high": 8740.0,
+          "low": 8460.0,
+          "close": 8560.0,
+          "volume": 102059,
+          "amount": null,
+          "change_pct": 0.47
+        },
+        {
+          "date": "2026-11-27",
+          "open": 8560.0,
+          "high": 8740.0,
+          "low": 8440.0,
+          "close": 8630.0,
+          "volume": 156186,
+          "amount": null,
+          "change_pct": 0.82
+        },
+        {
+          "date": "2026-11-30",
+          "open": 8570.0,
+          "high": 8710.0,
+          "low": 8490.0,
+          "close": 8590.0,
+          "volume": 149656,
+          "amount": null,
+          "change_pct": -0.46
+        },
+        {
+          "date": "2026-12-01",
+          "open": 8560.0,
+          "high": 9410.0,
+          "low": 8560.0,
+          "close": 9120.0,
+          "volume": 379996,
+          "amount": null,
+          "change_pct": 6.17
+        },
+        {
+          "date": "2026-12-02",
+          "open": 9000.0,
+          "high": 9140.0,
+          "low": 8430.0,
+          "close": 8690.0,
+          "volume": 229451,
+          "amount": null,
+          "change_pct": -4.71
+        },
+        {
+          "date": "2026-12-03",
+          "open": 8630.0,
+          "high": 8860.0,
+          "low": 8320.0,
+          "close": 8770.0,
+          "volume": 144292,
+          "amount": null,
+          "change_pct": 0.92
+        },
+        {
+          "date": "2026-12-04",
+          "open": 8750.0,
+          "high": 8880.0,
+          "low": 8200.0,
+          "close": 8290.0,
+          "volume": 221016,
+          "amount": null,
+          "change_pct": -5.47
+        },
+        {
+          "date": "2026-12-07",
+          "open": 8300.0,
+          "high": 8370.0,
+          "low": 7800.0,
+          "close": 8010.0,
+          "volume": 343896,
+          "amount": null,
+          "change_pct": -3.38
+        },
+        {
+          "date": "2026-12-08",
+          "open": 8010.0,
+          "high": 8700.0,
+          "low": 7900.0,
+          "close": 8600.0,
+          "volume": 246113,
+          "amount": null,
+          "change_pct": 7.37
+        },
+        {
+          "date": "2026-12-09",
+          "open": 8480.0,
+          "high": 9460.0,
+          "low": 8380.0,
+          "close": 9290.0,
+          "volume": 365589,
+          "amount": null,
+          "change_pct": 8.02
+        }
+      ],
+      "fetched_at": "2026-12-09T10:44:23+00:00",
+      "source_id": "naver.stock"
+    },
+    "foreign_net_buy": null,
+    "institution_net_buy": null,
+    "generated_at": "2026-12-09T10:44:23+00:00",
+    "source_id": "naver.stock"
+  },
+  "price_data": {
+    "recent_bars": [
+      {
+        "date": "2026-10-29",
+        "open": 8700.0,
+        "high": 8910.0,
+        "low": 8350.0,
+        "close": 8730.0,
+        "volume": 208051,
+        "amount": null,
+        "change_pct": 0.34
+      },
+      {
+        "date": "2026-10-30",
+        "open": 8790.0,
+        "high": 9190.0,
+        "low": 8710.0,
+        "close": 9020.0,
+        "volume": 239943,
+        "amount": null,
+        "change_pct": 3.32
+      },
+      {
+        "date": "2026-11-02",
+        "open": 9140.0,
+        "high": 9140.0,
+        "low": 8650.0,
+        "close": 9000.0,
+        "volume": 180001,
+        "amount": null,
+        "change_pct": -0.22
+      },
+      {
+        "date": "2026-11-03",
+        "open": 8900.0,
+        "high": 9010.0,
+        "low": 8780.0,
+        "close": 8870.0,
+        "volume": 99319,
+        "amount": null,
+        "change_pct": -1.44
+      },
+      {
+        "date": "2026-11-04",
+        "open": 8800.0,
+        "high": 9050.0,
+        "low": 8610.0,
+        "close": 8960.0,
+        "volume": 131068,
+        "amount": null,
+        "change_pct": 1.01
+      },
+      {
+        "date": "2026-11-05",
+        "open": 9010.0,
+        "high": 9180.0,
+        "low": 8780.0,
+        "close": 8860.0,
+        "volume": 123249,
+        "amount": null,
+        "change_pct": -1.12
+      },
+      {
+        "date": "2026-11-06",
+        "open": 8380.0,
+        "high": 8890.0,
+        "low": 8200.0,
+        "close": 8590.0,
+        "volume": 190341,
+        "amount": null,
+        "change_pct": -3.05
+      },
+      {
+        "date": "2026-11-09",
+        "open": 8510.0,
+        "high": 8860.0,
+        "low": 8300.0,
+        "close": 8580.0,
+        "volume": 136638,
+        "amount": null,
+        "change_pct": -0.12
+      },
+      {
+        "date": "2026-11-10",
+        "open": 8570.0,
+        "high": 8700.0,
+        "low": 8260.0,
+        "close": 8470.0,
+        "volume": 295009,
+        "amount": null,
+        "change_pct": -1.28
+      },
+      {
+        "date": "2026-11-11",
+        "open": 8500.0,
+        "high": 8980.0,
+        "low": 8500.0,
+        "close": 8800.0,
+        "volume": 199232,
+        "amount": null,
+        "change_pct": 3.9
+      },
+      {
+        "date": "2026-11-12",
+        "open": 8790.0,
+        "high": 8980.0,
+        "low": 8470.0,
+        "close": 8570.0,
+        "volume": 110417,
+        "amount": null,
+        "change_pct": -2.61
+      },
+      {
+        "date": "2026-11-13",
+        "open": 8530.0,
+        "high": 8660.0,
+        "low": 8330.0,
+        "close": 8430.0,
+        "volume": 119383,
+        "amount": null,
+        "change_pct": -1.63
+      },
+      {
+        "date": "2026-11-16",
+        "open": 8400.0,
+        "high": 8570.0,
+        "low": 8050.0,
+        "close": 8120.0,
+        "volume": 151099,
+        "amount": null,
+        "change_pct": -3.68
+      },
+      {
+        "date": "2026-11-17",
+        "open": 8000.0,
+        "high": 8440.0,
+        "low": 7970.0,
+        "close": 8340.0,
+        "volume": 166944,
+        "amount": null,
+        "change_pct": 2.71
+      },
+      {
+        "date": "2026-11-18",
+        "open": 8340.0,
+        "high": 8490.0,
+        "low": 8240.0,
+        "close": 8480.0,
+        "volume": 116134,
+        "amount": null,
+        "change_pct": 1.68
+      },
+      {
+        "date": "2026-11-19",
+        "open": 8400.0,
+        "high": 8640.0,
+        "low": 8130.0,
+        "close": 8530.0,
+        "volume": 170645,
+        "amount": null,
+        "change_pct": 0.59
+      },
+      {
+        "date": "2026-11-20",
+        "open": 8510.0,
+        "high": 8660.0,
+        "low": 8250.0,
+        "close": 8290.0,
+        "volume": 163339,
+        "amount": null,
+        "change_pct": -2.81
+      },
+      {
+        "date": "2026-11-23",
+        "open": 8110.0,
+        "high": 8490.0,
+        "low": 8090.0,
+        "close": 8240.0,
+        "volume": 136019,
+        "amount": null,
+        "change_pct": -0.6
+      },
+      {
+        "date": "2026-11-24",
+        "open": 8260.0,
+        "high": 8750.0,
+        "low": 8250.0,
+        "close": 8520.0,
+        "volume": 182630,
+        "amount": null,
+        "change_pct": 3.4
+      },
+      {
+        "date": "2026-11-25",
+        "open": 8490.0,
+        "high": 8820.0,
+        "low": 8400.0,
+        "close": 8520.0,
+        "volume": 248625,
+        "amount": null,
+        "change_pct": 0.0
+      },
+      {
+        "date": "2026-11-26",
+        "open": 8580.0,
+        "high": 8740.0,
+        "low": 8460.0,
+        "close": 8560.0,
+        "volume": 102059,
+        "amount": null,
+        "change_pct": 0.47
+      },
+      {
+        "date": "2026-11-27",
+        "open": 8560.0,
+        "high": 8740.0,
+        "low": 8440.0,
+        "close": 8630.0,
+        "volume": 156186,
+        "amount": null,
+        "change_pct": 0.82
+      },
+      {
+        "date": "2026-11-30",
+        "open": 8570.0,
+        "high": 8710.0,
+        "low": 8490.0,
+        "close": 8590.0,
+        "volume": 149656,
+        "amount": null,
+        "change_pct": -0.46
+      },
+      {
+        "date": "2026-12-01",
+        "open": 8560.0,
+        "high": 9410.0,
+        "low": 8560.0,
+        "close": 9120.0,
+        "volume": 379996,
+        "amount": null,
+        "change_pct": 6.17
+      },
+      {
+        "date": "2026-12-02",
+        "open": 9000.0,
+        "high": 9140.0,
+        "low": 8430.0,
+        "close": 8690.0,
+        "volume": 229451,
+        "amount": null,
+        "change_pct": -4.71
+      },
+      {
+        "date": "2026-12-03",
+        "open": 8630.0,
+        "high": 8860.0,
+        "low": 8320.0,
+        "close": 8770.0,
+        "volume": 144292,
+        "amount": null,
+        "change_pct": 0.92
+      },
+      {
+        "date": "2026-12-04",
+        "open": 8750.0,
+        "high": 8880.0,
+        "low": 8200.0,
+        "close": 8290.0,
+        "volume": 221016,
+        "amount": null,
+        "change_pct": -5.47
+      },
+      {
+        "date": "2026-12-07",
+        "open": 8300.0,
+        "high": 8370.0,
+        "low": 7800.0,
+        "close": 8010.0,
+        "volume": 343896,
+        "amount": null,
+        "change_pct": -3.38
+      },
+      {
+        "date": "2026-12-08",
+        "open": 8010.0,
+        "high": 8700.0,
+        "low": 7900.0,
+        "close": 8600.0,
+        "volume": 246113,
+        "amount": null,
+        "change_pct": 7.37
+      },
+      {
+        "date": "2026-12-09",
+        "open": 8480.0,
+        "high": 9460.0,
+        "low": 8380.0,
+        "close": 9290.0,
+        "volume": 365589,
+        "amount": null,
+        "change_pct": 8.02
+      }
+    ],
+    "latest_change_pct": 0.08023255813953488,
+    "avg_volume_20d": 186856.6,
+    "gain_5d": 6.9,
+    "gain_20d": 5.57,
+    "gain_60d": 0.11
+  },
+  "volume_data": {
+    "latest_volume": 365589,
+    "avg_volume": 186856.6,
+    "volume_ratio": 1.9565217391304348,
+    "latest_amount": null
+  },
+  "financial_data": {},
+  "disclosures": [],
+  "news": [
+    {
+      "title": "내외신, 코미팜 - 씽크풀 AI",
+      "published_at": "Fri, 04 Dec 2026 13:29:36 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NVXBkZjZ5MlVMQ3dwQjFRSm43VG1pdlVndGRQc1hrTlVjeU5WdjVXM2MtODgxdnZCT2htdF9GSmJRZlpBSVMxY2l2TnMyNVAwN2l5d2dCZDZsWV9ZeGFES2pud1RzWXdR?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-09T10:44:30+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "ASF백신 개발 현황은? 코미팜 서정향 연구소장, 경상국립대 수의대에서 특강 - 데일리벳",
+      "published_at": "Fri, 04 Dec 2026 23:08:54 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KRV9ZUm5rcXdROVNXeFl6UFhLaGRCMTVBbXl1SUFlVkJ0ekNtczdiMG9kMEVhTGNxZ2w3WUFBQl93VXZzMlBwbmMzTEJFM29Ub0Q2aWQyQl9zdw?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-09T10:44:29+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "임상신청 계획만 밝혔을 뿐인데···'코미팜' 주가 급등 논란 - 의사신문",
+      "published_at": "Fri, 06 Mar 2020 08:00:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02ZzVLdnA0ZUpBZkJldTJmRHhWem4wS3dYamNpeGtXaEY2dUNvZk45T0JVaFBhT1hHMXZTTHNIYXN5cnE1eXhHaGs0ZWR5Z0VDMlVZMnE4YTJYZnIwQjlrcUo0ZEx6Tk5sckcyZFdZRQ?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-09T10:44:29+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "[주가] 8월 7일 주요 제약·바이오·기기 5% 변동 현황 - 메디파나뉴스",
+      "published_at": "Fri, 07 Aug 2026 07:00:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDZHZVUUdYcEhrdFUzYXhQRlI4eWdTb2dRd3FyR28xQlJBYUlLMzE3TFZNRVl5a1BjbUJvS1MzZC1XaDM1VFc1eXJ2SjQzWGtJMXNrZVVCSUNFMDQxa2dqMUNGYVV4Z0hremNn?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-09T10:44:29+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "코미팜 주가 불기둥… 잠잠하던 코로나19 테마 다시 살아났다 - 핀포인트뉴스",
+      "published_at": "Fri, 07 Aug 2026 07:00:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBScElNZjRuTF9NRjh4aHNfZTA1Szd1aGpaRS1EbWlMWk5qU2dYWlVfRG9vWXpUVUYwTEJuS1pzZElMTkpoSy1FSTNrWTdVYnRsZGFZMFlMT0F6LTFyQzVtRW1sU0xsS1VydUdkOGpEa25kYkHSAXdBVV95cUxONUJRVzQ5LTQ3UGF0WFllLXlqSVhMaWJQMFBLQ2Q4bHVMVmxrZ3BXNHlMampjVlFLZ3VaRVJUWU55RXAwS0NXYW1PN1RFOW9TUVRZQUpDR2FiQW1oUkI4X3RoM0RrWXh5blJ5LXBlSS1hYkxLZm9PVQ?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-09T10:44:29+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "'강도다리 질병 피해 줄인다'…경북어업기술원·코미팜 협약 - 연합뉴스",
+      "published_at": "Fri, 16 Oct 2026 07:00:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZa2ZCb1NIWGtRNHI3WkJ4WmxnWmtWMXRhWWJ5NTYyLTRGelNrYy1oQmVSQW43ektDUVhDQnNJQmgxd2V0SlBRN2Vpd3dILWJUTXpaNVZWV3BQT3PSAWBBVV95cUxPSkRoM3ZPNWNiUHBBZjNwclpCM3FvYjFMcGJ5VWota19OOHg5bUtucnZLeGNzVjdNdTFkY2JrZ3d0MG9EZlFyUi1IbFdsSDRWSDNYN0lnRHdpZlg5TWs1cWw?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-09T10:44:29+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "코미팜, \"미국 FDA 임상 승인\"...장중 주가 '급등' - 초이스경제",
+      "published_at": "Fri, 20 Dec 2019 08:00:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5bDFURmxrTWxiWHpJZGlHcDBnaTBLOVQyS2YxaHpfRDB6ZE1yeklYNUdHeGR6OVgta3BEUy1UNWpreXpmWDJlWDRJeG82UVFNX2lkMFdfT1d6SWpSM2hXUEVJVzdSWTNFYzRHMVRB?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-09T10:44:29+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "코미팜 (041960) - 씽크풀 AI",
+      "published_at": "Mon, 08 Aug 2022 19:41:53 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBESFExbURYZGpvejZpSGxnV2xmLVRQNFpHVlJFbjlreU12Yml4M2g1cHhJQ2dibDZqUGk4SloyNm1NcUE3d1JjWnhqTQ?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-09T10:44:29+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "[코미팜 톺아보기] 오너家 보유지분 61% 주담대 묶여…이자부담 '허덕' - 딜사이트",
+      "published_at": "Mon, 08 Sep 2025 07:00:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oOEl1OFRNNEVyaFlMN2FuTDN0Y3hkUWlsQW9oZ2NkOXdqVkIwZXZqYzFmZUVReW9lT1pKbzh2cTN4RTNReVVaY0oxeVl5UDQ?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-09T10:44:29+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "허가는 손에 쥐었는데 계약서는 아직∙∙∙코미팜 ASF 백신의 시간표 - 리드경제",
+      "published_at": "Mon, 10 Aug 2026 07:00:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15Q0VCc1RWR1dpRzZzNTdZRl9yN24tNzBJMnI4LWEwb0dVSEd2NW9GQ0ZWZ2dxRUwzUDAxY3pPMUh4OGRmNzVuQzBQN3pfSmZIUU1RdXVMWFQzVnJrMEpjRlZFLVJZTWt6MFNoNTVqdw?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-09T10:44:29+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "세계 첫 글로벌 ASF 백신 향한 중앙·코미팜...IPVS서 상용화 본격화 - 돼지와사람",
+      "published_at": "Sun, 28 Jun 2026 07:00:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CdnRtVFp1OTFTZTBrY3FkbnVtWU1GNm54RE5saTcxcW9PWVpPRlN4bnFqX251OG85N1Y1SGdGUGFUYzZNUVpkeXVxMG1JTXdmdVZBQU96LW5VWHdYem5RTHdB?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-09T10:44:29+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "코미팜, 해외 매출 증가세...ASF 백신 '플러스알파' - PRESS9",
+      "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1Z3NabDBmRXhUSFVuYm5OMjFmak54MXJWOTh6SWJHREhFd1R6NXFJT0FDNXJYVlRuXzFUdVJyZG4tVkJFWXBIb3JFSFNPbnhKQU5GMkpEcDBSbjdCcVdINklITWNEUQ?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-09T10:44:29+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "코미팜 'ASF 백신, 필리핀 상업용 승인 기대'…BAI 심사 진행 - 데일리한국",
+      "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzSklBS1J6WTFLU1IyNVllUXJNVEtucWdjR3d3S3d2WGZBd2Y1V29CNXpXOHdoLUtUTlowMG9ucW9UdGhHVnNsTDhoMUNoTUVOcDRFd2tHaFhwSnhxZ0ZuUEJyemN6SGlqY1BMYmREWdIBc0FVX3lxTE5YQ19kaXZleGhSRTl4eUstMTJUdU94YTBHTzBRM0g0LUNaTDdmVW56b2x3OWZWSnpZaTloNk1Scnk1eWpqdVhLZDl6VF9SY19ZOWFGZUJOWDFfWDVvbFJRbE9TVXAtZDZZQ1Q2U0hQQWpVQWM?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-09T10:44:29+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "코미팜, 이자 0% CB 발행 가능했던 이유…주가반등ㆍ백신상업화 기대감 반영 - 메디코파마",
+      "published_at": "Thu, 31 Jul 2025 07:00:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqaDd2enZlM3Ffa1llR0loaFhSOFVZNXBTU3ZPcFl4V2NpYlNUVW5nSXpMazc0NUhzcWxkQVRXTExiUHJfaVlOZ3pueXgySVZFaGcyUkQzQVlJaWxXbnBzamEzSTBjYldsZXNDOURiQ3ZHZw?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-09T10:44:29+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "양용진, 코미팜 주식 계속 사들여 주가부양 의지 보여 - 비즈니스포스트",
+      "published_at": "Tue, 03 Jul 2018 07:00:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YQXYtSW9BNnVTVTJRRzRRV191dVFfb0hjdGQzUEJQYzY4bU4zQVBLZ2xKVHRqSG1aSjZlSFVDWnFJV2s3UVhxN0d5cmpLT2VpSXE5M2VudTVuSlppZ1pwWVY3M09NaWx2cXJtS2FDclhpZw?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-09T10:44:29+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    }
+  ],
+  "news_clusters": [
+    {
+      "cluster_id": "3363c6bef076",
+      "headline": "내외신, 코미팜 - 씽크풀 AI",
+      "items": [
+        {
+          "title": "내외신, 코미팜 - 씽크풀 AI",
+          "published_at": "Fri, 04 Dec 2026 13:29:36 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NVXBkZjZ5MlVMQ3dwQjFRSm43VG1pdlVndGRQc1hrTlVjeU5WdjVXM2MtODgxdnZCT2htdF9GSmJRZlpBSVMxY2l2TnMyNVAwN2l5d2dCZDZsWV9ZeGFES2pud1RzWXdR?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-09T10:44:30+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Fri, 04 Dec 2026 13:29:36 GMT",
+      "last_published": "Fri, 04 Dec 2026 13:29:36 GMT"
+    },
+    {
+      "cluster_id": "cd73881e1755",
+      "headline": "ASF백신 개발 현황은? 코미팜 서정향 연구소장, 경상국립대 수의대에서 특강 - 데일리벳",
+      "items": [
+        {
+          "title": "ASF백신 개발 현황은? 코미팜 서정향 연구소장, 경상국립대 수의대에서 특강 - 데일리벳",
+          "published_at": "Fri, 04 Dec 2026 23:08:54 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KRV9ZUm5rcXdROVNXeFl6UFhLaGRCMTVBbXl1SUFlVkJ0ekNtczdiMG9kMEVhTGNxZ2w3WUFBQl93VXZzMlBwbmMzTEJFM29Ub0Q2aWQyQl9zdw?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-09T10:44:29+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Fri, 04 Dec 2026 23:08:54 GMT",
+      "last_published": "Fri, 04 Dec 2026 23:08:54 GMT"
+    },
+    {
+      "cluster_id": "17eeef2f5831",
+      "headline": "임상신청 계획만 밝혔을 뿐인데···'코미팜' 주가 급등 논란 - 의사신문",
+      "items": [
+        {
+          "title": "임상신청 계획만 밝혔을 뿐인데···'코미팜' 주가 급등 논란 - 의사신문",
+          "published_at": "Fri, 06 Mar 2020 08:00:00 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02ZzVLdnA0ZUpBZkJldTJmRHhWem4wS3dYamNpeGtXaEY2dUNvZk45T0JVaFBhT1hHMXZTTHNIYXN5cnE1eXhHaGs0ZWR5Z0VDMlVZMnE4YTJYZnIwQjlrcUo0ZEx6Tk5sckcyZFdZRQ?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-09T10:44:29+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Fri, 06 Mar 2020 08:00:00 GMT",
+      "last_published": "Fri, 06 Mar 2020 08:00:00 GMT"
+    },
+    {
+      "cluster_id": "c919d03ae6ae",
+      "headline": "[주가] 8월 7일 주요 제약·바이오·기기 5% 변동 현황 - 메디파나뉴스",
+      "items": [
+        {
+          "title": "[주가] 8월 7일 주요 제약·바이오·기기 5% 변동 현황 - 메디파나뉴스",
+          "published_at": "Fri, 07 Aug 2026 07:00:00 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDZHZVUUdYcEhrdFUzYXhQRlI4eWdTb2dRd3FyR28xQlJBYUlLMzE3TFZNRVl5a1BjbUJvS1MzZC1XaDM1VFc1eXJ2SjQzWGtJMXNrZVVCSUNFMDQxa2dqMUNGYVV4Z0hremNn?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-09T10:44:29+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Fri, 07 Aug 2026 07:00:00 GMT",
+      "last_published": "Fri, 07 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "cluster_id": "4a46dcd6c3dc",
+      "headline": "코미팜 주가 불기둥… 잠잠하던 코로나19 테마 다시 살아났다 - 핀포인트뉴스",
+      "items": [
+        {
+          "title": "코미팜 주가 불기둥… 잠잠하던 코로나19 테마 다시 살아났다 - 핀포인트뉴스",
+          "published_at": "Fri, 07 Aug 2026 07:00:00 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBScElNZjRuTF9NRjh4aHNfZTA1Szd1aGpaRS1EbWlMWk5qU2dYWlVfRG9vWXpUVUYwTEJuS1pzZElMTkpoSy1FSTNrWTdVYnRsZGFZMFlMT0F6LTFyQzVtRW1sU0xsS1VydUdkOGpEa25kYkHSAXdBVV95cUxONUJRVzQ5LTQ3UGF0WFllLXlqSVhMaWJQMFBLQ2Q4bHVMVmxrZ3BXNHlMampjVlFLZ3VaRVJUWU55RXAwS0NXYW1PN1RFOW9TUVRZQUpDR2FiQW1oUkI4X3RoM0RrWXh5blJ5LXBlSS1hYkxLZm9PVQ?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-09T10:44:29+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Fri, 07 Aug 2026 07:00:00 GMT",
+      "last_published": "Fri, 07 Aug 2026 07:00:00 GMT"
+    }
+  ],
+  "industry_data": {},
+  "related_entities": [
+    {
+      "name": "삼성전자",
+      "ticker": "005930",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "000660",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    {
+      "name": "LG에너지솔루션",
+      "ticker": "373220",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    {
+      "name": "삼성바이오로직스",
+      "ticker": "207940",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    {
+      "name": "현대차",
+      "ticker": "005380",
+      "entity_type": "corp",
+      "extra": {}
+    }
+  ],
+  "historical_cases": [],
+  "sources": [
+    {
+      "source_id": "naver.stock",
+      "name": "가격/거래량 데이터",
+      "type": "stock_price",
+      "url": "https://finance.naver.com/item/main.naver?code=041960",
+      "published_at": null,
+      "accessed_at": "2026-12-09T10:44:29+00:00",
+      "original_id": null
+    },
+    {
+      "source_id": "google.news",
+      "name": "Google News",
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NVXBkZjZ5MlVMQ3dwQjFRSm43VG1pdlVndGRQc1hrTlVjeU5WdjVXM2MtODgxdnZCT2htdF9GSmJRZlpBSVMxY2l2TnMyNVAwN2l5d2dCZDZsWV9ZeGFES2pud1RzWXdR?oc=5",
+      "published_at": "Fri, 04 Dec 2026 13:29:36 GMT",
+      "accessed_at": "2026-12-09T10:44:30+00:00",
+      "original_id": null
+    }
+  ],
+  "built_at": "2026-12-09T10:44:29+00:00",
+  "status": "built"
+}

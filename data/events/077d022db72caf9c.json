@@ -1,0 +1,32 @@
+{
+  "event_id": "077d022db72caf9c",
+  "event_type": "news_event",
+  "entity": {
+    "name": "“펩타이드 인수땐 매출 7조 간다”…",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-09T10:44:28+00:00",
+  "event_date": "Tue, 08 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: “펩타이드 인수땐 매출 7조 간다”…삼성바이오 목표가는 왜 하향? [오늘 나온 보고서] -",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3SjZYZGhDc2dQZlpZZ0luUnRSOU1SOWZnSkJtOGVXU2F5WkZVd3g2ME1wVkp0amhWS3lLcGpsMy1OZFVsc3dxem5HQjBSTW9JQ3c?oc=5",
+    "title": "“펩타이드 인수땐 매출 7조 간다”…삼성바이오 목표가는 왜 하향? [오늘 나온 보고서] - 매일경제 마켓"
+  },
+  "summary": "뉴스: “펩타이드 인수땐 매출 7조 간다”…삼성바이오 목표가는 왜 하향? [오늘 나온 보고서] - 매일경제 마켓"
+}

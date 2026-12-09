@@ -1,0 +1,32 @@
+{
+  "event_id": "a0aaaa17b400269f",
+  "event_type": "news_event",
+  "entity": {
+    "name": "삼성바이오, 펩타이드 실적 더하면 내",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-09T10:44:28+00:00",
+  "event_date": "Wed, 09 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 삼성바이오, 펩타이드 실적 더하면 내년 매출 7조…LG씨엔에스, AI 인프라·금융 차세대 ",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pOFA4eVprUE8xVXNja2swSnhjUWp6MVpUcFljd0lPMVJhSkNIUTJrS1Z6di1ONG9hb2FyRm5PSUFiYWl6cHUtcklMMDJFeHAwZWVUNkY0WlNkQQ?oc=5",
+    "title": "삼성바이오, 펩타이드 실적 더하면 내년 매출 7조…LG씨엔에스, AI 인프라·금융 차세대 수주로 성장 [株토피아] - 파이낸셜뉴스"
+  },
+  "summary": "뉴스: 삼성바이오, 펩타이드 실적 더하면 내년 매출 7조…LG씨엔에스, AI 인프라·금융 차세대 수주로 성장 [株토피아] - 파이낸셜뉴스"
+}
