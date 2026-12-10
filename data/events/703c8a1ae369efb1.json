@@ -1,0 +1,32 @@
+{
+  "event_id": "703c8a1ae369efb1",
+  "event_type": "news_event",
+  "entity": {
+    "name": "금융 당국, 허위 유상증자로 상장폐지",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-10T13:59:10+00:00",
+  "event_date": "Wed, 09 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 금융 당국, 허위 유상증자로 상장폐지 회피한 코스닥 상장사 전 대표 고발 - MBC 뉴스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83RzAtaVNURS1RLWt3TlB4cUVsdVNyNWs5SGFUVFhFTXotQVFIMlJWdXFQTEdfcENPMkZqRTVRN0h6NFB4UDBBM1pjNnJkdmFpVXlERlhTMFBqYmlibTRUeTdUVFRNZ2Z5M09jc0xQYWIzSDBr0gF0QVVfeXFMTnpybGI1S3JZZHhwbUptbDZPLXptY1FicE5KM29raC1PZlA1N2F6RG9uemhjTzV3VnZFMm1mM1ZxMzNUQ2lVZHJLZGZDamZyMV9fZWdHN005VlpORUQ4Q05UU1RKQkd6dEQ4YUw4YkJaX3o0MjI?oc=5",
+    "title": "금융 당국, 허위 유상증자로 상장폐지 회피한 코스닥 상장사 전 대표 고발 - MBC 뉴스"
+  },
+  "summary": "뉴스: 금융 당국, 허위 유상증자로 상장폐지 회피한 코스닥 상장사 전 대표 고발 - MBC 뉴스"
+}

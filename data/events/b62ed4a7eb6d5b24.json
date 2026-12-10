@@ -1,0 +1,32 @@
+{
+  "event_id": "b62ed4a7eb6d5b24",
+  "event_type": "news_event",
+  "entity": {
+    "name": "삼성바이오로직스, 유증 조달액 336",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-10T13:59:10+00:00",
+  "event_date": "Mon, 07 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 삼성바이오로직스, 유증 조달액 3360억 줄어…6공장 자금 뺐다 - 이포커스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wUWpURE12MWpGZmd6eGRTYmJlNV9BVFNib0I3TW1iWDhEdHN0RHhiQ3o2ZVBQV1hnOUp6d2N5UFVTZjZHeWYyT1pnMjREV2l0NUt1RFVKRVVId1YzZUNaeUdpYXpJOTN3WHlLUE5n?oc=5",
+    "title": "삼성바이오로직스, 유증 조달액 3360억 줄어…6공장 자금 뺐다 - 이포커스"
+  },
+  "summary": "뉴스: 삼성바이오로직스, 유증 조달액 3360억 줄어…6공장 자금 뺐다 - 이포커스"
+}

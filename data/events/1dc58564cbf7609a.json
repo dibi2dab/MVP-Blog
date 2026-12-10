@@ -1,0 +1,32 @@
+{
+  "event_id": "1dc58564cbf7609a",
+  "event_type": "news_event",
+  "entity": {
+    "name": "우리투자스팩1호 14일 코스닥 신규 ",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-10T13:59:10+00:00",
+  "event_date": "Thu, 10 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 우리투자스팩1호 14일 코스닥 신규 상장 - 연합뉴스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkQVlvbEJfT2FkM1lqUVMtY3prMkx1WEdWUmttRTlSNE1TcXRzaFNUT21kN2FaNTFBVFhnY1R2ZnFmU0JLRE83cDJ6T3lsd0p4TVExakhRdUhscWPSAWBBVV95cUxNd3N4OXptN3FyekkzTHY1WV8zZ0JRV2Z1SEFOV2xCcGlPX1BqeVRvVFRqVHNuMDhNWFZkc2taaHlvRTM5bVhTRG1nZVJnRmJseFRhRFNCMUJfY2ROV2h5c1c?oc=5",
+    "title": "우리투자스팩1호 14일 코스닥 신규 상장 - 연합뉴스"
+  },
+  "summary": "뉴스: 우리투자스팩1호 14일 코스닥 신규 상장 - 연합뉴스"
+}

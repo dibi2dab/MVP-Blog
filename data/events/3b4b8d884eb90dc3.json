@@ -1,0 +1,32 @@
+{
+  "event_id": "3b4b8d884eb90dc3",
+  "event_type": "news_event",
+  "entity": {
+    "name": "미부중공업, 내년 베트남 조선소 가동",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-10T13:59:10+00:00",
+  "event_date": "Thu, 10 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 미부중공업, 내년 베트남 조선소 가동과 코스닥 상장 추진 - 뉴스핌",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ac0RBOWstb1YtSVBXODB6cXViOGNJTm1Ob2RHcGduR0xON0hJMVdNbzRlTk92SWhVNThxMGhhYnpYZ0t3NTV6dnVpUm1Zc0lRc2V3OHNuZzRTTUFD?oc=5",
+    "title": "미부중공업, 내년 베트남 조선소 가동과 코스닥 상장 추진 - 뉴스핌"
+  },
+  "summary": "뉴스: 미부중공업, 내년 베트남 조선소 가동과 코스닥 상장 추진 - 뉴스핌"
+}
