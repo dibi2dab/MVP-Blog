@@ -1,0 +1,32 @@
+{
+  "event_id": "e07fda2663e198e0",
+  "event_type": "news_event",
+  "entity": {
+    "name": "엔키화이트햇, 코스닥 시장 신규 상장",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-11T14:33:06+00:00",
+  "event_date": "Fri, 11 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 엔키화이트햇, 코스닥 시장 신규 상장 - 더스탁(The Stock)",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tWTQ3dDNheVZQdzhXTU9TVjRXQTFRWXJxM0FMWjNsbUUwb1J5eFRQUVphOUwxNEdKRlVSN0ZkdDdBLTRxejVnVTVkWk56MDBycWN0Z3hJVnU0VUJGaDBzRzFBalRjX1ZTTXc?oc=5",
+    "title": "엔키화이트햇, 코스닥 시장 신규 상장 - 더스탁(The Stock)"
+  },
+  "summary": "뉴스: 엔키화이트햇, 코스닥 시장 신규 상장 - 더스탁(The Stock)"
+}

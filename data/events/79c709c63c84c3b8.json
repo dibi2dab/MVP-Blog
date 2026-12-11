@@ -1,0 +1,32 @@
+{
+  "event_id": "79c709c63c84c3b8",
+  "event_type": "news_event",
+  "entity": {
+    "name": "\"코스닥 상장폐지 같은 잣대로 안돼\"",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-11T14:33:06+00:00",
+  "event_date": "Thu, 10 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: \"코스닥 상장폐지 같은 잣대로 안돼\"…기술특례 살릴 해법은? - 머니투데이",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OekFmTnE1Nk9XQllOMVdodFBDZ1pfNHg5dUs3WU5fbVd4d2JRLVoteEl1S0wzNTNZM2NhVWdQVHZWdEJYOGlxVXpWMUZESlp5eXA3cnhkZlo2V0lpb2dhc2VlU01VQnljbFHSAW9BVV95cUxNQ3pFUWczSGtIc2h4TDNSaV9WR2QzeGFrU2JPQWRnM1k4aGNWUFlLME80bHRKcmlGcTAtS05yMFR0LWItdEQyWTl3MGVQWExQSEJjdTdqeHlIYXR6OWp4am9yNnhGeDVyRkl6NXJLNGc?oc=5",
+    "title": "\"코스닥 상장폐지 같은 잣대로 안돼\"…기술특례 살릴 해법은? - 머니투데이"
+  },
+  "summary": "뉴스: \"코스닥 상장폐지 같은 잣대로 안돼\"…기술특례 살릴 해법은? - 머니투데이"
+}

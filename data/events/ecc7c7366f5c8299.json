@@ -1,0 +1,32 @@
+{
+  "event_id": "ecc7c7366f5c8299",
+  "event_type": "news_event",
+  "entity": {
+    "name": "데스틴파워, 공모가 6000원 확정.",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-11T14:33:06+00:00",
+  "event_date": "Thu, 10 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 데스틴파워, 공모가 6000원 확정...오는 22일 코스닥 상장 - 전기신문",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90Q01fcVZZU2FjSHFCck4tSkJEOUZkRC1BSFJLMWhRMlZiWHZTbW9MTi1VUlZzbjBfRnpVVE0yVHJ2dVpRSF9QRWk2UmZBZ24xNVFmMm1McEgwaS1JbDJwY0tRSHZ3aGpUcnpaNdIBcEFVX3lxTE5GX25ycHRyd2hFc2VwSk1SbW84cng4VU9nWjk3VVVzOHRKdDY3ajQ2WUxKUVUzYThHSk5RMkMxRmRxWVNOcDUyZGdBQWM4N1huZnhNQ3d4SmRaZkNQbF9TcHlHVFRYM21wSm9FVm50TDM?oc=5",
+    "title": "데스틴파워, 공모가 6000원 확정...오는 22일 코스닥 상장 - 전기신문"
+  },
+  "summary": "뉴스: 데스틴파워, 공모가 6000원 확정...오는 22일 코스닥 상장 - 전기신문"
+}

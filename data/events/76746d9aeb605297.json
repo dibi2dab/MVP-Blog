@@ -1,0 +1,32 @@
+{
+  "event_id": "76746d9aeb605297",
+  "event_type": "news_event",
+  "entity": {
+    "name": "코스피 5000부터 검찰청 폐지까지…",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-11T14:33:06+00:00",
+  "event_date": "Fri, 11 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 코스피 5000부터 검찰청 폐지까지…격동의 2026년 - 경기신문",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BQlI2YXh4QzFBSjZjYjFtNzVRUnpGVFBRUnM2ZFk2S2pHbWM2dTJfVXBseTJmX2ZSTXJnV3piUEV0Nkx6TnM1cGdRbEJuNWRfRzNEVzhnQUJCZEhJekJRYzF3?oc=5",
+    "title": "코스피 5000부터 검찰청 폐지까지…격동의 2026년 - 경기신문"
+  },
+  "summary": "뉴스: 코스피 5000부터 검찰청 폐지까지…격동의 2026년 - 경기신문"
+}

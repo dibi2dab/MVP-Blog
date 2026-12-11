@@ -1,0 +1,32 @@
+{
+  "event_id": "2199256fb642f53a",
+  "event_type": "news_event",
+  "entity": {
+    "name": "상장 첫날부터 일냈다…폭락장 뚫고 2",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-11T14:33:06+00:00",
+  "event_date": "Fri, 11 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 상장 첫날부터 일냈다…폭락장 뚫고 239% 폭등 [종목+] - 한국경제",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42VDZzVTN6R3EwN1NGXzRUTUNFYjg1aV9IWFM0RnB1LVd6MWpocXo5RnhES25UWmJ2NXQ1SVJPV1Jscmh6QXN5cDAydzFibWVTS2dSOVE4R1pLZw?oc=5",
+    "title": "상장 첫날부터 일냈다…폭락장 뚫고 239% 폭등 [종목+] - 한국경제"
+  },
+  "summary": "뉴스: 상장 첫날부터 일냈다…폭락장 뚫고 239% 폭등 [종목+] - 한국경제"
+}

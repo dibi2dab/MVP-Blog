@@ -1,0 +1,32 @@
+{
+  "event_id": "eb44591bdbc18282",
+  "event_type": "news_event",
+  "entity": {
+    "name": "JWMT, 다음 주 코스닥 상장예비심",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-11T14:33:06+00:00",
+  "event_date": "Fri, 11 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: JWMT, 다음 주 코스닥 상장예비심사 청구 - 디일렉",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xVkM1V1A4NGtTSkdaQ1pIeThYYXBRLWZoWVlYWWUwLUVUczJXMWloWG9Ob1ZhWFNGcW9ncWstS2pGSWVYX3lkQmx0OTJ3QUtYem93bnk1bW9KYUw0Rzk2YTN6Y1R3dw?oc=5",
+    "title": "JWMT, 다음 주 코스닥 상장예비심사 청구 - 디일렉"
+  },
+  "summary": "뉴스: JWMT, 다음 주 코스닥 상장예비심사 청구 - 디일렉"
+}

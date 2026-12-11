@@ -1,0 +1,1639 @@
+{
+  "event": {
+    "event_id": "a59521b10f7d3fc7",
+    "event_type": "stock_crash",
+    "entity": {
+      "name": "하나금융지주",
+      "ticker": "086790",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    "detected_at": "2026-12-11T14:33:06+00:00",
+    "event_date": "2026-12-11",
+    "event_score": 3,
+    "evidence_score": 0,
+    "publication_type": "",
+    "reasons": [
+      {
+        "code": "price_down_5",
+        "label": "주가 -5% 이상",
+        "score_contribution": 3,
+        "detail": ""
+      }
+    ],
+    "related_sources": [],
+    "status": "researching",
+    "evidence": {
+      "latest_change_pct": -0.07875894988066826,
+      "volume_ratio": 1.4001523041029305,
+      "latest_amount": null
+    },
+    "summary": "하나금융지주 주가 변동 -0.07875894988066826% / 거래량 비율 1.4001523041029305"
+  },
+  "entity": {
+    "name": "하나금융지주",
+    "ticker": "086790",
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "packet_id": "packet_a59521b10f7d3fc7",
+  "market_data": {
+    "ticker": "086790",
+    "name": "하나금융지주",
+    "price_series": {
+      "ticker": "086790",
+      "name": "하나금융지주",
+      "currency": "KRW",
+      "bars": [
+        {
+          "date": "2026-08-03",
+          "open": 124900.0,
+          "high": 128000.0,
+          "low": 123700.0,
+          "close": 126900.0,
+          "volume": 591005,
+          "amount": null,
+          "change_pct": 1.2
+        },
+        {
+          "date": "2026-08-04",
+          "open": 125900.0,
+          "high": 129100.0,
+          "low": 125600.0,
+          "close": 127600.0,
+          "volume": 509864,
+          "amount": null,
+          "change_pct": 0.55
+        },
+        {
+          "date": "2026-08-05",
+          "open": 131000.0,
+          "high": 133100.0,
+          "low": 127900.0,
+          "close": 128600.0,
+          "volume": 562616,
+          "amount": null,
+          "change_pct": 0.78
+        },
+        {
+          "date": "2026-08-06",
+          "open": 130200.0,
+          "high": 133700.0,
+          "low": 130000.0,
+          "close": 133300.0,
+          "volume": 592164,
+          "amount": null,
+          "change_pct": 3.65
+        },
+        {
+          "date": "2026-08-07",
+          "open": 132000.0,
+          "high": 134800.0,
+          "low": 130200.0,
+          "close": 134700.0,
+          "volume": 578150,
+          "amount": null,
+          "change_pct": 1.05
+        },
+        {
+          "date": "2026-08-10",
+          "open": 133700.0,
+          "high": 133900.0,
+          "low": 128000.0,
+          "close": 130400.0,
+          "volume": 841758,
+          "amount": null,
+          "change_pct": -3.19
+        },
+        {
+          "date": "2026-08-11",
+          "open": 130500.0,
+          "high": 130800.0,
+          "low": 127700.0,
+          "close": 127700.0,
+          "volume": 616305,
+          "amount": null,
+          "change_pct": -2.07
+        },
+        {
+          "date": "2026-08-12",
+          "open": 129000.0,
+          "high": 131500.0,
+          "low": 127700.0,
+          "close": 127900.0,
+          "volume": 647577,
+          "amount": null,
+          "change_pct": 0.16
+        },
+        {
+          "date": "2026-08-13",
+          "open": 130400.0,
+          "high": 133900.0,
+          "low": 128900.0,
+          "close": 131000.0,
+          "volume": 1060264,
+          "amount": null,
+          "change_pct": 2.42
+        },
+        {
+          "date": "2026-08-14",
+          "open": 131500.0,
+          "high": 134500.0,
+          "low": 130200.0,
+          "close": 133000.0,
+          "volume": 677841,
+          "amount": null,
+          "change_pct": 1.53
+        },
+        {
+          "date": "2026-08-18",
+          "open": 133100.0,
+          "high": 133100.0,
+          "low": 129200.0,
+          "close": 130700.0,
+          "volume": 664537,
+          "amount": null,
+          "change_pct": -1.73
+        },
+        {
+          "date": "2026-08-19",
+          "open": 127100.0,
+          "high": 128000.0,
+          "low": 122100.0,
+          "close": 127500.0,
+          "volume": 681003,
+          "amount": null,
+          "change_pct": -2.45
+        },
+        {
+          "date": "2026-08-20",
+          "open": 127300.0,
+          "high": 128700.0,
+          "low": 123400.0,
+          "close": 123400.0,
+          "volume": 931998,
+          "amount": null,
+          "change_pct": -3.22
+        },
+        {
+          "date": "2026-08-21",
+          "open": 124500.0,
+          "high": 129800.0,
+          "low": 123000.0,
+          "close": 128800.0,
+          "volume": 758877,
+          "amount": null,
+          "change_pct": 4.38
+        },
+        {
+          "date": "2026-08-24",
+          "open": 129400.0,
+          "high": 129600.0,
+          "low": 126600.0,
+          "close": 128700.0,
+          "volume": 413044,
+          "amount": null,
+          "change_pct": -0.08
+        },
+        {
+          "date": "2026-08-25",
+          "open": 128600.0,
+          "high": 132700.0,
+          "low": 128000.0,
+          "close": 130800.0,
+          "volume": 528836,
+          "amount": null,
+          "change_pct": 1.63
+        },
+        {
+          "date": "2026-08-26",
+          "open": 131500.0,
+          "high": 133400.0,
+          "low": 130700.0,
+          "close": 133200.0,
+          "volume": 538271,
+          "amount": null,
+          "change_pct": 1.83
+        },
+        {
+          "date": "2026-08-27",
+          "open": 134900.0,
+          "high": 136200.0,
+          "low": 131500.0,
+          "close": 133600.0,
+          "volume": 599192,
+          "amount": null,
+          "change_pct": 0.3
+        },
+        {
+          "date": "2026-08-28",
+          "open": 132400.0,
+          "high": 136100.0,
+          "low": 131700.0,
+          "close": 136000.0,
+          "volume": 512718,
+          "amount": null,
+          "change_pct": 1.8
+        },
+        {
+          "date": "2026-08-31",
+          "open": 137100.0,
+          "high": 138000.0,
+          "low": 133100.0,
+          "close": 136300.0,
+          "volume": 1336302,
+          "amount": null,
+          "change_pct": 0.22
+        },
+        {
+          "date": "2026-09-01",
+          "open": 134100.0,
+          "high": 138600.0,
+          "low": 134100.0,
+          "close": 137400.0,
+          "volume": 1124738,
+          "amount": null,
+          "change_pct": 0.81
+        },
+        {
+          "date": "2026-09-02",
+          "open": 137600.0,
+          "high": 138900.0,
+          "low": 134700.0,
+          "close": 134900.0,
+          "volume": 934031,
+          "amount": null,
+          "change_pct": -1.82
+        },
+        {
+          "date": "2026-09-03",
+          "open": 136100.0,
+          "high": 141100.0,
+          "low": 133800.0,
+          "close": 139500.0,
+          "volume": 945033,
+          "amount": null,
+          "change_pct": 3.41
+        },
+        {
+          "date": "2026-09-04",
+          "open": 139500.0,
+          "high": 141000.0,
+          "low": 133700.0,
+          "close": 134300.0,
+          "volume": 881360,
+          "amount": null,
+          "change_pct": -3.73
+        },
+        {
+          "date": "2026-09-07",
+          "open": 137100.0,
+          "high": 139300.0,
+          "low": 135200.0,
+          "close": 138900.0,
+          "volume": 542042,
+          "amount": null,
+          "change_pct": 3.43
+        },
+        {
+          "date": "2026-09-08",
+          "open": 140900.0,
+          "high": 142000.0,
+          "low": 136700.0,
+          "close": 136800.0,
+          "volume": 451499,
+          "amount": null,
+          "change_pct": -1.51
+        },
+        {
+          "date": "2026-09-09",
+          "open": 137800.0,
+          "high": 137800.0,
+          "low": 133200.0,
+          "close": 134000.0,
+          "volume": 788931,
+          "amount": null,
+          "change_pct": -2.05
+        },
+        {
+          "date": "2026-09-10",
+          "open": 133900.0,
+          "high": 135700.0,
+          "low": 133000.0,
+          "close": 135300.0,
+          "volume": 996421,
+          "amount": null,
+          "change_pct": 0.97
+        },
+        {
+          "date": "2026-09-11",
+          "open": 134000.0,
+          "high": 138100.0,
+          "low": 133700.0,
+          "close": 137800.0,
+          "volume": 687177,
+          "amount": null,
+          "change_pct": 1.85
+        },
+        {
+          "date": "2026-09-14",
+          "open": 135000.0,
+          "high": 141900.0,
+          "low": 134900.0,
+          "close": 140400.0,
+          "volume": 714372,
+          "amount": null,
+          "change_pct": 1.89
+        },
+        {
+          "date": "2026-09-15",
+          "open": 138700.0,
+          "high": 139900.0,
+          "low": 136400.0,
+          "close": 137500.0,
+          "volume": 567306,
+          "amount": null,
+          "change_pct": -2.07
+        },
+        {
+          "date": "2026-09-16",
+          "open": 137400.0,
+          "high": 137800.0,
+          "low": 135400.0,
+          "close": 137200.0,
+          "volume": 570681,
+          "amount": null,
+          "change_pct": -0.22
+        },
+        {
+          "date": "2026-09-17",
+          "open": 137500.0,
+          "high": 140000.0,
+          "low": 136000.0,
+          "close": 138500.0,
+          "volume": 690903,
+          "amount": null,
+          "change_pct": 0.95
+        },
+        {
+          "date": "2026-09-18",
+          "open": 140200.0,
+          "high": 140200.0,
+          "low": 133000.0,
+          "close": 133700.0,
+          "volume": 1144421,
+          "amount": null,
+          "change_pct": -3.47
+        },
+        {
+          "date": "2026-09-21",
+          "open": 134400.0,
+          "high": 136300.0,
+          "low": 133000.0,
+          "close": 135700.0,
+          "volume": 424683,
+          "amount": null,
+          "change_pct": 1.5
+        },
+        {
+          "date": "2026-09-22",
+          "open": 136000.0,
+          "high": 136500.0,
+          "low": 134200.0,
+          "close": 135800.0,
+          "volume": 493121,
+          "amount": null,
+          "change_pct": 0.07
+        },
+        {
+          "date": "2026-09-23",
+          "open": 135800.0,
+          "high": 136700.0,
+          "low": 132100.0,
+          "close": 133700.0,
+          "volume": 648296,
+          "amount": null,
+          "change_pct": -1.55
+        },
+        {
+          "date": "2026-09-28",
+          "open": 133900.0,
+          "high": 135400.0,
+          "low": 132000.0,
+          "close": 134400.0,
+          "volume": 626780,
+          "amount": null,
+          "change_pct": 0.52
+        },
+        {
+          "date": "2026-09-29",
+          "open": 135400.0,
+          "high": 135400.0,
+          "low": 133000.0,
+          "close": 134500.0,
+          "volume": 415970,
+          "amount": null,
+          "change_pct": 0.07
+        },
+        {
+          "date": "2026-09-30",
+          "open": 135600.0,
+          "high": 135700.0,
+          "low": 128600.0,
+          "close": 130700.0,
+          "volume": 1137167,
+          "amount": null,
+          "change_pct": -2.83
+        },
+        {
+          "date": "2026-10-01",
+          "open": 130600.0,
+          "high": 130900.0,
+          "low": 127700.0,
+          "close": 128900.0,
+          "volume": 684515,
+          "amount": null,
+          "change_pct": -1.38
+        },
+        {
+          "date": "2026-10-02",
+          "open": 128800.0,
+          "high": 130000.0,
+          "low": 127200.0,
+          "close": 129600.0,
+          "volume": 396097,
+          "amount": null,
+          "change_pct": 0.54
+        },
+        {
+          "date": "2026-10-06",
+          "open": 129200.0,
+          "high": 129900.0,
+          "low": 127800.0,
+          "close": 129200.0,
+          "volume": 493791,
+          "amount": null,
+          "change_pct": -0.31
+        },
+        {
+          "date": "2026-10-07",
+          "open": 128700.0,
+          "high": 129900.0,
+          "low": 127500.0,
+          "close": 128200.0,
+          "volume": 440431,
+          "amount": null,
+          "change_pct": -0.77
+        },
+        {
+          "date": "2026-10-08",
+          "open": 127600.0,
+          "high": 128600.0,
+          "low": 124200.0,
+          "close": 124500.0,
+          "volume": 791624,
+          "amount": null,
+          "change_pct": -2.89
+        },
+        {
+          "date": "2026-10-12",
+          "open": 126500.0,
+          "high": 126900.0,
+          "low": 123100.0,
+          "close": 123600.0,
+          "volume": 807416,
+          "amount": null,
+          "change_pct": -0.72
+        },
+        {
+          "date": "2026-10-13",
+          "open": 124300.0,
+          "high": 125000.0,
+          "low": 119400.0,
+          "close": 123700.0,
+          "volume": 950157,
+          "amount": null,
+          "change_pct": 0.08
+        },
+        {
+          "date": "2026-10-14",
+          "open": 124400.0,
+          "high": 124800.0,
+          "low": 120600.0,
+          "close": 122100.0,
+          "volume": 1134104,
+          "amount": null,
+          "change_pct": -1.29
+        },
+        {
+          "date": "2026-10-15",
+          "open": 120900.0,
+          "high": 124500.0,
+          "low": 118300.0,
+          "close": 124000.0,
+          "volume": 966936,
+          "amount": null,
+          "change_pct": 1.56
+        },
+        {
+          "date": "2026-10-16",
+          "open": 122900.0,
+          "high": 125600.0,
+          "low": 122000.0,
+          "close": 122700.0,
+          "volume": 868460,
+          "amount": null,
+          "change_pct": -1.05
+        },
+        {
+          "date": "2026-10-19",
+          "open": 123800.0,
+          "high": 123900.0,
+          "low": 119400.0,
+          "close": 122100.0,
+          "volume": 580986,
+          "amount": null,
+          "change_pct": -0.49
+        },
+        {
+          "date": "2026-10-20",
+          "open": 123700.0,
+          "high": 125300.0,
+          "low": 120500.0,
+          "close": 122300.0,
+          "volume": 720393,
+          "amount": null,
+          "change_pct": 0.16
+        },
+        {
+          "date": "2026-10-21",
+          "open": 124800.0,
+          "high": 124800.0,
+          "low": 120100.0,
+          "close": 121500.0,
+          "volume": 692965,
+          "amount": null,
+          "change_pct": -0.65
+        },
+        {
+          "date": "2026-10-22",
+          "open": 120300.0,
+          "high": 122200.0,
+          "low": 119400.0,
+          "close": 120000.0,
+          "volume": 665930,
+          "amount": null,
+          "change_pct": -1.23
+        },
+        {
+          "date": "2026-10-23",
+          "open": 120000.0,
+          "high": 120000.0,
+          "low": 111700.0,
+          "close": 117000.0,
+          "volume": 829799,
+          "amount": null,
+          "change_pct": -2.5
+        },
+        {
+          "date": "2026-10-26",
+          "open": 115000.0,
+          "high": 120000.0,
+          "low": 108700.0,
+          "close": 113300.0,
+          "volume": 678642,
+          "amount": null,
+          "change_pct": -3.16
+        },
+        {
+          "date": "2026-10-27",
+          "open": 112500.0,
+          "high": 113700.0,
+          "low": 111000.0,
+          "close": 113100.0,
+          "volume": 707962,
+          "amount": null,
+          "change_pct": -0.18
+        },
+        {
+          "date": "2026-10-28",
+          "open": 115100.0,
+          "high": 117300.0,
+          "low": 114200.0,
+          "close": 115500.0,
+          "volume": 622755,
+          "amount": null,
+          "change_pct": 2.12
+        },
+        {
+          "date": "2026-10-29",
+          "open": 114400.0,
+          "high": 120400.0,
+          "low": 114200.0,
+          "close": 120300.0,
+          "volume": 695943,
+          "amount": null,
+          "change_pct": 4.16
+        },
+        {
+          "date": "2026-10-30",
+          "open": 120800.0,
+          "high": 121000.0,
+          "low": 116800.0,
+          "close": 119700.0,
+          "volume": 509399,
+          "amount": null,
+          "change_pct": -0.5
+        },
+        {
+          "date": "2026-11-02",
+          "open": 120500.0,
+          "high": 120500.0,
+          "low": 116700.0,
+          "close": 118100.0,
+          "volume": 407081,
+          "amount": null,
+          "change_pct": -1.34
+        },
+        {
+          "date": "2026-11-03",
+          "open": 117800.0,
+          "high": 118100.0,
+          "low": 115200.0,
+          "close": 116700.0,
+          "volume": 306801,
+          "amount": null,
+          "change_pct": -1.19
+        },
+        {
+          "date": "2026-11-04",
+          "open": 115500.0,
+          "high": 119400.0,
+          "low": 114700.0,
+          "close": 119200.0,
+          "volume": 521612,
+          "amount": null,
+          "change_pct": 2.14
+        },
+        {
+          "date": "2026-11-05",
+          "open": 120700.0,
+          "high": 124300.0,
+          "low": 119800.0,
+          "close": 122000.0,
+          "volume": 685236,
+          "amount": null,
+          "change_pct": 2.35
+        },
+        {
+          "date": "2026-11-06",
+          "open": 117300.0,
+          "high": 119300.0,
+          "low": 112700.0,
+          "close": 118300.0,
+          "volume": 816438,
+          "amount": null,
+          "change_pct": -3.03
+        },
+        {
+          "date": "2026-11-09",
+          "open": 117500.0,
+          "high": 118400.0,
+          "low": 115200.0,
+          "close": 118000.0,
+          "volume": 571862,
+          "amount": null,
+          "change_pct": -0.25
+        },
+        {
+          "date": "2026-11-10",
+          "open": 120000.0,
+          "high": 121700.0,
+          "low": 117700.0,
+          "close": 118400.0,
+          "volume": 672692,
+          "amount": null,
+          "change_pct": 0.34
+        },
+        {
+          "date": "2026-11-11",
+          "open": 120300.0,
+          "high": 120600.0,
+          "low": 118100.0,
+          "close": 119200.0,
+          "volume": 534627,
+          "amount": null,
+          "change_pct": 0.68
+        },
+        {
+          "date": "2026-11-12",
+          "open": 121000.0,
+          "high": 121000.0,
+          "low": 118100.0,
+          "close": 120800.0,
+          "volume": 691081,
+          "amount": null,
+          "change_pct": 1.34
+        },
+        {
+          "date": "2026-11-13",
+          "open": 121000.0,
+          "high": 125600.0,
+          "low": 120200.0,
+          "close": 124100.0,
+          "volume": 658546,
+          "amount": null,
+          "change_pct": 2.73
+        },
+        {
+          "date": "2026-11-16",
+          "open": 124600.0,
+          "high": 127000.0,
+          "low": 121700.0,
+          "close": 126800.0,
+          "volume": 644411,
+          "amount": null,
+          "change_pct": 2.18
+        },
+        {
+          "date": "2026-11-17",
+          "open": 126900.0,
+          "high": 127000.0,
+          "low": 123500.0,
+          "close": 124400.0,
+          "volume": 622873,
+          "amount": null,
+          "change_pct": -1.89
+        },
+        {
+          "date": "2026-11-18",
+          "open": 125100.0,
+          "high": 125200.0,
+          "low": 122000.0,
+          "close": 124000.0,
+          "volume": 565852,
+          "amount": null,
+          "change_pct": -0.32
+        },
+        {
+          "date": "2026-11-19",
+          "open": 127000.0,
+          "high": 127000.0,
+          "low": 122700.0,
+          "close": 124000.0,
+          "volume": 510189,
+          "amount": null,
+          "change_pct": 0.0
+        },
+        {
+          "date": "2026-11-20",
+          "open": 123500.0,
+          "high": 126800.0,
+          "low": 122200.0,
+          "close": 124200.0,
+          "volume": 593648,
+          "amount": null,
+          "change_pct": 0.16
+        },
+        {
+          "date": "2026-11-23",
+          "open": 122000.0,
+          "high": 122000.0,
+          "low": 117300.0,
+          "close": 118000.0,
+          "volume": 638411,
+          "amount": null,
+          "change_pct": -4.99
+        },
+        {
+          "date": "2026-11-24",
+          "open": 119100.0,
+          "high": 123300.0,
+          "low": 117700.0,
+          "close": 122100.0,
+          "volume": 678460,
+          "amount": null,
+          "change_pct": 3.47
+        },
+        {
+          "date": "2026-11-25",
+          "open": 123200.0,
+          "high": 124000.0,
+          "low": 119600.0,
+          "close": 121200.0,
+          "volume": 575056,
+          "amount": null,
+          "change_pct": -0.74
+        },
+        {
+          "date": "2026-11-26",
+          "open": 121000.0,
+          "high": 121200.0,
+          "low": 115600.0,
+          "close": 119300.0,
+          "volume": 602912,
+          "amount": null,
+          "change_pct": -1.57
+        },
+        {
+          "date": "2026-11-27",
+          "open": 119100.0,
+          "high": 119300.0,
+          "low": 116100.0,
+          "close": 118400.0,
+          "volume": 628207,
+          "amount": null,
+          "change_pct": -0.75
+        },
+        {
+          "date": "2026-11-30",
+          "open": 120000.0,
+          "high": 121000.0,
+          "low": 117600.0,
+          "close": 118700.0,
+          "volume": 2617078,
+          "amount": null,
+          "change_pct": 0.25
+        },
+        {
+          "date": "2026-12-01",
+          "open": 120400.0,
+          "high": 123900.0,
+          "low": 119500.0,
+          "close": 121600.0,
+          "volume": 1081943,
+          "amount": null,
+          "change_pct": 2.44
+        },
+        {
+          "date": "2026-12-02",
+          "open": 120400.0,
+          "high": 121700.0,
+          "low": 119200.0,
+          "close": 121500.0,
+          "volume": 453519,
+          "amount": null,
+          "change_pct": -0.08
+        },
+        {
+          "date": "2026-12-03",
+          "open": 122700.0,
+          "high": 122900.0,
+          "low": 120200.0,
+          "close": 121300.0,
+          "volume": 439782,
+          "amount": null,
+          "change_pct": -0.16
+        },
+        {
+          "date": "2026-12-04",
+          "open": 127800.0,
+          "high": 127800.0,
+          "low": 122200.0,
+          "close": 124100.0,
+          "volume": 948188,
+          "amount": null,
+          "change_pct": 2.31
+        },
+        {
+          "date": "2026-12-07",
+          "open": 124100.0,
+          "high": 125800.0,
+          "low": 121000.0,
+          "close": 123600.0,
+          "volume": 529265,
+          "amount": null,
+          "change_pct": -0.4
+        },
+        {
+          "date": "2026-12-08",
+          "open": 124700.0,
+          "high": 129000.0,
+          "low": 123400.0,
+          "close": 126400.0,
+          "volume": 767905,
+          "amount": null,
+          "change_pct": 2.27
+        },
+        {
+          "date": "2026-12-09",
+          "open": 125200.0,
+          "high": 128200.0,
+          "low": 125100.0,
+          "close": 127100.0,
+          "volume": 696563,
+          "amount": null,
+          "change_pct": 0.55
+        },
+        {
+          "date": "2026-12-10",
+          "open": 127200.0,
+          "high": 127900.0,
+          "low": 124500.0,
+          "close": 125700.0,
+          "volume": 994319,
+          "amount": null,
+          "change_pct": -1.1
+        },
+        {
+          "date": "2026-12-11",
+          "open": 122700.0,
+          "high": 123700.0,
+          "low": 114000.0,
+          "close": 115800.0,
+          "volume": 1067415,
+          "amount": null,
+          "change_pct": -7.88
+        }
+      ],
+      "fetched_at": "2026-12-11T14:32:57+00:00",
+      "source_id": "naver.stock"
+    },
+    "foreign_net_buy": null,
+    "institution_net_buy": null,
+    "generated_at": "2026-12-11T14:32:57+00:00",
+    "source_id": "naver.stock"
+  },
+  "price_data": {
+    "recent_bars": [
+      {
+        "date": "2026-11-02",
+        "open": 120500.0,
+        "high": 120500.0,
+        "low": 116700.0,
+        "close": 118100.0,
+        "volume": 407081,
+        "amount": null,
+        "change_pct": -1.34
+      },
+      {
+        "date": "2026-11-03",
+        "open": 117800.0,
+        "high": 118100.0,
+        "low": 115200.0,
+        "close": 116700.0,
+        "volume": 306801,
+        "amount": null,
+        "change_pct": -1.19
+      },
+      {
+        "date": "2026-11-04",
+        "open": 115500.0,
+        "high": 119400.0,
+        "low": 114700.0,
+        "close": 119200.0,
+        "volume": 521612,
+        "amount": null,
+        "change_pct": 2.14
+      },
+      {
+        "date": "2026-11-05",
+        "open": 120700.0,
+        "high": 124300.0,
+        "low": 119800.0,
+        "close": 122000.0,
+        "volume": 685236,
+        "amount": null,
+        "change_pct": 2.35
+      },
+      {
+        "date": "2026-11-06",
+        "open": 117300.0,
+        "high": 119300.0,
+        "low": 112700.0,
+        "close": 118300.0,
+        "volume": 816438,
+        "amount": null,
+        "change_pct": -3.03
+      },
+      {
+        "date": "2026-11-09",
+        "open": 117500.0,
+        "high": 118400.0,
+        "low": 115200.0,
+        "close": 118000.0,
+        "volume": 571862,
+        "amount": null,
+        "change_pct": -0.25
+      },
+      {
+        "date": "2026-11-10",
+        "open": 120000.0,
+        "high": 121700.0,
+        "low": 117700.0,
+        "close": 118400.0,
+        "volume": 672692,
+        "amount": null,
+        "change_pct": 0.34
+      },
+      {
+        "date": "2026-11-11",
+        "open": 120300.0,
+        "high": 120600.0,
+        "low": 118100.0,
+        "close": 119200.0,
+        "volume": 534627,
+        "amount": null,
+        "change_pct": 0.68
+      },
+      {
+        "date": "2026-11-12",
+        "open": 121000.0,
+        "high": 121000.0,
+        "low": 118100.0,
+        "close": 120800.0,
+        "volume": 691081,
+        "amount": null,
+        "change_pct": 1.34
+      },
+      {
+        "date": "2026-11-13",
+        "open": 121000.0,
+        "high": 125600.0,
+        "low": 120200.0,
+        "close": 124100.0,
+        "volume": 658546,
+        "amount": null,
+        "change_pct": 2.73
+      },
+      {
+        "date": "2026-11-16",
+        "open": 124600.0,
+        "high": 127000.0,
+        "low": 121700.0,
+        "close": 126800.0,
+        "volume": 644411,
+        "amount": null,
+        "change_pct": 2.18
+      },
+      {
+        "date": "2026-11-17",
+        "open": 126900.0,
+        "high": 127000.0,
+        "low": 123500.0,
+        "close": 124400.0,
+        "volume": 622873,
+        "amount": null,
+        "change_pct": -1.89
+      },
+      {
+        "date": "2026-11-18",
+        "open": 125100.0,
+        "high": 125200.0,
+        "low": 122000.0,
+        "close": 124000.0,
+        "volume": 565852,
+        "amount": null,
+        "change_pct": -0.32
+      },
+      {
+        "date": "2026-11-19",
+        "open": 127000.0,
+        "high": 127000.0,
+        "low": 122700.0,
+        "close": 124000.0,
+        "volume": 510189,
+        "amount": null,
+        "change_pct": 0.0
+      },
+      {
+        "date": "2026-11-20",
+        "open": 123500.0,
+        "high": 126800.0,
+        "low": 122200.0,
+        "close": 124200.0,
+        "volume": 593648,
+        "amount": null,
+        "change_pct": 0.16
+      },
+      {
+        "date": "2026-11-23",
+        "open": 122000.0,
+        "high": 122000.0,
+        "low": 117300.0,
+        "close": 118000.0,
+        "volume": 638411,
+        "amount": null,
+        "change_pct": -4.99
+      },
+      {
+        "date": "2026-11-24",
+        "open": 119100.0,
+        "high": 123300.0,
+        "low": 117700.0,
+        "close": 122100.0,
+        "volume": 678460,
+        "amount": null,
+        "change_pct": 3.47
+      },
+      {
+        "date": "2026-11-25",
+        "open": 123200.0,
+        "high": 124000.0,
+        "low": 119600.0,
+        "close": 121200.0,
+        "volume": 575056,
+        "amount": null,
+        "change_pct": -0.74
+      },
+      {
+        "date": "2026-11-26",
+        "open": 121000.0,
+        "high": 121200.0,
+        "low": 115600.0,
+        "close": 119300.0,
+        "volume": 602912,
+        "amount": null,
+        "change_pct": -1.57
+      },
+      {
+        "date": "2026-11-27",
+        "open": 119100.0,
+        "high": 119300.0,
+        "low": 116100.0,
+        "close": 118400.0,
+        "volume": 628207,
+        "amount": null,
+        "change_pct": -0.75
+      },
+      {
+        "date": "2026-11-30",
+        "open": 120000.0,
+        "high": 121000.0,
+        "low": 117600.0,
+        "close": 118700.0,
+        "volume": 2617078,
+        "amount": null,
+        "change_pct": 0.25
+      },
+      {
+        "date": "2026-12-01",
+        "open": 120400.0,
+        "high": 123900.0,
+        "low": 119500.0,
+        "close": 121600.0,
+        "volume": 1081943,
+        "amount": null,
+        "change_pct": 2.44
+      },
+      {
+        "date": "2026-12-02",
+        "open": 120400.0,
+        "high": 121700.0,
+        "low": 119200.0,
+        "close": 121500.0,
+        "volume": 453519,
+        "amount": null,
+        "change_pct": -0.08
+      },
+      {
+        "date": "2026-12-03",
+        "open": 122700.0,
+        "high": 122900.0,
+        "low": 120200.0,
+        "close": 121300.0,
+        "volume": 439782,
+        "amount": null,
+        "change_pct": -0.16
+      },
+      {
+        "date": "2026-12-04",
+        "open": 127800.0,
+        "high": 127800.0,
+        "low": 122200.0,
+        "close": 124100.0,
+        "volume": 948188,
+        "amount": null,
+        "change_pct": 2.31
+      },
+      {
+        "date": "2026-12-07",
+        "open": 124100.0,
+        "high": 125800.0,
+        "low": 121000.0,
+        "close": 123600.0,
+        "volume": 529265,
+        "amount": null,
+        "change_pct": -0.4
+      },
+      {
+        "date": "2026-12-08",
+        "open": 124700.0,
+        "high": 129000.0,
+        "low": 123400.0,
+        "close": 126400.0,
+        "volume": 767905,
+        "amount": null,
+        "change_pct": 2.27
+      },
+      {
+        "date": "2026-12-09",
+        "open": 125200.0,
+        "high": 128200.0,
+        "low": 125100.0,
+        "close": 127100.0,
+        "volume": 696563,
+        "amount": null,
+        "change_pct": 0.55
+      },
+      {
+        "date": "2026-12-10",
+        "open": 127200.0,
+        "high": 127900.0,
+        "low": 124500.0,
+        "close": 125700.0,
+        "volume": 994319,
+        "amount": null,
+        "change_pct": -1.1
+      },
+      {
+        "date": "2026-12-11",
+        "open": 122700.0,
+        "high": 123700.0,
+        "low": 114000.0,
+        "close": 115800.0,
+        "volume": 1067415,
+        "amount": null,
+        "change_pct": -7.88
+      }
+    ],
+    "latest_change_pct": -0.07875894988066826,
+    "avg_volume_20d": 762356.35,
+    "gain_5d": -6.69,
+    "gain_20d": -6.69,
+    "gain_60d": -17.52
+  },
+  "volume_data": {
+    "latest_volume": 1067415,
+    "avg_volume": 762356.35,
+    "volume_ratio": 1.4001523041029305,
+    "latest_amount": null
+  },
+  "financial_data": {},
+  "disclosures": [],
+  "news": [
+    {
+      "title": "“하나금융지주, 원화 강세로 실적 개선… 주주환원 확대될 것” - 주간동아",
+      "published_at": "Fri, 02 Oct 2026 07:00:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHQ1JPYmxIaExucVNNUGQwUEgxa1VDd3cybWlRNUh0c01BZ0FYTm5JYVVNSDktNHVrS2k2SlF6UmVSQVBhWl85ek5lM2dzVENXdFZ3M0VaRmNncHRyNUtrSU5URUxFdFRP?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-11T14:33:10+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "“금리·환율까지 우주의 기운이 모이는중”…금융지주 주가 ‘불기둥’ - 매일경제 마켓",
+      "published_at": "Fri, 04 Sep 2026 07:00:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NZE05WkFvZzNUcmxoemRKWVVKMVoyN3FtNUJSRXQ5TUlNQkxZOTJ4YWZsZkZxRG9Vb1daQ1Z5VDhjRXJhVzFwdi0tUDd5RHgyU0E?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-11T14:33:10+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "박주봉·함영주 맞손…인천 지역경제 성장 이끈다 - 뉴스웍스",
+      "published_at": "Fri, 11 Dec 2026 00:35:29 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uOVVzUnFoYm9ITDA3NzN1MnZ1MTdaOWdjY185eGJINHpGZ2NGM01zanVSQzRwWWZOY0c5aDhKR2poQzNxbUdIQ1JTREJLajgxUXhYcnB3ald4UEhyNm1GelZvbGh5dTBIVHpJYWs5b9IBc0FVX3lxTFBXU3lVSEhDclNYR1R6em5xQVBGYjctVndwMjlXdG1IMWFPUUxweU5SRGgteGVjaVpJLTdSbVVVMUpFODczVmRBZ2R6Q1RxaWZzVTFmeUVEc0FIc0wzWUo4QWYzTlkwVzRxcTB0cXkzdXlId1U?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-11T14:33:11+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "하나금융, 인천경제계와 상생 협력 선언…지역 특화 금융지원 확대 - 뉴스핌",
+      "published_at": "Fri, 11 Dec 2026 00:42:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SeDNEVkFqZ3BFZ2FjcDNqOEVWQmVxWTk1V1d2Q2wtZ2JLV20wTUl0bHphNHlaZmdfWWNMTXJaWmhpeW15eDVEaE5ZVVc5NmdjRjRVVDktM2pQWElp?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-11T14:33:10+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "함영주·박주봉 '맞손'…하나금융·인천상의 상생협력 선언 - 이지경제",
+      "published_at": "Fri, 11 Dec 2026 00:59:06 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xaUowOGRvZXBFeEIyd09BYTBwaEFpMlBXQmtlaXFoWjZHUnRKR052SlNkTnp1a0VIbjJMbnRFUm5qcll4d3FZTXN6bjJLbkJ5My00TklhUkx3WjZzLWt2NjUyTEdUcWk4NnQyZDh3?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-11T14:33:11+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "박주봉·함영주 회장, 인천 경제 도약 맞손…하나금융 ‘지역 밀착’ 강화 - 에너지경제신문",
+      "published_at": "Fri, 11 Dec 2026 01:30:19 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rVWVHNko1M0VQY1FtMU1ZZnJzY0NSUmxjX01sQlFSUFpFY2dKN00xN05iTi1Yb3NRVmhhTUU4bDNOOXZYamU4cGYybnRXZF9lWjRGblZaSDJhX3c?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-11T14:33:11+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "[CEO리더십] 5. 함영주 하나금융지주 회장 - 팍스경제TV",
+      "published_at": "Fri, 11 Dec 2026 01:36:33 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iN3UxNEJabzJ1MTJOaXVZT1VwUG9jVzRpREZuNVBUTjRreXV6bng4QjRFeWhiSm1YZExseFhkUl91cXR3V25vMmtJU3BPb0lJYTR3YzdpZV9Vb21TTnhBcUZYazNfckU?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-11T14:33:11+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "[生기업TALK] 하나금융그룹, 청라시대 인천경제 상생협력 본격화...미래 성장산업 육성 - 시사캐스트",
+      "published_at": "Fri, 11 Dec 2026 02:08:22 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzaWdWclN5SlVTdG1kbWp1dHpjVXdCSFdxUnFJbG13RTBXSHR4alcxcGY2ZlRsUmZROUdkTDdjQktlOTN2YVNBeUUzTW1iOWZlYmczamUtcEIxNUVaRTZOYVVzQTNZY3M0?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-11T14:33:11+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "하나금융, 사업재편 펀드 '결실'...투자금 회수 가속화·지분법이익↑ - 녹색경제신문",
+      "published_at": "Fri, 11 Dec 2026 05:06:03 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ob3MxVW9QWHdxMU8wVU0zdmJqSk1YaXQ4QjZHMVdDTHRBc2FkUTkxbkk3di1vLUZuRkhkcW1MQ2xVNTlRX1ZkdzA5dWxzZDVvdS1UeXRuLVJlczBFcV9VZnFMV0pXZmR4?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-11T14:33:11+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "하나금융그룹, 인천경제계와 상생협력 선언…지역 맞춤형 금융지원 확대 - 파이낸스투데이",
+      "published_at": "Fri, 11 Dec 2026 06:05:13 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42M0l0NkdQYlJmNndsS3VqV0JJb2c4eV9fUWZDU2NKV3BacjJsRHNEUmhsd0dJdnhjT2NDVE5GNUJiZVlzTWxPYlE1dFkxa2hFWm9PY2REV0FBci1GckxSRHdDcXRTdDlMX0RocQ?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-11T14:33:11+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "[오늘의 주목주] '금리 인상 우려' 하나금융지주 9%대 하락, 코스피 외인·기관 매도에 5060선 하락 마감 - 비즈니스포스트",
+      "published_at": "Fri, 11 Dec 2026 06:56:45 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1relF3dGxTSWkzNGhUbTBWUUo4VW15eHRaS2NDYjJPTHhSVXg0dEVuNDJrdjM1Ym54YVNBcnB3a1NXQW45X3hQZnNCR3lhUTRUVVJHdm42Y1VNSkFVRmxVSHg5QjE1aENqUWtVZTByZw?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-11T14:33:10+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "[오늘의 금융지주] 하나금융·KB금융·한국투자금융지주 - 파이낸셜리뷰",
+      "published_at": "Fri, 11 Dec 2026 07:13:01 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkRjdqYjhaaWZDS3hDeHlZQzNMTkpvNlk1WjE1YkZQNTlZWHhTZmpsMnVGUnlzVk1yLVhDTHBKS0xXQ2RQUXdrNFhOeVdXVGItSk9HWGt0ZzdFT2lheXg5QTd0aGxzcWd3UHNFVHJmYUpuYUVhU2c?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-11T14:33:11+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "하나금융, 인천 기업 금융지원 넓힌다…보증부 대출 확대·로봇 특화대출 출시 - 데일리인베스트",
+      "published_at": "Fri, 11 Dec 2026 08:11:42 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGcHVXTU1mZGlsd3pfdWtRVlhEX3d4ZjM0cVM2X3gyVUtQb2hTdGw4TEZDRDR5STZfYjBlMExtd0ZMRVlsWFEzcUVDTks1c1hqdWRNY3dhOG4yWU5HNlRSLUFNdUg0SV8tc3Aw0gFvQVVfeXFMUExyUlZzR3lUQTdmenZoVHE0UDl1ZmlMZWxIQk96NVdicFVZa1NkMkRmQnU5TVZDY282N3BoTzFBVnhBNDNqM1l1OExGVmt1R3ROc1F5V3JQeHVxWmhQTFZXZG5VOVdPZl96Ukkwc3RN?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-11T14:33:11+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "[금융 새로운 리더십-③] 함영주 전략·강성묵 실행…하나금융 은행·증권 시너지 '시험대' - 포인트데일리",
+      "published_at": "Fri, 11 Dec 2026 08:40:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTQjJHcVJBT201Sl9KdTdjSmJmQnJ0TGRjNTNfQzdiQlZ6R0d6OUdibGo0aGUzcnRPUG5yRzZTQTJ3dndiNVJxcURvUXBOMEZHR1l1UmctTW1KOW1kTEJMNVo1Y3VTVFlTbm5KRk1wU27SAXRBVV95cUxQLU1zY3F1LWNQX1k4LWtfRXptVk9LM2VCQjR6MzFDMFhUUWFBZkdKVUNOdUxMMzNkUTc4ZHMwRXRXNWVyQS1LYXpfRUhzdk85d1hpNi1KcjBVM2xiQVcxZ0duMm1reG85SUw3U1VLdUVieUQzMA?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-11T14:33:11+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    },
+    {
+      "title": "하나금융지주, 두나무 인수 주주에 호재라는데...이유는 - 에너지경제신문",
+      "published_at": "Mon, 18 May 2026 07:00:00 GMT",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDajV3MzRxTlZERzVSc3g3MUl5M2pXeDFwbENXclpza2NhRlVwUjBUZjI2dS1qeVhJSmJUVk04SXZfdWI2WHh3YkNBYVg3blJ2TGJzSFdTWG1Lck0?oc=5",
+      "summary": "",
+      "entities": [],
+      "keywords": [],
+      "raw": {},
+      "collected_at": "2026-12-11T14:33:10+00:00",
+      "source_id": "google.news",
+      "original_id": ""
+    }
+  ],
+  "news_clusters": [
+    {
+      "cluster_id": "0a9830108346",
+      "headline": "“하나금융지주, 원화 강세로 실적 개선… 주주환원 확대될 것” - 주간동아",
+      "items": [
+        {
+          "title": "“하나금융지주, 원화 강세로 실적 개선… 주주환원 확대될 것” - 주간동아",
+          "published_at": "Fri, 02 Oct 2026 07:00:00 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHQ1JPYmxIaExucVNNUGQwUEgxa1VDd3cybWlRNUh0c01BZ0FYTm5JYVVNSDktNHVrS2k2SlF6UmVSQVBhWl85ek5lM2dzVENXdFZ3M0VaRmNncHRyNUtrSU5URUxFdFRP?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-11T14:33:10+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Fri, 02 Oct 2026 07:00:00 GMT",
+      "last_published": "Fri, 02 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "cluster_id": "a8a1edee818c",
+      "headline": "“금리·환율까지 우주의 기운이 모이는중”…금융지주 주가 ‘불기둥’ - 매일경제 마켓",
+      "items": [
+        {
+          "title": "“금리·환율까지 우주의 기운이 모이는중”…금융지주 주가 ‘불기둥’ - 매일경제 마켓",
+          "published_at": "Fri, 04 Sep 2026 07:00:00 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NZE05WkFvZzNUcmxoemRKWVVKMVoyN3FtNUJSRXQ5TUlNQkxZOTJ4YWZsZkZxRG9Vb1daQ1Z5VDhjRXJhVzFwdi0tUDd5RHgyU0E?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-11T14:33:10+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Fri, 04 Sep 2026 07:00:00 GMT",
+      "last_published": "Fri, 04 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "cluster_id": "e3dd3bf5b644",
+      "headline": "박주봉·함영주 맞손…인천 지역경제 성장 이끈다 - 뉴스웍스",
+      "items": [
+        {
+          "title": "박주봉·함영주 맞손…인천 지역경제 성장 이끈다 - 뉴스웍스",
+          "published_at": "Fri, 11 Dec 2026 00:35:29 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uOVVzUnFoYm9ITDA3NzN1MnZ1MTdaOWdjY185eGJINHpGZ2NGM01zanVSQzRwWWZOY0c5aDhKR2poQzNxbUdIQ1JTREJLajgxUXhYcnB3ald4UEhyNm1GelZvbGh5dTBIVHpJYWs5b9IBc0FVX3lxTFBXU3lVSEhDclNYR1R6em5xQVBGYjctVndwMjlXdG1IMWFPUUxweU5SRGgteGVjaVpJLTdSbVVVMUpFODczVmRBZ2R6Q1RxaWZzVTFmeUVEc0FIc0wzWUo4QWYzTlkwVzRxcTB0cXkzdXlId1U?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-11T14:33:11+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Fri, 11 Dec 2026 00:35:29 GMT",
+      "last_published": "Fri, 11 Dec 2026 00:35:29 GMT"
+    },
+    {
+      "cluster_id": "807bb54a8a42",
+      "headline": "하나금융, 인천경제계와 상생 협력 선언…지역 특화 금융지원 확대 - 뉴스핌",
+      "items": [
+        {
+          "title": "하나금융, 인천경제계와 상생 협력 선언…지역 특화 금융지원 확대 - 뉴스핌",
+          "published_at": "Fri, 11 Dec 2026 00:42:00 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SeDNEVkFqZ3BFZ2FjcDNqOEVWQmVxWTk1V1d2Q2wtZ2JLV20wTUl0bHphNHlaZmdfWWNMTXJaWmhpeW15eDVEaE5ZVVc5NmdjRjRVVDktM2pQWElp?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-11T14:33:10+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Fri, 11 Dec 2026 00:42:00 GMT",
+      "last_published": "Fri, 11 Dec 2026 00:42:00 GMT"
+    },
+    {
+      "cluster_id": "45d16ec4ae17",
+      "headline": "함영주·박주봉 '맞손'…하나금융·인천상의 상생협력 선언 - 이지경제",
+      "items": [
+        {
+          "title": "함영주·박주봉 '맞손'…하나금융·인천상의 상생협력 선언 - 이지경제",
+          "published_at": "Fri, 11 Dec 2026 00:59:06 GMT",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xaUowOGRvZXBFeEIyd09BYTBwaEFpMlBXQmtlaXFoWjZHUnRKR052SlNkTnp1a0VIbjJMbnRFUm5qcll4d3FZTXN6bjJLbkJ5My00TklhUkx3WjZzLWt2NjUyTEdUcWk4NnQyZDh3?oc=5",
+          "summary": "",
+          "entities": [],
+          "keywords": [],
+          "raw": {},
+          "collected_at": "2026-12-11T14:33:11+00:00",
+          "source_id": "google.news",
+          "original_id": ""
+        }
+      ],
+      "source_count": 1,
+      "first_published": "Fri, 11 Dec 2026 00:59:06 GMT",
+      "last_published": "Fri, 11 Dec 2026 00:59:06 GMT"
+    }
+  ],
+  "industry_data": {},
+  "related_entities": [
+    {
+      "name": "삼성전자",
+      "ticker": "005930",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "000660",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    {
+      "name": "LG에너지솔루션",
+      "ticker": "373220",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    {
+      "name": "삼성바이오로직스",
+      "ticker": "207940",
+      "entity_type": "corp",
+      "extra": {}
+    },
+    {
+      "name": "현대차",
+      "ticker": "005380",
+      "entity_type": "corp",
+      "extra": {}
+    }
+  ],
+  "historical_cases": [],
+  "sources": [
+    {
+      "source_id": "naver.stock",
+      "name": "가격/거래량 데이터",
+      "type": "stock_price",
+      "url": "https://finance.naver.com/item/main.naver?code=086790",
+      "published_at": null,
+      "accessed_at": "2026-12-11T14:33:09+00:00",
+      "original_id": null
+    },
+    {
+      "source_id": "google.news",
+      "name": "Google News",
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHQ1JPYmxIaExucVNNUGQwUEgxa1VDd3cybWlRNUh0c01BZ0FYTm5JYVVNSDktNHVrS2k2SlF6UmVSQVBhWl85ek5lM2dzVENXdFZ3M0VaRmNncHRyNUtrSU5URUxFdFRP?oc=5",
+      "published_at": "Fri, 02 Oct 2026 07:00:00 GMT",
+      "accessed_at": "2026-12-11T14:33:11+00:00",
+      "original_id": null
+    }
+  ],
+  "built_at": "2026-12-11T14:33:09+00:00",
+  "status": "built"
+}

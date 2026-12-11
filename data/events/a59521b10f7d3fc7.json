@@ -1,0 +1,31 @@
+{
+  "event_id": "a59521b10f7d3fc7",
+  "event_type": "stock_crash",
+  "entity": {
+    "name": "하나금융지주",
+    "ticker": "086790",
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-11T14:33:06+00:00",
+  "event_date": "2026-12-11",
+  "event_score": 3,
+  "evidence_score": 3,
+  "publication_type": "B",
+  "reasons": [
+    {
+      "code": "price_down_5",
+      "label": "주가 -5% 이상",
+      "score_contribution": 3,
+      "detail": ""
+    }
+  ],
+  "related_sources": [],
+  "status": "verified",
+  "evidence": {
+    "latest_change_pct": -0.07875894988066826,
+    "volume_ratio": 1.4001523041029305,
+    "latest_amount": null
+  },
+  "summary": "하나금융지주 주가 변동 -0.07875894988066826% / 거래량 비율 1.4001523041029305"
+}

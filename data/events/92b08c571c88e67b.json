@@ -1,0 +1,32 @@
+{
+  "event_id": "92b08c571c88e67b",
+  "event_type": "news_event",
+  "entity": {
+    "name": "장인화 '우량자원 선제확보' 결실..",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-11T14:33:06+00:00",
+  "event_date": "Fri, 11 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 장인화 '우량자원 선제확보' 결실...포스코홀딩스, 호주 리튬광산 30% 인수 마무리 - ",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3a1VuQ1lSbl9BVmZRNUJZLTZZODhBbDNwNXRHTzNqMUtaWTZLcTA5UGpOR1FWWi1CREM1UUZwYVV6UVV2NE9Ic1dIT0ZpZktsR3BpMU1PU2VIVTk2?oc=5",
+    "title": "장인화 '우량자원 선제확보' 결실...포스코홀딩스, 호주 리튬광산 30% 인수 마무리 - 뉴스핌"
+  },
+  "summary": "뉴스: 장인화 '우량자원 선제확보' 결실...포스코홀딩스, 호주 리튬광산 30% 인수 마무리 - 뉴스핌"
+}

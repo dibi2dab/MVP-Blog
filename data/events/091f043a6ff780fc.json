@@ -1,0 +1,32 @@
+{
+  "event_id": "091f043a6ff780fc",
+  "event_type": "news_event",
+  "entity": {
+    "name": "코스닥 입성한 엔키화이트햇, 상장 첫",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-11T14:33:06+00:00",
+  "event_date": "Fri, 11 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 코스닥 입성한 엔키화이트햇, 상장 첫날 240% 급등 마감 - 디지털데일리",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3Zzk4OXZoOGg1SDBZTWJ1a2g4LUFSbGw5Q0N2NXRCWFhjcWEzVXBIRC1TQ3R4Vm8wQW1sdHJIRGp0YVhMUmkyd05mZGQtUjAwNkI2Tmt2aHRtM2hlQ0RldVRR?oc=5",
+    "title": "코스닥 입성한 엔키화이트햇, 상장 첫날 240% 급등 마감 - 디지털데일리"
+  },
+  "summary": "뉴스: 코스닥 입성한 엔키화이트햇, 상장 첫날 240% 급등 마감 - 디지털데일리"
+}

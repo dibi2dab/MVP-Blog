@@ -1,0 +1,32 @@
+{
+  "event_id": "3fc944c7ac321a4c",
+  "event_type": "news_event",
+  "entity": {
+    "name": "엔키화이트햇, 코스닥 상장…“글로벌 ",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-11T14:33:06+00:00",
+  "event_date": "Fri, 11 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 엔키화이트햇, 코스닥 상장…“글로벌 AI 보안 시장 공략 가속” - 아이티데일리",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3OWVZZVlRZmNPb1FaNGtMWVowdkVSc01BaVN1NXd3MDVtc21BcGxNSWFRMGR4UnBJVlp5em5yS1V6Q2NqV1ZVd0tpNlU2cjBVUExaVjQxdW9EbDJldHlEaVFCUXZsZkdT?oc=5",
+    "title": "엔키화이트햇, 코스닥 상장…“글로벌 AI 보안 시장 공략 가속” - 아이티데일리"
+  },
+  "summary": "뉴스: 엔키화이트햇, 코스닥 상장…“글로벌 AI 보안 시장 공략 가속” - 아이티데일리"
+}

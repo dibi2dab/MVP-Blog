@@ -1,0 +1,32 @@
+{
+  "event_id": "16fa9a4ba2494aa4",
+  "event_type": "news_event",
+  "entity": {
+    "name": "[특징주] 엔키화이트햇, 코스닥 상장",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-11T14:33:06+00:00",
+  "event_date": "Fri, 11 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: [특징주] 엔키화이트햇, 코스닥 상장 첫날 196%↑…'따블' 달성 - 뉴스웍스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91dUhmaUNQZm1SdWtwU3UyMU9CcDd1U3N0Z0hncDVwMjBXM0tZSU93RGVVN1h4WWpZYl9nc0t0c3MycUx1cDRWMkF1enlzNnE0TWJWWW9Ob2pqOTVmejlqUlBTVXh6eloyWEI5bW5qONIBc0FVX3lxTE1lT0xVX2g1R0tNWXNvVFBsNG9XVGpNSGhhTWpSODhBeFA4a0JFMlphaFN5U2s3aC1ITUlBUWRLcGk0NC1xdkkyUTdzYnNmT08tTU5RdG1RN2hkMmhyRFBiM1g5YS1WRVpfUnVfTDJUWl9zX1E?oc=5",
+    "title": "[특징주] 엔키화이트햇, 코스닥 상장 첫날 196%↑…'따블' 달성 - 뉴스웍스"
+  },
+  "summary": "뉴스: [특징주] 엔키화이트햇, 코스닥 상장 첫날 196%↑…'따블' 달성 - 뉴스웍스"
+}

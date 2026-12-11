@@ -1,0 +1,32 @@
+{
+  "event_id": "6c9937976d68f3a7",
+  "event_type": "news_event",
+  "entity": {
+    "name": "엔키화이트햇, 11일 코스닥 상장..",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-11T14:33:06+00:00",
+  "event_date": "Fri, 11 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 엔키화이트햇, 11일 코스닥 상장... 공모 흥행에 시총 1749억 - 보안뉴스",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yc0RldTNrN0JEbmZJNDVldWVuZUZ2ZVo1d19BNnVpNVF0SDVIclJ0bEViamV0Z3FQWDhjSU9sVjFSTzFqckFOcHhYWVpGQmtLcjgtYllwX0Q0TXZOcXZDN3dzZzhvM3VCTG5N?oc=5",
+    "title": "엔키화이트햇, 11일 코스닥 상장... 공모 흥행에 시총 1749억 - 보안뉴스"
+  },
+  "summary": "뉴스: 엔키화이트햇, 11일 코스닥 상장... 공모 흥행에 시총 1749억 - 보안뉴스"
+}
