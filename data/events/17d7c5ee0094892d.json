@@ -1,0 +1,32 @@
+{
+  "event_id": "17d7c5ee0094892d",
+  "event_type": "news_event",
+  "entity": {
+    "name": "엔키화이트햇, 코스닥 상장…AI 보안",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-12T14:23:36+00:00",
+  "event_date": "Fri, 11 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 엔키화이트햇, 코스닥 상장…AI 보안·글로벌 사업 확대 - 전자신문",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xWFRvSHE5WGRnbmktNHpta2lURU9fWEJvR0RqNVpUTDBpMkRRdjNGaUhvR2hRMWxnYlcwSVliOXJSZEZOVDdKekFYM1BEUQ?oc=5",
+    "title": "엔키화이트햇, 코스닥 상장…AI 보안·글로벌 사업 확대 - 전자신문"
+  },
+  "summary": "뉴스: 엔키화이트햇, 코스닥 상장…AI 보안·글로벌 사업 확대 - 전자신문"
+}

@@ -1,0 +1,32 @@
+{
+  "event_id": "d3b4c9d303d4a16f",
+  "event_type": "news_event",
+  "entity": {
+    "name": "삼성바이오로직스, 10월 국내외 바이",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-12T14:23:36+00:00",
+  "event_date": "Thu, 01 Oc",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: 삼성바이오로직스, 10월 국내외 바이오 행사 참가…수주 활동 강화 - 뉴스핌",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMbXMwZkpTMDlqa1d5WF9MSXJLNnQ2MHJob2k5YXJJRFhmcjZZLWs2eHdrNEFPcmJEc01sLU1pQmEzb21WdVdKVUlVc0VhVV9CSG02d2FwaXVpNndq?oc=5",
+    "title": "삼성바이오로직스, 10월 국내외 바이오 행사 참가…수주 활동 강화 - 뉴스핌"
+  },
+  "summary": "뉴스: 삼성바이오로직스, 10월 국내외 바이오 행사 참가…수주 활동 강화 - 뉴스핌"
+}

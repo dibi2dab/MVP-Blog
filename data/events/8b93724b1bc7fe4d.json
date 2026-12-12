@@ -1,0 +1,32 @@
+{
+  "event_id": "8b93724b1bc7fe4d",
+  "event_type": "news_event",
+  "entity": {
+    "name": "“상장이 시작인데”…‘우량기업’ 낙인",
+    "ticker": null,
+    "entity_type": "corp",
+    "extra": {}
+  },
+  "detected_at": "2026-12-12T14:23:36+00:00",
+  "event_date": "Fri, 11 De",
+  "event_score": 4,
+  "evidence_score": 0,
+  "publication_type": "",
+  "reasons": [
+    {
+      "code": "news_high",
+      "label": "뉴스: “상장이 시작인데”…‘우량기업’ 낙인으로 막힌 자금줄, 도전 포기해야 [경기·인천 코스닥을",
+      "score_contribution": 4,
+      "detail": "대형 이슈 키워드 감지"
+    }
+  ],
+  "related_sources": [
+    "google.news"
+  ],
+  "status": "rejected",
+  "evidence": {
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FVmtoRmh5ZE1qek1xS29uUTdJU3U3cy12LVNHamNtbm82X0pzb0d2ODhIT1ppRzhucXVjaTQzZWdtREtGZ1RpRGJjSDNrZDgya0RPWTM2TXFQYjg?oc=5",
+    "title": "“상장이 시작인데”…‘우량기업’ 낙인으로 막힌 자금줄, 도전 포기해야 [경기·인천 코스닥을 묻다 ⑤] - 경기일보"
+  },
+  "summary": "뉴스: “상장이 시작인데”…‘우량기업’ 낙인으로 막힌 자금줄, 도전 포기해야 [경기·인천 코스닥을 묻다 ⑤] - 경기일보"
+}
